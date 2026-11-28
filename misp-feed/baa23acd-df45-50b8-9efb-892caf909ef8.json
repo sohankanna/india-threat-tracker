@@ -1963,7 +1963,7 @@
     "category": "External analysis",
     "value": "CVE-2026-20131",
     "to_ids": false,
-    "comment": "Cisco Secure Firewall Management Center (FMC); KEV 2026-03-19; EPSS 0.191; known ransomware use",
+    "comment": "Cisco Secure Firewall Management Center (FMC); KEV 2026-03-19; EPSS 0.216; known ransomware use",
     "timestamp": "1773878400",
     "distribution": "5",
     "disable_correlation": false
@@ -2447,7 +2447,7 @@
     "category": "External analysis",
     "value": "CVE-2026-20079",
     "to_ids": false,
-    "comment": "Cisco Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management; KEV 2026-09-09; EPSS 0.125",
+    "comment": "Cisco Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management; KEV 2026-09-09; EPSS 0.130",
     "timestamp": "1788912000",
     "distribution": "5",
     "disable_correlation": false
@@ -2535,7 +2535,7 @@
     "category": "External analysis",
     "value": "CVE-2026-104286",
     "to_ids": false,
-    "comment": "Fortinet FortiMail; KEV 2026-10-01; EPSS 0.015",
+    "comment": "Fortinet FortiMail; KEV 2026-10-01; EPSS 0.157",
     "timestamp": "1790812800",
     "distribution": "5",
     "disable_correlation": false
