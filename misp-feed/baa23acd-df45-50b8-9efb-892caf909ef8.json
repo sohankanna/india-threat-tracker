@@ -1754,7 +1754,7 @@
     "category": "External analysis",
     "value": "CVE-2025-41244",
     "to_ids": false,
-    "comment": "Broadcom VMware Aria Operations and VMware Tools; KEV 2025-10-30; EPSS 0.004",
+    "comment": "Broadcom VMware Aria Operations and VMware Tools; KEV 2025-10-30; EPSS 0.005",
     "timestamp": "1761782400",
     "distribution": "5",
     "disable_correlation": false
