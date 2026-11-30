@@ -46720,14 +46720,16 @@
      "vendor": "Apache Software Foundation",
      "versions": [
       {
+       "less_than_or_equal": "1.10.10",
        "status": "affected",
-       "version": "1.10.10 and below"
+       "version": "0",
+       "version_type": "semver"
       }
      ]
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2025-10-21T23:35:39.214Z"
+   "record_updated": "2026-11-27T12:55:57.465Z"
   },
   {
    "cve": "CVE-2020-12271",
@@ -46992,8 +46994,10 @@
      "vendor": "n/a",
      "versions": [
       {
+       "less_than": "1.10.11",
        "status": "affected",
-       "version": "Apache Airflow <1.10.11"
+       "version": "0",
+       "version_type": "semver"
       }
      ]
     },
@@ -47016,7 +47020,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2025-10-21T23:35:32.975Z"
+   "record_updated": "2026-11-27T12:56:01.794Z"
   },
   {
    "cve": "CVE-2020-13965",
@@ -229830,7 +229834,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-25T20:17:45.615Z"
+   "record_updated": "2026-11-26T04:55:54.727Z"
   },
   {
    "cve": "CVE-2026-133323",
@@ -229851,7 +229855,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-25T20:17:54.352Z"
+   "record_updated": "2026-11-26T04:55:49.206Z"
   },
   {
    "cve": "CVE-2026-133324",
@@ -229911,7 +229915,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-25T20:17:23.054Z"
+   "record_updated": "2026-11-26T04:55:46.967Z"
   },
   {
    "cve": "CVE-2026-133968",
@@ -261588,6 +261592,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-11-29T21:53:37Z",
+ "kev_generated_at": "2026-11-30T12:07:54Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
