@@ -229592,7 +229592,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-30T20:58:23.652Z"
+   "record_updated": "2026-12-01T19:38:34.627Z"
   },
   {
    "cve": "CVE-2026-125350",
@@ -261706,6 +261706,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-01T04:51:26Z",
+ "kev_generated_at": "2026-12-01T19:48:24Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
