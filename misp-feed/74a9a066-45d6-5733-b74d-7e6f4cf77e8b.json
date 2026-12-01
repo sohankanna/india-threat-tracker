@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "74a9a066-45d6-5733-b74d-7e6f4cf77e8b",
   "info": "India Threat Tracker: new lookalike domains of Indian banks, payment apps and government sites (leads, not verified)",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "threat_level_id": "3",
   "analysis": "2",
-  "timestamp": "1795996800",
-  "publish_timestamp": "1795996800",
+  "timestamp": "1796083200",
+  "publish_timestamp": "1796083200",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -132,17 +132,6 @@
     "disable_correlation": false
    },
    {
-    "uuid": "6d3fe9fd-8c48-5a41-a221-9afc57158215",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "incometaxonline.in",
-    "to_ids": false,
-    "comment": "Lookalike of Income Tax Department (dictionary), first seen 2026-11-26. Lead, not verified.",
-    "timestamp": "1795651200",
-    "distribution": "5",
-    "disable_correlation": false
-   },
-   {
     "uuid": "0815900d-7ea2-55ac-bbd8-2ceacff67375",
     "type": "domain",
     "category": "Network activity",
@@ -161,6 +150,17 @@
     "to_ids": false,
     "comment": "Lookalike of UIDAI / Aadhaar (tld-swap), first seen 2026-11-30, first TLS certificate 2022-11-20. Lead, not verified.",
     "timestamp": "1795996800",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "cadb77f6-8916-5721-a2e1-8d7ead69be0f",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "icicibank.life",
+    "to_ids": false,
+    "comment": "Lookalike of ICICI Bank (tld-swap), first seen 2026-12-01, first TLS certificate 2022-12-11. Lead, not verified.",
+    "timestamp": "1796083200",
     "distribution": "5",
     "disable_correlation": false
    }
