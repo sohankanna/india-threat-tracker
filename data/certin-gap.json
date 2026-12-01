@@ -1,12 +1,12 @@
 {
   "feed": "certin-gap",
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-01",
   "window_start": "2026-01-01",
   "scan_complete": false,
   "scanned": {
     "2026": {
       "checked_through": 0,
-      "highest_listed": 581
+      "highest_listed": 582
     }
   },
   "method": "India-relevant (high/medium) CISA KEV entries added since window_start, matched by CVE ID against CERT-In vulnerability notes (CIVN). lag_days = first CERT-In note date minus KEV date; negative means CERT-In published first. 'no-note' is only used once every note in the window has been checked.",
@@ -30,7 +30,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-11-27",
       "known_ransomware": false,
-      "epss": 0.05461,
+      "epss": 0.05483,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -186,7 +186,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-10-28",
       "known_ransomware": false,
-      "epss": 0.02959,
+      "epss": 0.23562,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1117,7 +1117,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-06-09",
       "known_ransomware": false,
-      "epss": 0.00974,
+      "epss": 0.01077,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1489,7 +1489,7 @@
       "india_relevance": "high",
       "kev_added": "2026-04-06",
       "known_ransomware": false,
-      "epss": 0.09294,
+      "epss": 0.10136,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1885,7 +1885,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-01-26",
       "known_ransomware": false,
-      "epss": 0.14689,
+      "epss": 0.15045,
       "status": "pending",
       "certin": [],
       "lag_days": null

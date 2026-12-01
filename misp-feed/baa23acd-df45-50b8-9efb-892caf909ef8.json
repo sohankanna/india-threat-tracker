@@ -1996,7 +1996,7 @@
     "category": "External analysis",
     "value": "CVE-2026-35616",
     "to_ids": false,
-    "comment": "Fortinet FortiClient EMS; KEV 2026-04-06; EPSS 0.093",
+    "comment": "Fortinet FortiClient EMS; KEV 2026-04-06; EPSS 0.101",
     "timestamp": "1775433600",
     "distribution": "5",
     "disable_correlation": false
