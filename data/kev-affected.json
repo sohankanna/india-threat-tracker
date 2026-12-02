@@ -219845,7 +219845,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-25T17:32:56.503Z"
+   "record_updated": "2026-12-01T19:37:22.859Z"
   },
   {
    "cve": "CVE-2026-104286",
@@ -241289,7 +241289,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-07-30T20:47:08.605Z"
+   "record_updated": "2026-11-30T15:32:03.209Z"
   },
   {
    "cve": "CVE-2026-21385",
@@ -243977,7 +243977,7 @@
      "platforms": [
       "ARM64-based Systems"
      ],
-     "product": "Windows 11 version 22H3",
+     "product": "Windows 11 version 23H2",
      "source": "cna",
      "vendor": "Microsoft",
      "versions": [
@@ -244026,6 +244026,10 @@
     },
     {
      "default_status": "unknown",
+     "platforms": [
+      "ARM64-based Systems",
+      "x64-based Systems"
+     ],
      "product": "Windows 11 Version 25H2",
      "source": "cna",
      "vendor": "Microsoft",
@@ -244041,23 +244045,10 @@
     {
      "default_status": "unknown",
      "platforms": [
-      "ARM64-based Systems"
+      "ARM64-based Systems",
+      "x64-based Systems"
      ],
      "product": "Windows 11 version 26H1",
-     "source": "cna",
-     "vendor": "Microsoft",
-     "versions": [
-      {
-       "less_than": "10.0.28000.1575",
-       "status": "affected",
-       "version": "10.0.28000.0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "Windows 11 Version 26H1",
      "source": "cna",
      "vendor": "Microsoft",
      "versions": [
@@ -244275,7 +244266,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-08-19T16:25:56.552Z"
+   "record_updated": "2026-11-30T15:32:36.110Z"
   },
   {
    "cve": "CVE-2026-21589",
@@ -247233,7 +247224,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-10-15T15:53:37.451Z"
+   "record_updated": "2026-11-30T17:32:25.242Z"
   },
   {
    "cve": "CVE-2026-32202",
@@ -251542,7 +251533,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-08-10T15:13:18.090Z"
+   "record_updated": "2026-11-30T17:32:17.830Z"
   },
   {
    "cve": "CVE-2026-45659",
@@ -261706,6 +261697,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-01T19:48:24Z",
+ "kev_generated_at": "2026-12-02T12:35:14Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
