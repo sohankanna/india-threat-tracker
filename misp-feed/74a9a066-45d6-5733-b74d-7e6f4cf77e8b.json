@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "74a9a066-45d6-5733-b74d-7e6f4cf77e8b",
   "info": "India Threat Tracker: new lookalike domains of Indian banks, payment apps and government sites (leads, not verified)",
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "threat_level_id": "3",
   "analysis": "2",
-  "timestamp": "1796083200",
-  "publish_timestamp": "1796083200",
+  "timestamp": "1796169600",
+  "publish_timestamp": "1796169600",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -29,6 +29,17 @@
     "to_ids": false,
     "comment": "Lookalike of Income Tax Department (tld-swap), first seen 2026-11-06. Lead, not verified.",
     "timestamp": "1793923200",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "2df06e1b-0bd8-5b39-b936-a15ce0ed38d4",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "onlinesbi.com",
+    "to_ids": false,
+    "comment": "Lookalike of State Bank of India (vowel-swap), first seen 2026-11-07. Lead, not verified.",
+    "timestamp": "1794009600",
     "distribution": "5",
     "disable_correlation": false
    },
@@ -161,6 +172,28 @@
     "to_ids": false,
     "comment": "Lookalike of ICICI Bank (tld-swap), first seen 2026-12-01, first TLS certificate 2022-12-11. Lead, not verified.",
     "timestamp": "1796083200",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "dbdf5f6b-693f-5572-983d-e3d59b3898e5",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "korak.in",
+    "to_ids": false,
+    "comment": "Lookalike of Kotak Mahindra Bank (replacement), first seen 2026-12-02. Lead, not verified.",
+    "timestamp": "1796169600",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "80fef8b5-1c88-5ac8-accd-44bfa93b917f",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "paytms.com",
+    "to_ids": false,
+    "comment": "Lookalike of Paytm (addition), first seen 2026-12-02. Lead, not verified.",
+    "timestamp": "1796169600",
     "distribution": "5",
     "disable_correlation": false
    }
