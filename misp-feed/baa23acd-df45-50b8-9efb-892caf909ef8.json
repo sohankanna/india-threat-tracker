@@ -2106,7 +2106,7 @@
     "category": "External analysis",
     "value": "CVE-2026-0300",
     "to_ids": false,
-    "comment": "Palo Alto Networks PAN-OS; KEV 2026-05-06; EPSS 0.417",
+    "comment": "Palo Alto Networks PAN-OS; KEV 2026-05-06; EPSS 0.433",
     "timestamp": "1778025600",
     "distribution": "5",
     "disable_correlation": false
@@ -2524,7 +2524,7 @@
     "category": "External analysis",
     "value": "CVE-2026-76504",
     "to_ids": false,
-    "comment": "Cisco Catalyst SD-WAN Manager; KEV 2026-09-30; EPSS 0.441",
+    "comment": "Cisco Catalyst SD-WAN Manager; KEV 2026-09-30; EPSS 0.640",
     "timestamp": "1790726400",
     "distribution": "5",
     "disable_correlation": false
