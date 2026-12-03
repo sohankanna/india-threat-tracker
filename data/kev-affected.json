@@ -227642,12 +227642,96 @@
     },
     {
      "default_status": "unknown",
+     "product": "Cloud Connector Configurator",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V1.24.3",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Common Configurator (CC on IEM)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Common Configurator on Device (CC on Edge)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V2.7.2",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
      "product": "COMOS Walkinside",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
       {
        "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Data Flow Monitoring",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V3.0.18",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Databus Configurator",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V4.0.1",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "DataXess Configurator",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V1.5.7",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -227676,6 +227760,34 @@
      "versions": [
       {
        "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Edge OPC UA Server Configurator",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V2.3.10",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Flow Creator Configurator",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V1.15.1",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -227754,6 +227866,34 @@
     },
     {
      "default_status": "unknown",
+     "product": "Industrial Edge Hub",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Industrial Edge Management Cloud",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
      "product": "Integrated PA Suite Tester",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
@@ -227790,6 +227930,20 @@
        "less_than": "*",
        "status": "affected",
        "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Palo Alto Networks PAN-OS VM-Series",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V11.2.10-h17",
+       "status": "affected",
+       "version": "V11.2.10",
        "version_type": "custom"
       }
      ]
@@ -228258,146 +228412,6 @@
     },
     {
      "default_status": "unknown",
-     "product": "Cloud Connector Configurator",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "V1.24.3",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "Common Configurator (CC on IEM)",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "*",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "Common Configurator on Device (CC on Edge)",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "*",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "Data Flow Monitoring",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "V3.0.18",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "Databus Configurator",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "V4.0.1",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "DataXess Configurator",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "V1.5.7",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "Edge OPC UA Server Configurator",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "V2.3.10",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "Flow Creator Configurator",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "V1.15.1",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "Industrial Edge Hub",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "*",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "Industrial Edge Management Cloud",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "*",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
      "product": "HyperLynx",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
@@ -228790,7 +228804,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-24T14:26:40.717Z"
+   "record_updated": "2026-11-27T13:30:06.604Z"
   },
   {
    "cve": "CVE-2026-111560",
@@ -229544,7 +229558,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-24T21:16:45.509Z"
+   "record_updated": "2026-12-02T19:36:28.392Z"
   },
   {
    "cve": "CVE-2026-125160",
@@ -241231,7 +241245,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-07-30T20:46:25.010Z"
+   "record_updated": "2026-11-30T15:31:29.698Z"
   },
   {
    "cve": "CVE-2026-20963",
@@ -242810,7 +242824,7 @@
      "platforms": [
       "ARM64-based Systems"
      ],
-     "product": "Windows 11 version 22H3",
+     "product": "Windows 11 version 23H2",
      "source": "cna",
      "vendor": "Microsoft",
      "versions": [
@@ -242859,6 +242873,10 @@
     },
     {
      "default_status": "unknown",
+     "platforms": [
+      "ARM64-based Systems",
+      "x64-based Systems"
+     ],
      "product": "Windows 11 Version 25H2",
      "source": "cna",
      "vendor": "Microsoft",
@@ -242874,23 +242892,10 @@
     {
      "default_status": "unknown",
      "platforms": [
-      "ARM64-based Systems"
+      "ARM64-based Systems",
+      "x64-based Systems"
      ],
      "product": "Windows 11 version 26H1",
-     "source": "cna",
-     "vendor": "Microsoft",
-     "versions": [
-      {
-       "less_than": "10.0.28000.1575",
-       "status": "affected",
-       "version": "10.0.28000.0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "Windows 11 Version 26H1",
      "source": "cna",
      "vendor": "Microsoft",
      "versions": [
@@ -243108,7 +243113,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-08-19T16:25:57.019Z"
+   "record_updated": "2026-11-30T15:32:36.547Z"
   },
   {
    "cve": "CVE-2026-21514",
@@ -247992,7 +247997,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-10-15T15:53:00.964Z"
+   "record_updated": "2026-11-30T17:31:54.896Z"
   },
   {
    "cve": "CVE-2026-34197",
@@ -250812,7 +250817,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-08-10T15:14:02.885Z"
+   "record_updated": "2026-11-30T17:32:16.962Z"
   },
   {
    "cve": "CVE-2026-45247",
@@ -261697,6 +261702,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-02T12:35:14Z",
+ "kev_generated_at": "2026-12-03T00:57:03Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }

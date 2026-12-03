@@ -1787,7 +1787,7 @@
     "category": "External analysis",
     "value": "CVE-2025-58034",
     "to_ids": false,
-    "comment": "Fortinet FortiWeb; KEV 2025-11-18; EPSS 0.547",
+    "comment": "Fortinet FortiWeb; KEV 2025-11-18; EPSS 0.625",
     "timestamp": "1763424000",
     "distribution": "5",
     "disable_correlation": false
@@ -2436,7 +2436,7 @@
     "category": "External analysis",
     "value": "CVE-2026-19490",
     "to_ids": false,
-    "comment": "Citrix NetScaler; KEV 2026-09-09; EPSS 0.333",
+    "comment": "Citrix NetScaler; KEV 2026-09-09; EPSS 0.742",
     "timestamp": "1788912000",
     "distribution": "5",
     "disable_correlation": false
@@ -2480,7 +2480,7 @@
     "category": "External analysis",
     "value": "CVE-2026-94127",
     "to_ids": false,
-    "comment": "F5 BIG-IP APM; KEV 2026-09-22; EPSS 0.264",
+    "comment": "F5 BIG-IP APM; KEV 2026-09-22; EPSS 0.280",
     "timestamp": "1790035200",
     "distribution": "5",
     "disable_correlation": false
