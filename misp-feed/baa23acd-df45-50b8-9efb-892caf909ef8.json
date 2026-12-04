@@ -1655,7 +1655,7 @@
     "category": "External analysis",
     "value": "CVE-2025-49706",
     "to_ids": false,
-    "comment": "Microsoft SharePoint; KEV 2025-07-22; EPSS 0.999; known ransomware use",
+    "comment": "Microsoft SharePoint; KEV 2025-07-22; EPSS 0.998; known ransomware use",
     "timestamp": "1753142400",
     "distribution": "5",
     "disable_correlation": false
@@ -2117,7 +2117,7 @@
     "category": "External analysis",
     "value": "CVE-2026-6973",
     "to_ids": false,
-    "comment": "Ivanti Endpoint Manager Mobile (EPMM); KEV 2026-05-07; EPSS 0.345",
+    "comment": "Ivanti Endpoint Manager Mobile (EPMM); KEV 2026-05-07; EPSS 0.350",
     "timestamp": "1778112000",
     "distribution": "5",
     "disable_correlation": false

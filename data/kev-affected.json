@@ -1,10 +1,10 @@
 {
  "coverage": {
   "fetch_failures_this_run": 0,
-  "kev_cves": 1811,
-  "records_published": 1811,
+  "kev_cves": 1814,
+  "records_published": 1814,
   "unavailable": 0,
-  "with_version_entries": 1811
+  "with_version_entries": 1814
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -230134,6 +230134,25 @@
    "record_updated": "2026-11-28T04:55:26.492Z"
   },
   {
+   "cve": "CVE-2026-139934",
+   "products": [
+    {
+     "default_status": "unknown",
+     "product": "Azure API Management (APIM)",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "-"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-04T20:58:23.618Z"
+  },
+  {
    "cve": "CVE-2026-15409",
    "products": [
     {
@@ -259692,6 +259711,120 @@
    "record_updated": "2026-10-15T03:56:57.762Z"
   },
   {
+   "cve": "CVE-2026-80325",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "modules": [
+      "Policy"
+     ],
+     "product": "PingIDM",
+     "source": "cna",
+     "vendor": "Ping Identity",
+     "versions": [
+      {
+       "less_than_or_equal": "8.1.1",
+       "status": "affected",
+       "version": "8.1.0",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "8.0.2",
+       "status": "affected",
+       "version": "8.0.0",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "7.5.3",
+       "status": "affected",
+       "version": "7.5.0",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "7.4.3",
+       "status": "affected",
+       "version": "7.4.0",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "7.3.3",
+       "status": "affected",
+       "version": "7.3.0",
+       "version_type": "semver"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-04T20:58:23.937Z"
+  },
+  {
+   "cve": "CVE-2026-80326",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "modules": [
+      "Managed Objects"
+     ],
+     "product": "PingIDM",
+     "source": "cna",
+     "vendor": "Ping Identity",
+     "versions": [
+      {
+       "less_than_or_equal": "8.1.1",
+       "status": "affected",
+       "version": "8.1.0",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "8.0.2",
+       "status": "affected",
+       "version": "8.0.0",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "7.5.3",
+       "status": "affected",
+       "version": "7.5.0",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "7.4.3",
+       "status": "affected",
+       "version": "7.4.0",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "7.3.3",
+       "status": "affected",
+       "version": "7.3.0",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "7.2.2",
+       "status": "affected",
+       "version": "7.2.0",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "7.1.6",
+       "status": "affected",
+       "version": "7.1.0",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "7.0.4",
+       "status": "affected",
+       "version": "7.0.0",
+       "version_type": "semver"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-04T20:58:24.265Z"
+  },
+  {
    "cve": "CVE-2026-8037",
    "products": [
     {
@@ -261751,6 +261884,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-04T03:30:04Z",
+ "kev_generated_at": "2026-12-04T22:05:41Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
