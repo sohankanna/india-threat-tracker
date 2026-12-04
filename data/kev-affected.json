@@ -1,10 +1,10 @@
 {
  "coverage": {
   "fetch_failures_this_run": 0,
-  "kev_cves": 1810,
-  "records_published": 1810,
+  "kev_cves": 1811,
+  "records_published": 1811,
   "unavailable": 0,
-  "with_version_entries": 1810
+  "with_version_entries": 1811
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -94058,7 +94058,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-26T04:55:53.610Z"
+   "record_updated": "2026-12-03T20:03:23.004Z"
   },
   {
    "cve": "CVE-2023-26083",
@@ -213951,7 +213951,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-26T04:55:48.098Z"
+   "record_updated": "2026-12-03T20:02:50.562Z"
   },
   {
    "cve": "CVE-2025-42599",
@@ -229929,7 +229929,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-26T04:55:55.907Z"
+   "record_updated": "2026-12-03T20:04:22.847Z"
   },
   {
    "cve": "CVE-2026-133311",
@@ -243202,7 +243202,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-08-19T16:26:04.274Z"
+   "record_updated": "2026-11-30T15:32:45.351Z"
   },
   {
    "cve": "CVE-2026-21519",
@@ -243600,7 +243600,7 @@
      "platforms": [
       "ARM64-based Systems"
      ],
-     "product": "Windows 11 version 22H3",
+     "product": "Windows 11 version 23H2",
      "source": "cna",
      "vendor": "Microsoft",
      "versions": [
@@ -243649,6 +243649,10 @@
     },
     {
      "default_status": "unknown",
+     "platforms": [
+      "ARM64-based Systems",
+      "x64-based Systems"
+     ],
      "product": "Windows 11 Version 25H2",
      "source": "cna",
      "vendor": "Microsoft",
@@ -243664,23 +243668,10 @@
     {
      "default_status": "unknown",
      "platforms": [
-      "ARM64-based Systems"
+      "ARM64-based Systems",
+      "x64-based Systems"
      ],
      "product": "Windows 11 version 26H1",
-     "source": "cna",
-     "vendor": "Microsoft",
-     "versions": [
-      {
-       "less_than": "10.0.28000.1575",
-       "status": "affected",
-       "version": "10.0.28000.0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "Windows 11 Version 26H1",
      "source": "cna",
      "vendor": "Microsoft",
      "versions": [
@@ -243898,7 +243889,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-08-19T16:26:04.806Z"
+   "record_updated": "2026-11-30T15:32:45.804Z"
   },
   {
    "cve": "CVE-2026-21533",
@@ -247976,7 +247967,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-10-15T15:53:44.194Z"
+   "record_updated": "2026-11-30T17:32:30.865Z"
   },
   {
    "cve": "CVE-2026-33825",
@@ -251596,7 +251587,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-08-11T03:55:31.769Z"
+   "record_updated": "2026-11-30T17:32:44.699Z"
   },
   {
    "cve": "CVE-2026-46300",
@@ -252694,7 +252685,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-10-28T03:55:44.631Z"
+   "record_updated": "2026-12-03T20:04:52.248Z"
   },
   {
    "cve": "CVE-2026-48558",
@@ -260680,6 +260671,64 @@
    "record_updated": "2026-09-18T14:33:42.532Z"
   },
   {
+   "cve": "CVE-2026-87887",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "platforms": [
+      "Linux"
+     ],
+     "product": "Acronis Backup plugin for cPanel & WHM",
+     "source": "cna",
+     "vendor": "Acronis",
+     "versions": [
+      {
+       "less_than": "1.9.3.1031",
+       "status": "affected",
+       "version": "unspecified",
+       "version_type": "semver"
+      }
+     ]
+    },
+    {
+     "default_status": "unaffected",
+     "platforms": [
+      "Linux"
+     ],
+     "product": "Acronis Backup plugin for cPanel & WHM",
+     "source": "cna",
+     "vendor": "Acronis",
+     "versions": [
+      {
+       "less_than_or_equal": "1.9.4.1022",
+       "status": "affected",
+       "version": "1.9.4",
+       "version_type": "semver"
+      }
+     ]
+    },
+    {
+     "default_status": "unaffected",
+     "platforms": [
+      "Linux"
+     ],
+     "product": "Acronis Backup extension for Plesk",
+     "source": "cna",
+     "vendor": "Acronis",
+     "versions": [
+      {
+       "less_than": "1.8.12.659",
+       "status": "affected",
+       "version": "unspecified",
+       "version_type": "semver"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-03T20:58:23.703Z"
+  },
+  {
    "cve": "CVE-2026-87902",
    "products": [
     {
@@ -261702,6 +261751,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-03T16:45:04Z",
+ "kev_generated_at": "2026-12-04T03:30:04Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
