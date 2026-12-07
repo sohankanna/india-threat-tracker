@@ -1270,7 +1270,7 @@
     "category": "External analysis",
     "value": "CVE-2025-23006",
     "to_ids": false,
-    "comment": "SonicWall SMA1000 Appliances; KEV 2025-01-24; EPSS 0.266; known ransomware use",
+    "comment": "SonicWall SMA1000 Appliances; KEV 2025-01-24; EPSS 0.269; known ransomware use",
     "timestamp": "1737676800",
     "distribution": "5",
     "disable_correlation": false
@@ -1501,7 +1501,7 @@
     "category": "External analysis",
     "value": "CVE-2023-44221",
     "to_ids": false,
-    "comment": "SonicWall SMA100 Appliances; KEV 2025-05-01; EPSS 0.762",
+    "comment": "SonicWall SMA100 Appliances; KEV 2025-05-01; EPSS 0.746",
     "timestamp": "1746057600",
     "distribution": "5",
     "disable_correlation": false
@@ -1941,7 +1941,7 @@
     "category": "External analysis",
     "value": "CVE-2025-66376",
     "to_ids": false,
-    "comment": "Synacor Zimbra Collaboration Suite (ZCS); KEV 2026-03-18; EPSS 0.202",
+    "comment": "Synacor Zimbra Collaboration Suite (ZCS); KEV 2026-03-18; EPSS 0.203",
     "timestamp": "1773792000",
     "distribution": "5",
     "disable_correlation": false
@@ -2304,7 +2304,7 @@
     "category": "External analysis",
     "value": "CVE-2026-34486",
     "to_ids": false,
-    "comment": "Apache Tomcat; KEV 2026-08-04; EPSS 0.985",
+    "comment": "Apache Tomcat; KEV 2026-08-04; EPSS 0.984",
     "timestamp": "1785801600",
     "distribution": "5",
     "disable_correlation": false
@@ -2480,7 +2480,7 @@
     "category": "External analysis",
     "value": "CVE-2026-94127",
     "to_ids": false,
-    "comment": "F5 BIG-IP APM; KEV 2026-09-22; EPSS 0.280",
+    "comment": "F5 BIG-IP APM; KEV 2026-09-22; EPSS 0.347",
     "timestamp": "1790035200",
     "distribution": "5",
     "disable_correlation": false
