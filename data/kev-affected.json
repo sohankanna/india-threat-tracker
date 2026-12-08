@@ -1,10 +1,10 @@
 {
  "coverage": {
   "fetch_failures_this_run": 0,
-  "kev_cves": 1814,
-  "records_published": 1814,
+  "kev_cves": 1815,
+  "records_published": 1815,
   "unavailable": 0,
-  "with_version_entries": 1814
+  "with_version_entries": 1815
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -230153,6 +230153,28 @@
    "record_updated": "2026-12-05T04:55:25.539Z"
   },
   {
+   "cve": "CVE-2026-145693",
+   "products": [
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "x64-based Systems"
+     ],
+     "product": "Microsoft Exchange Server Subscription Edition RTM",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "-"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-07T20:58:24.017Z"
+  },
+  {
    "cve": "CVE-2026-15409",
    "products": [
     {
@@ -259813,7 +259835,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-04T20:58:24.265Z"
+   "record_updated": "2026-12-05T04:55:36.112Z"
   },
   {
    "cve": "CVE-2026-8037",
@@ -261875,6 +261897,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-07T11:58:00Z",
+ "kev_generated_at": "2026-12-08T03:42:13Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }

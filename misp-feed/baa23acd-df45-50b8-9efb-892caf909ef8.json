@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "baa23acd-df45-50b8-9efb-892caf909ef8",
   "info": "India Threat Tracker: actively exploited vulnerabilities, high India relevance (CISA KEV + EPSS)",
-  "date": "2026-11-20",
+  "date": "2026-12-07",
   "threat_level_id": "2",
   "analysis": "2",
-  "timestamp": "1795132800",
-  "publish_timestamp": "1795132800",
+  "timestamp": "1796601600",
+  "publish_timestamp": "1796601600",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -2007,7 +2007,7 @@
     "category": "External analysis",
     "value": "CVE-2026-1340",
     "to_ids": false,
-    "comment": "Ivanti Endpoint Manager Mobile (EPMM); KEV 2026-04-08; EPSS 0.986",
+    "comment": "Ivanti Endpoint Manager Mobile (EPMM); KEV 2026-04-08; EPSS 0.991",
     "timestamp": "1775606400",
     "distribution": "5",
     "disable_correlation": false
@@ -2702,6 +2702,17 @@
     "to_ids": false,
     "comment": "Broadcom VMware vCenter; KEV 2026-11-20; EPSS 0.049",
     "timestamp": "1795132800",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "62b2566c-0e6f-5947-bb2d-bf40c34e5273",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2026-145693",
+    "to_ids": false,
+    "comment": "Microsoft Exchange Server; KEV 2026-12-07",
+    "timestamp": "1796601600",
     "distribution": "5",
     "disable_correlation": false
    }
