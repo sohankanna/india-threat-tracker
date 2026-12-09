@@ -1765,7 +1765,7 @@
     "category": "External analysis",
     "value": "CVE-2025-9242",
     "to_ids": false,
-    "comment": "WatchGuard Firebox; KEV 2025-11-12; EPSS 0.925",
+    "comment": "WatchGuard Firebox; KEV 2025-11-12; EPSS 0.917",
     "timestamp": "1762905600",
     "distribution": "5",
     "disable_correlation": false
@@ -2502,7 +2502,7 @@
     "category": "External analysis",
     "value": "CVE-2026-88771",
     "to_ids": false,
-    "comment": "Citrix NetScaler; KEV 2026-09-27; EPSS 0.830",
+    "comment": "Citrix NetScaler; KEV 2026-09-27; EPSS 0.791",
     "timestamp": "1790467200",
     "distribution": "5",
     "disable_correlation": false
@@ -2711,7 +2711,7 @@
     "category": "External analysis",
     "value": "CVE-2026-145693",
     "to_ids": false,
-    "comment": "Microsoft Exchange Server; KEV 2026-12-07",
+    "comment": "Microsoft Exchange Server; KEV 2026-12-07; EPSS 0.031",
     "timestamp": "1796601600",
     "distribution": "5",
     "disable_correlation": false

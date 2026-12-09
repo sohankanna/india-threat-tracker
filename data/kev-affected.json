@@ -41394,7 +41394,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2025-10-21T23:35:49.217Z"
+   "record_updated": "2026-12-03T04:56:56.897Z"
   },
   {
    "cve": "CVE-2020-0601",
@@ -50683,7 +50683,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2025-10-21T23:35:34.486Z"
+   "record_updated": "2026-12-04T04:56:09.635Z"
   },
   {
    "cve": "CVE-2020-36193",
@@ -194508,7 +194508,7 @@
      "vendor": "Siemens",
      "versions": [
       {
-       "less_than": "*",
+       "less_than": "V2611",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -194517,7 +194517,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-09-21T13:02:09.902Z"
+   "record_updated": "2026-12-08T12:37:27.119Z"
   },
   {
    "cve": "CVE-2025-14174",
@@ -207695,12 +207695,12 @@
     },
     {
      "default_status": "unknown",
-     "product": "RUGGEDCOM APE1808",
+     "product": "Fortinet FortiOS",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
       {
-       "less_than": "*",
+       "less_than": "V7.4.9",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -207709,7 +207709,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-10-15T01:05:48.869Z"
+   "record_updated": "2026-12-08T12:39:51.733Z"
   },
   {
    "cve": "CVE-2025-25257",
@@ -224318,7 +224318,7 @@
      "vendor": "Siemens",
      "versions": [
       {
-       "less_than": "*",
+       "less_than": "V2.001",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -224332,7 +224332,7 @@
      "vendor": "Siemens",
      "versions": [
       {
-       "less_than": "*",
+       "less_than": "V2.001",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -224489,20 +224489,6 @@
        "less_than": "*",
        "status": "unaffected",
        "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "CP61850 (6DD7050-0AA80)",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "*",
-       "status": "affected",
-       "version": "V3.5.4",
        "version_type": "custom"
       }
      ]
@@ -225518,6 +225504,20 @@
     {
      "default_status": "unknown",
      "product": "QuadView",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "unaffected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Questa One",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -227446,10 +227446,24 @@
        "version_type": "custom"
       }
      ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "CP61850 (6DD7050-0AA80)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V3.6.1",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-24T11:35:45.829Z"
+   "record_updated": "2026-12-08T12:59:50.920Z"
   },
   {
    "cve": "CVE-2026-110447",
@@ -259769,7 +259783,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-04T20:58:23.937Z"
+   "record_updated": "2026-12-05T04:55:35.102Z"
   },
   {
    "cve": "CVE-2026-80326",
@@ -261897,6 +261911,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-08T13:36:43Z",
+ "kev_generated_at": "2026-12-09T00:53:36Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
