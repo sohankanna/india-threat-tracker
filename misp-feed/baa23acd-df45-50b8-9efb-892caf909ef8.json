@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "baa23acd-df45-50b8-9efb-892caf909ef8",
   "info": "India Threat Tracker: actively exploited vulnerabilities, high India relevance (CISA KEV + EPSS)",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "threat_level_id": "2",
   "analysis": "2",
-  "timestamp": "1796774400",
-  "publish_timestamp": "1796774400",
+  "timestamp": "1796860800",
+  "publish_timestamp": "1796860800",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -2040,7 +2040,7 @@
     "category": "External analysis",
     "value": "CVE-2026-32201",
     "to_ids": false,
-    "comment": "Microsoft SharePoint Server; KEV 2026-04-14; EPSS 0.812",
+    "comment": "Microsoft SharePoint Server; KEV 2026-04-14; EPSS 0.815",
     "timestamp": "1776124800",
     "distribution": "5",
     "disable_correlation": false
@@ -2227,7 +2227,7 @@
     "category": "External analysis",
     "value": "CVE-2026-56164",
     "to_ids": false,
-    "comment": "Microsoft SharePoint Server; KEV 2026-07-14; EPSS 0.770",
+    "comment": "Microsoft SharePoint Server; KEV 2026-07-14; EPSS 0.773",
     "timestamp": "1783987200",
     "distribution": "5",
     "disable_correlation": false
@@ -2249,7 +2249,7 @@
     "category": "External analysis",
     "value": "CVE-2026-39808",
     "to_ids": false,
-    "comment": "Fortinet FortiSandbox; KEV 2026-07-16; EPSS 0.936",
+    "comment": "Fortinet FortiSandbox; KEV 2026-07-16; EPSS 0.937",
     "timestamp": "1784160000",
     "distribution": "5",
     "disable_correlation": false
@@ -2326,7 +2326,7 @@
     "category": "External analysis",
     "value": "CVE-2026-8037",
     "to_ids": false,
-    "comment": "Progress LoadMaster; KEV 2026-08-07; EPSS 0.996",
+    "comment": "Progress LoadMaster; KEV 2026-08-07; EPSS 0.998",
     "timestamp": "1786060800",
     "distribution": "5",
     "disable_correlation": false
@@ -2502,7 +2502,7 @@
     "category": "External analysis",
     "value": "CVE-2026-88771",
     "to_ids": false,
-    "comment": "Citrix NetScaler; KEV 2026-09-27; EPSS 0.791",
+    "comment": "Citrix NetScaler; KEV 2026-09-27; EPSS 0.831",
     "timestamp": "1790467200",
     "distribution": "5",
     "disable_correlation": false
@@ -2612,7 +2612,7 @@
     "category": "External analysis",
     "value": "CVE-2025-61624",
     "to_ids": false,
-    "comment": "Fortinet Multiple Products; KEV 2026-10-16; EPSS 0.013",
+    "comment": "Fortinet Multiple Products; KEV 2026-10-16; EPSS 0.014",
     "timestamp": "1792108800",
     "distribution": "5",
     "disable_correlation": false
@@ -2722,7 +2722,7 @@
     "category": "External analysis",
     "value": "CVE-2026-131530",
     "to_ids": false,
-    "comment": "Cisco Secure Email Gateway; KEV 2026-12-09",
+    "comment": "Cisco Secure Email Gateway; KEV 2026-12-09; EPSS 0.024",
     "timestamp": "1796774400",
     "distribution": "5",
     "disable_correlation": false
@@ -2733,7 +2733,7 @@
     "category": "External analysis",
     "value": "CVE-2026-144435",
     "to_ids": false,
-    "comment": "F5 AI Guardrails and Red Team; KEV 2026-12-09",
+    "comment": "F5 AI Guardrails and Red Team; KEV 2026-12-09; EPSS 0.025",
     "timestamp": "1796774400",
     "distribution": "5",
     "disable_correlation": false
@@ -2744,8 +2744,41 @@
     "category": "External analysis",
     "value": "CVE-2026-145717",
     "to_ids": false,
-    "comment": "F5 BIG-IP APM; KEV 2026-12-09",
+    "comment": "F5 BIG-IP APM; KEV 2026-12-09; EPSS 0.044",
     "timestamp": "1796774400",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "061891ad-b084-5a52-b607-683ea783bf2b",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2026-0342",
+    "to_ids": false,
+    "comment": "Palo Alto Networks PAN-OS; KEV 2026-12-10; EPSS 0.004",
+    "timestamp": "1796860800",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "6043ef60-a8d2-5037-8224-0d18c4e48638",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2026-136858",
+    "to_ids": false,
+    "comment": "JetBrains TeamCity; KEV 2026-12-10; EPSS 0.017",
+    "timestamp": "1796860800",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "93583aef-5cc0-5a72-9ad4-b6422f886f99",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2026-147577",
+    "to_ids": false,
+    "comment": "Fortinet FortiAnalyzer and FortiManager; KEV 2026-12-10; EPSS 0.010",
+    "timestamp": "1796860800",
     "distribution": "5",
     "disable_correlation": false
    }

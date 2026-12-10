@@ -6,23 +6,59 @@
   "scanned": {
     "2026": {
       "checked_through": 0,
-      "highest_listed": 598
+      "highest_listed": 601
     }
   },
   "method": "India-relevant (high/medium) CISA KEV entries added since window_start, matched by CVE ID against CERT-In vulnerability notes (CIVN). lag_days = first CERT-In note date minus KEV date; negative means CERT-In published first. 'no-note' is only used once every note in the window has been checked.",
   "summary": {
-    "kev_considered": 164,
+    "kev_considered": 167,
     "covered": 1,
     "no_note": 0,
-    "pending": 163,
+    "pending": 166,
     "certin_first": 0,
     "same_day": 0,
     "kev_first": 1,
     "median_lag_days": 1,
     "high_relevance_without_note": 0
   },
-  "count": 164,
+  "count": 167,
   "items": [
+    {
+      "cve": "CVE-2026-147577",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "india_relevance": "high",
+      "kev_added": "2026-12-10",
+      "known_ransomware": false,
+      "epss": 0.00991,
+      "status": "pending",
+      "certin": [],
+      "lag_days": null
+    },
+    {
+      "cve": "CVE-2026-136858",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "india_relevance": "high",
+      "kev_added": "2026-12-10",
+      "known_ransomware": false,
+      "epss": 0.01662,
+      "status": "pending",
+      "certin": [],
+      "lag_days": null
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "india_relevance": "high",
+      "kev_added": "2026-12-10",
+      "known_ransomware": false,
+      "epss": 0.00426,
+      "status": "pending",
+      "certin": [],
+      "lag_days": null
+    },
     {
       "cve": "CVE-2026-52910",
       "vendor": "Linux",
@@ -30,7 +66,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-12-09",
       "known_ransomware": false,
-      "epss": 0.00157,
+      "epss": 0.00407,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -42,7 +78,7 @@
       "india_relevance": "high",
       "kev_added": "2026-12-09",
       "known_ransomware": false,
-      "epss": null,
+      "epss": 0.04357,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -54,7 +90,7 @@
       "india_relevance": "high",
       "kev_added": "2026-12-09",
       "known_ransomware": false,
-      "epss": null,
+      "epss": 0.0249,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -66,7 +102,7 @@
       "india_relevance": "high",
       "kev_added": "2026-12-09",
       "known_ransomware": false,
-      "epss": null,
+      "epss": 0.02379,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -270,7 +306,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-10-27",
       "known_ransomware": false,
-      "epss": 0.76191,
+      "epss": 0.759,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -325,7 +361,7 @@
       "india_relevance": "high",
       "kev_added": "2026-10-16",
       "known_ransomware": false,
-      "epss": 0.01305,
+      "epss": 0.01365,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -481,7 +517,7 @@
       "india_relevance": "high",
       "kev_added": "2026-09-27",
       "known_ransomware": false,
-      "epss": 0.79097,
+      "epss": 0.83116,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -889,7 +925,7 @@
       "india_relevance": "high",
       "kev_added": "2026-08-07",
       "known_ransomware": false,
-      "epss": 0.99606,
+      "epss": 0.99794,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -997,7 +1033,7 @@
       "india_relevance": "high",
       "kev_added": "2026-07-16",
       "known_ransomware": false,
-      "epss": 0.93575,
+      "epss": 0.93725,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1033,7 +1069,7 @@
       "india_relevance": "high",
       "kev_added": "2026-07-14",
       "known_ransomware": false,
-      "epss": 0.76998,
+      "epss": 0.77317,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1057,7 +1093,7 @@
       "india_relevance": "high",
       "kev_added": "2026-07-14",
       "known_ransomware": true,
-      "epss": 0.91485,
+      "epss": 0.91476,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1357,7 +1393,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-04-28",
       "known_ransomware": false,
-      "epss": 0.68629,
+      "epss": 0.68997,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1441,7 +1477,7 @@
       "india_relevance": "high",
       "kev_added": "2026-04-14",
       "known_ransomware": false,
-      "epss": 0.81249,
+      "epss": 0.81468,
       "status": "pending",
       "certin": [],
       "lag_days": null
