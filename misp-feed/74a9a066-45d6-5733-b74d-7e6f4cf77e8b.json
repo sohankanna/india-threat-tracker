@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "74a9a066-45d6-5733-b74d-7e6f4cf77e8b",
   "info": "India Threat Tracker: new lookalike domains of Indian banks, payment apps and government sites (leads, not verified)",
-  "date": "2026-12-07",
+  "date": "2026-12-10",
   "threat_level_id": "3",
   "analysis": "2",
-  "timestamp": "1796601600",
-  "publish_timestamp": "1796601600",
+  "timestamp": "1796860800",
+  "publish_timestamp": "1796860800",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -21,17 +21,6 @@
    }
   ],
   "Attribute": [
-   {
-    "uuid": "2b60ddee-6c91-5cac-9ebd-455f4a7c5974",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "uidia.in",
-    "to_ids": false,
-    "comment": "Lookalike of UIDAI / Aadhaar (transposition), first seen 2026-11-09. Lead, not verified.",
-    "timestamp": "1794182400",
-    "distribution": "5",
-    "disable_correlation": false
-   },
    {
     "uuid": "9351275e-b2a7-51be-9eb2-8f58c262a30f",
     "type": "domain",
@@ -183,6 +172,17 @@
     "to_ids": false,
     "comment": "Lookalike of India Post (tld-swap), first seen 2026-12-07, first TLS certificate 2018-04-12. Lead, not verified.",
     "timestamp": "1796601600",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "9ed37f84-3993-5f3f-b2e7-555e1c04d505",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "care-sbi.com",
+    "to_ids": false,
+    "comment": "Lookalike of State Bank of India (dictionary), first seen 2026-12-10. Lead, not verified.",
+    "timestamp": "1796860800",
     "distribution": "5",
     "disable_correlation": false
    }
