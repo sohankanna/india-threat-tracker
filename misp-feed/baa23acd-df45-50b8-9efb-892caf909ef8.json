@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "baa23acd-df45-50b8-9efb-892caf909ef8",
   "info": "India Threat Tracker: actively exploited vulnerabilities, high India relevance (CISA KEV + EPSS)",
-  "date": "2026-12-07",
+  "date": "2026-12-09",
   "threat_level_id": "2",
   "analysis": "2",
-  "timestamp": "1796601600",
-  "publish_timestamp": "1796601600",
+  "timestamp": "1796774400",
+  "publish_timestamp": "1796774400",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -2713,6 +2713,39 @@
     "to_ids": false,
     "comment": "Microsoft Exchange Server; KEV 2026-12-07; EPSS 0.031",
     "timestamp": "1796601600",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "2e1de744-8851-5656-8fc3-9b147fb817a9",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2026-131530",
+    "to_ids": false,
+    "comment": "Cisco Secure Email Gateway; KEV 2026-12-09",
+    "timestamp": "1796774400",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "52ade783-4b69-5155-8329-e75768d5f817",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2026-144435",
+    "to_ids": false,
+    "comment": "F5 AI Guardrails and Red Team; KEV 2026-12-09",
+    "timestamp": "1796774400",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "f45e67dc-552b-5178-901d-abc44a489894",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2026-145717",
+    "to_ids": false,
+    "comment": "F5 BIG-IP APM; KEV 2026-12-09",
+    "timestamp": "1796774400",
     "distribution": "5",
     "disable_correlation": false
    }

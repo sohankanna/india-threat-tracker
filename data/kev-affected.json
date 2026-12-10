@@ -1,10 +1,10 @@
 {
  "coverage": {
   "fetch_failures_this_run": 0,
-  "kev_cves": 1815,
-  "records_published": 1815,
+  "kev_cves": 1821,
+  "records_published": 1821,
   "unavailable": 0,
-  "with_version_entries": 1815
+  "with_version_entries": 1821
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -228818,7 +228818,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-27T13:30:06.604Z"
+   "record_updated": "2026-12-03T20:05:08.602Z"
   },
   {
    "cve": "CVE-2026-111560",
@@ -229572,7 +229572,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-02T19:36:28.392Z"
+   "record_updated": "2026-12-09T16:55:32.992Z"
   },
   {
    "cve": "CVE-2026-125160",
@@ -229821,6 +229821,121 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2026-11-21T04:55:18.815Z"
+  },
+  {
+   "cve": "CVE-2026-131530",
+   "products": [
+    {
+     "default_status": "unknown",
+     "product": "Cisco Secure Email",
+     "source": "cna",
+     "vendor": "Cisco",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "14.0.0-698"
+      },
+      {
+       "status": "affected",
+       "version": "13.5.1-277"
+      },
+      {
+       "status": "affected",
+       "version": "13.0.0-392"
+      },
+      {
+       "status": "affected",
+       "version": "14.2.0-620"
+      },
+      {
+       "status": "affected",
+       "version": "13.0.5-007"
+      },
+      {
+       "status": "affected",
+       "version": "13.5.4-038"
+      },
+      {
+       "status": "affected",
+       "version": "14.2.1-020"
+      },
+      {
+       "status": "affected",
+       "version": "14.3.0-032"
+      },
+      {
+       "status": "affected",
+       "version": "15.0.0-104"
+      },
+      {
+       "status": "affected",
+       "version": "15.0.1-030"
+      },
+      {
+       "status": "affected",
+       "version": "15.5.0-048"
+      },
+      {
+       "status": "affected",
+       "version": "15.5.1-055"
+      },
+      {
+       "status": "affected",
+       "version": "15.5.2-018"
+      },
+      {
+       "status": "affected",
+       "version": "16.0.0-050"
+      },
+      {
+       "status": "affected",
+       "version": "15.0.3-002"
+      },
+      {
+       "status": "affected",
+       "version": "16.0.0-054"
+      },
+      {
+       "status": "affected",
+       "version": "15.5.3-022"
+      },
+      {
+       "status": "affected",
+       "version": "16.0.1-017"
+      },
+      {
+       "status": "affected",
+       "version": "15.5.4-012"
+      },
+      {
+       "status": "affected",
+       "version": "16.0.4-016"
+      },
+      {
+       "status": "affected",
+       "version": "15.0.5-016"
+      },
+      {
+       "status": "affected",
+       "version": "16.0.2-112"
+      },
+      {
+       "status": "affected",
+       "version": "16.0.3-044"
+      },
+      {
+       "status": "affected",
+       "version": "16.5.0-780"
+      },
+      {
+       "status": "affected",
+       "version": "15.5.5-014"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-10T04:56:59.398Z"
   },
   {
    "cve": "CVE-2026-131914",
@@ -230167,6 +230282,172 @@
    "record_updated": "2026-12-05T04:55:25.539Z"
   },
   {
+   "cve": "CVE-2026-142748",
+   "products": [
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "Windows 11 version 26H1"
+     ],
+     "product": "Microsoft .NET Framework 3.5",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "2.0.50727.9192",
+       "status": "affected",
+       "version": "3.5.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "Windows 10 version 1607",
+      "Windows Server 2016",
+      "Windows Server 2019"
+     ],
+     "product": "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "2.0.50727.8990 AND 4.7.4152.0",
+       "status": "affected",
+       "version": "3.0.0.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "Windows 10 version 1809"
+     ],
+     "product": "Microsoft .NET Framework 3.5 AND 4.7.2",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "2.0.50727.9077 AND 4.7.4152.0",
+       "status": "affected",
+       "version": "4.7.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "Windows 10 version 1809",
+      "Windows 10 version 21H2",
+      "Windows 10 version 22H2",
+      "Windows Server 2019",
+      "Windows Server 2022"
+     ],
+     "product": "Microsoft .NET Framework 3.5 AND 4.8",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "2.0.50727.9077 AND 4.8.4813.0",
+       "status": "affected",
+       "version": "4.8.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "Windows 10 version 21H2",
+      "Windows 10 version 22H2",
+      "Windows 11 version 24H2",
+      "Windows 11 version 25H2",
+      "Windows 11 version 26H2",
+      "Windows Server 2022",
+      "Windows Server 2025"
+     ],
+     "product": "Microsoft .NET Framework 3.5 AND 4.8.1",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "2.0.50727.9192 AND 4.8.9366.0",
+       "status": "affected",
+       "version": "4.8.1",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "Windows 10 version 1607",
+      "Windows Server 2016"
+     ],
+     "product": "Microsoft .NET Framework 4.8",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "4.8.4813.0",
+       "status": "affected",
+       "version": "4.8.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "Windows 11 version 26H1"
+     ],
+     "product": "Microsoft .NET Framework 4.8.1",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "4.8.9366.0",
+       "status": "affected",
+       "version": "4.8.0.0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-10T04:55:40.546Z"
+  },
+  {
+   "cve": "CVE-2026-144435",
+   "products": [
+    {
+     "default_status": "unknown",
+     "modules": [
+      "Web Interface"
+     ],
+     "platforms": [
+      "All"
+     ],
+     "product": "F5 AI Guardrails and Red Team",
+     "source": "cna",
+     "vendor": "F5",
+     "versions": [
+      {
+       "less_than": "10.160.5.1",
+       "status": "affected",
+       "version": "10.102.0.7",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-10T04:57:00.537Z"
+  },
+  {
    "cve": "CVE-2026-145693",
    "products": [
     {
@@ -230187,6 +230468,62 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2026-12-07T20:58:24.017Z"
+  },
+  {
+   "cve": "CVE-2026-145717",
+   "products": [
+    {
+     "default_status": "unknown",
+     "modules": [
+      "APM"
+     ],
+     "product": "BIG-IP",
+     "source": "cna",
+     "vendor": "F5",
+     "versions": [
+      {
+       "less_than": "21.1.0.4.0.48.3-EHF",
+       "status": "affected",
+       "version": "21.1.0",
+       "version_type": "custom"
+      },
+      {
+       "changes": [
+        {
+         "at": "17.5.1.11.0.177.12-EHF",
+         "status": "unaffected"
+        },
+        {
+         "at": "17.5.1.10.0.104.35-EHF",
+         "status": "unaffected"
+        }
+       ],
+       "less_than": "*",
+       "status": "affected",
+       "version": "17.5.0",
+       "version_type": "custom"
+      },
+      {
+       "changes": [
+        {
+         "at": "17.1.3.7.0.57.4-EHF",
+         "status": "unaffected"
+        },
+        {
+         "at": "17.1.3.6.0.17.20-EHF",
+         "status": "unaffected"
+        }
+       ],
+       "less_than": "*",
+       "status": "affected",
+       "version": "17.1.0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-10T04:57:01.538Z"
   },
   {
    "cve": "CVE-2026-15409",
@@ -244685,6 +245022,41 @@
    "record_updated": "2026-08-04T03:56:03.047Z"
   },
   {
+   "cve": "CVE-2026-23871",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "WhatsApp Business for Android",
+     "source": "cna",
+     "vendor": "Facebook",
+     "versions": [
+      {
+       "less_than": "2.26.17.4",
+       "status": "affected",
+       "version": "2.20.198.3",
+       "version_type": "semver"
+      }
+     ]
+    },
+    {
+     "default_status": "unaffected",
+     "product": "WhatsApp for Android",
+     "source": "cna",
+     "vendor": "Facebook",
+     "versions": [
+      {
+       "less_than": "2.26.17.4",
+       "status": "affected",
+       "version": "2.20.198.3",
+       "version_type": "semver"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-10T04:55:41.865Z"
+  },
+  {
    "cve": "CVE-2026-24061",
    "products": [
     {
@@ -254147,6 +254519,369 @@
    "record_updated": "2026-04-02T03:55:36.436Z"
   },
   {
+   "cve": "CVE-2026-52910",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "Linux",
+     "source": "cna",
+     "vendor": "Linux",
+     "versions": [
+      {
+       "less_than": "08264d5bba0bdd3a79bc2984fee09286aba0c4eb",
+       "status": "affected",
+       "version": "538950a1b7527a0a52ccd9337e3fcd304f027f13",
+       "version_type": "git"
+      },
+      {
+       "less_than": "fec41484e7c2aa7ded44c541bba98872be937754",
+       "status": "affected",
+       "version": "538950a1b7527a0a52ccd9337e3fcd304f027f13",
+       "version_type": "git"
+      },
+      {
+       "less_than": "c3e3fddda6b5d9ba505d218b4055e7d8a282ac57",
+       "status": "affected",
+       "version": "538950a1b7527a0a52ccd9337e3fcd304f027f13",
+       "version_type": "git"
+      },
+      {
+       "less_than": "f8b8f1d4bb76098e87b8269a0631019648330e6d",
+       "status": "affected",
+       "version": "538950a1b7527a0a52ccd9337e3fcd304f027f13",
+       "version_type": "git"
+      },
+      {
+       "less_than": "298db6167f81e9c470a57cf652e4e47757b4293e",
+       "status": "affected",
+       "version": "538950a1b7527a0a52ccd9337e3fcd304f027f13",
+       "version_type": "git"
+      },
+      {
+       "less_than": "87dfb977bdb6eaa47e9993a34e18f44970f88b1f",
+       "status": "affected",
+       "version": "538950a1b7527a0a52ccd9337e3fcd304f027f13",
+       "version_type": "git"
+      },
+      {
+       "less_than": "90e47dc5c572d1c73971ac51c7428803f42b78eb",
+       "status": "affected",
+       "version": "538950a1b7527a0a52ccd9337e3fcd304f027f13",
+       "version_type": "git"
+      },
+      {
+       "less_than": "18fc650ccd7fe3376eca89203668cfb8268f60df",
+       "status": "affected",
+       "version": "538950a1b7527a0a52ccd9337e3fcd304f027f13",
+       "version_type": "git"
+      }
+     ]
+    },
+    {
+     "default_status": "affected",
+     "product": "Linux",
+     "source": "cna",
+     "vendor": "Linux",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "4.5"
+      },
+      {
+       "less_than": "4.5",
+       "status": "unaffected",
+       "version": "0",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "5.10.*",
+       "status": "unaffected",
+       "version": "5.10.259",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "5.15.*",
+       "status": "unaffected",
+       "version": "5.15.210",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "6.1.*",
+       "status": "unaffected",
+       "version": "6.1.176",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "6.6.*",
+       "status": "unaffected",
+       "version": "6.6.143",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "6.12.*",
+       "status": "unaffected",
+       "version": "6.12.94",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "6.18.*",
+       "status": "unaffected",
+       "version": "6.18.36",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "7.0.*",
+       "status": "unaffected",
+       "version": "7.0.13",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "*",
+       "status": "unaffected",
+       "version": "7.1",
+       "version_type": "original_commit_for_fix"
+      }
+     ]
+    },
+    {
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:10"
+     ],
+     "default_status": "affected",
+     "product": "Red Hat Enterprise Linux 10",
+     "source": "adp:redhat-SADP",
+     "vendor": "Red Hat",
+     "versions": []
+    },
+    {
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:6"
+     ],
+     "default_status": "unknown",
+     "product": "Red Hat Enterprise Linux 6",
+     "source": "adp:redhat-SADP",
+     "vendor": "Red Hat",
+     "versions": []
+    },
+    {
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:7"
+     ],
+     "default_status": "unaffected",
+     "product": "Red Hat Enterprise Linux 7",
+     "source": "adp:redhat-SADP",
+     "vendor": "Red Hat",
+     "versions": []
+    },
+    {
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:7"
+     ],
+     "default_status": "unaffected",
+     "product": "Red Hat Enterprise Linux 7",
+     "source": "adp:redhat-SADP",
+     "vendor": "Red Hat",
+     "versions": []
+    },
+    {
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:8"
+     ],
+     "default_status": "affected",
+     "product": "Red Hat Enterprise Linux 8",
+     "source": "adp:redhat-SADP",
+     "vendor": "Red Hat",
+     "versions": []
+    },
+    {
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:8"
+     ],
+     "default_status": "affected",
+     "product": "Red Hat Enterprise Linux 8",
+     "source": "adp:redhat-SADP",
+     "vendor": "Red Hat",
+     "versions": []
+    },
+    {
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:9"
+     ],
+     "default_status": "affected",
+     "product": "Red Hat Enterprise Linux 9",
+     "source": "adp:redhat-SADP",
+     "vendor": "Red Hat",
+     "versions": []
+    },
+    {
+     "cpes": [
+      "cpe:/o:redhat:enterprise_linux:9"
+     ],
+     "default_status": "affected",
+     "product": "Red Hat Enterprise Linux 9",
+     "source": "adp:redhat-SADP",
+     "vendor": "Red Hat",
+     "versions": []
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AB0)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "V3.1.6",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AB0)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "V3.1.7",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AC0)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "V3.1.6",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AC0)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "V3.1.7",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AB0)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "V3.1.6",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AB0)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "V3.1.7",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AC0)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "V3.1.6",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AC0)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "V3.1.7",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC S7-1500 TM MFP - GNU/Linux subsystem",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIPLUS S7-1500 CPU 1518-4 PN/DP MFP (6AG1518-4AX00-4AC0)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "V3.1.6",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIPLUS S7-1500 CPU 1518-4 PN/DP MFP (6AG1518-4AX00-4AC0)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "V3.1.7",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-10T04:55:43.166Z"
+  },
+  {
    "cve": "CVE-2026-53266",
    "products": [
     {
@@ -254425,7 +255160,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-10-15T01:23:25.441Z"
+   "record_updated": "2026-12-08T12:56:55.889Z"
   },
   {
    "cve": "CVE-2026-5430",
@@ -261911,6 +262646,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-09T15:21:03Z",
+ "kev_generated_at": "2026-12-10T05:09:58Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }

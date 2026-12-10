@@ -1,19 +1,143 @@
 {
   "feed": "exploited-cve-watchlist",
-  "generated_at": "2026-12-09T15:21:03Z",
+  "generated_at": "2026-12-10T05:09:58Z",
   "source": "CISA KEV + FIRST EPSS",
-  "total_kev": 1815,
-  "count": 502,
+  "total_kev": 1821,
+  "count": 506,
   "enrichment": {
-    "epss_available": 1815,
-    "epss_missing": 0,
-    "epss_coverage": 1.0,
+    "epss_available": 1818,
+    "epss_missing": 3,
+    "epss_coverage": 0.9984,
     "epss_failed_requests": 0,
     "previous_epss_coverage": 1.0,
     "status": "ok",
     "reasons": []
   },
   "items": [
+    {
+      "cve": "CVE-2026-52910",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
+      "description": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentially obtain root-level execution.",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": false,
+      "cwes": [
+        "CWE-362"
+      ],
+      "epss": 0.00157,
+      "epss_percentile": 0.04979,
+      "epss_date": "2026-12-09",
+      "india_relevance": "medium",
+      "relevance_match": "linux kernel",
+      "watchlist": true,
+      "tags": [],
+      "sources": [
+        {
+          "title": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD - CVE-2026-52910",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-145717",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+      "description": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": false,
+      "cwes": [
+        "CWE-95"
+      ],
+      "epss": null,
+      "epss_percentile": null,
+      "epss_date": null,
+      "india_relevance": "high",
+      "relevance_match": "f5",
+      "watchlist": true,
+      "tags": [],
+      "sources": [
+        {
+          "title": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD - CVE-2026-145717",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-144435",
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+      "description": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-23",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": false,
+      "cwes": [
+        "CWE-918"
+      ],
+      "epss": null,
+      "epss_percentile": null,
+      "epss_date": null,
+      "india_relevance": "high",
+      "relevance_match": "f5",
+      "watchlist": true,
+      "tags": [],
+      "sources": [
+        {
+          "title": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD - CVE-2026-144435",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-131530",
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+      "description": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+      "date_added": "2026-12-09",
+      "due_date": "2026-12-12",
+      "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "known_ransomware": false,
+      "cwes": [
+        "CWE-95"
+      ],
+      "epss": null,
+      "epss_percentile": null,
+      "epss_date": null,
+      "india_relevance": "high",
+      "relevance_match": "cisco secure",
+      "watchlist": true,
+      "tags": [],
+      "sources": [
+        {
+          "title": "CISA KEV",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+        },
+        {
+          "title": "NVD - CVE-2026-131530",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+        }
+      ]
+    },
     {
       "cve": "CVE-2026-145693",
       "vendor": "Microsoft",
