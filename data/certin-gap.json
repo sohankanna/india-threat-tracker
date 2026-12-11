@@ -1,6 +1,6 @@
 {
   "feed": "certin-gap",
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-11",
   "window_start": "2026-01-01",
   "scan_complete": false,
   "scanned": {
@@ -11,17 +11,17 @@
   },
   "method": "India-relevant (high/medium) CISA KEV entries added since window_start, matched by CVE ID against CERT-In vulnerability notes (CIVN). lag_days = first CERT-In note date minus KEV date; negative means CERT-In published first. 'no-note' is only used once every note in the window has been checked.",
   "summary": {
-    "kev_considered": 167,
+    "kev_considered": 168,
     "covered": 1,
     "no_note": 0,
-    "pending": 166,
+    "pending": 167,
     "certin_first": 0,
     "same_day": 0,
     "kev_first": 1,
     "median_lag_days": 1,
     "high_relevance_without_note": 0
   },
-  "count": 167,
+  "count": 168,
   "items": [
     {
       "cve": "CVE-2026-147577",
@@ -43,6 +43,18 @@
       "kev_added": "2026-12-10",
       "known_ransomware": false,
       "epss": 0.01662,
+      "status": "pending",
+      "certin": [],
+      "lag_days": null
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "vendor": "Microsoft",
+      "product": "Windows",
+      "india_relevance": "medium",
+      "kev_added": "2026-12-10",
+      "known_ransomware": false,
+      "epss": null,
       "status": "pending",
       "certin": [],
       "lag_days": null

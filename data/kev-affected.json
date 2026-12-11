@@ -1,10 +1,10 @@
 {
  "coverage": {
   "fetch_failures_this_run": 0,
-  "kev_cves": 1824,
-  "records_published": 1824,
+  "kev_cves": 1825,
+  "records_published": 1825,
   "unavailable": 0,
-  "with_version_entries": 1824
+  "with_version_entries": 1825
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -194391,7 +194391,7 @@
      "vendor": "Siemens",
      "versions": [
       {
-       "less_than": "*",
+       "less_than": "V2611",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -194400,7 +194400,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-07-14T12:39:19.935Z"
+   "record_updated": "2026-12-08T12:37:23.679Z"
   },
   {
    "cve": "CVE-2025-11371",
@@ -213730,7 +213730,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-10T12:37:22.469Z"
+   "record_updated": "2026-12-08T12:41:18.438Z"
   },
   {
    "cve": "CVE-2025-4008",
@@ -221523,6 +221523,278 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2026-10-07T17:59:50.001Z"
+  },
+  {
+   "cve": "CVE-2026-105519",
+   "products": [
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "32-bit Systems",
+      "x64-based Systems"
+     ],
+     "product": "Windows 10 Version 1607",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.14393.9784",
+       "status": "affected",
+       "version": "10.0.14393.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "32-bit Systems",
+      "x64-based Systems"
+     ],
+     "product": "Windows 10 Version 1809",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.17763.9625",
+       "status": "affected",
+       "version": "10.0.17763.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "32-bit Systems",
+      "ARM64-based Systems",
+      "x64-based Systems"
+     ],
+     "product": "Windows 10 Version 21H2",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.19044.7943",
+       "status": "affected",
+       "version": "10.0.19044.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "32-bit Systems",
+      "ARM64-based Systems",
+      "x64-based Systems"
+     ],
+     "product": "Windows 10 Version 22H2",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.19045.7943",
+       "status": "affected",
+       "version": "10.0.19045.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "ARM64-based Systems",
+      "x64-based Systems"
+     ],
+     "product": "Windows 11 Version 24H2",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.26100.10251",
+       "status": "affected",
+       "version": "10.0.26100.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "ARM64-based Systems",
+      "x64-based Systems"
+     ],
+     "product": "Windows 11 Version 25H2",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.26200.10251",
+       "status": "affected",
+       "version": "10.0.26200.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "ARM64-based Systems",
+      "x64-based Systems"
+     ],
+     "product": "Windows 11 version 26H1",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.28000.3782",
+       "status": "affected",
+       "version": "10.0.28000.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "ARM64-based Systems",
+      "x64-based Systems"
+     ],
+     "product": "Windows 11 Version 26H2",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.26300.10251",
+       "status": "affected",
+       "version": "10.0.26300.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "x64-based Systems"
+     ],
+     "product": "Windows Server 2016",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.14393.9784",
+       "status": "affected",
+       "version": "10.0.14393.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "x64-based Systems"
+     ],
+     "product": "Windows Server 2016 (Server Core installation)",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.14393.9784",
+       "status": "affected",
+       "version": "10.0.14393.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "x64-based Systems"
+     ],
+     "product": "Windows Server 2019",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.17763.9625",
+       "status": "affected",
+       "version": "10.0.17763.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "x64-based Systems"
+     ],
+     "product": "Windows Server 2019 (Server Core installation)",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.17763.9625",
+       "status": "affected",
+       "version": "10.0.17763.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "x64-based Systems"
+     ],
+     "product": "Windows Server 2022",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.20348.6019",
+       "status": "affected",
+       "version": "10.0.20348.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "x64-based Systems"
+     ],
+     "product": "Windows Server 2025",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.26100.34034",
+       "status": "affected",
+       "version": "10.0.26100.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "x64-based Systems"
+     ],
+     "product": "Windows Server 2025 (Server Core installation)",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "10.0.26100.34034",
+       "status": "affected",
+       "version": "10.0.26100.0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-11T04:56:27.551Z"
   },
   {
    "cve": "CVE-2026-106931",
@@ -231019,7 +231291,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-10T04:57:00.537Z"
+   "record_updated": "2026-12-10T18:05:08.801Z"
   },
   {
    "cve": "CVE-2026-145693",
@@ -231041,7 +231313,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-07T20:58:24.017Z"
+   "record_updated": "2026-12-10T21:27:41.037Z"
   },
   {
    "cve": "CVE-2026-145717",
@@ -246538,62 +246810,6 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC AX Runtime Core Linux Common Debian",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "*",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "SIMATIC AX Runtime Core Linux Common Debian arm64",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "*",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "SIMATIC AX Runtime Core Linux Platform Container Common Debian Development",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "*",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "SIMATIC AX Runtime Core Linux VMWare Development",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "*",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
      "product": "SIMATIC CN 4100",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
@@ -246608,7 +246824,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1000 Unified Basic",
+     "product": "SIMATIC HMI MTP1000 Unified Basic (6AV2123-3KB32-0AW0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246622,7 +246838,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1000 Unified Comfort Panel",
+     "product": "SIMATIC HMI MTP1000 Unified Comfort Panel (6AV2128-3KB06-0AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246636,7 +246852,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1000 Unified Comfort Panel hygienic",
+     "product": "SIMATIC HMI MTP1000 Unified Comfort Panel hygienic (6AV2128-3KB40-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246650,7 +246866,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1000 Unified Comfort Panel hygienic neutral design",
+     "product": "SIMATIC HMI MTP1000 Unified Comfort Panel hygienic neutral design (6AV2128-3KB70-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246664,7 +246880,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1000, Unified Comfort Panel neutral",
+     "product": "SIMATIC HMI MTP1000, Unified Comfort Panel neutral (6AV2128-3KB36-0AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246678,7 +246894,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1200 Comfort Pro for stand (expandable, flange at the bottom)",
+     "product": "SIMATIC HMI MTP1200 Comfort Pro for stand (expandable, flange at the bottom) (6AV2128-3MB27-1BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246692,7 +246908,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1200 Comfort Pro for support arm (expandable, round tube) and extension unit",
+     "product": "SIMATIC HMI MTP1200 Comfort Pro for support arm (expandable, round tube) and extension unit (6AV2128-3MB27-0BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246706,7 +246922,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1200 Comfort Pro for support arm (not extendable, flange on top)",
+     "product": "SIMATIC HMI MTP1200 Comfort Pro for support arm (not extendable, flange on top) (6AV2128-3MB27-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246720,7 +246936,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1200 Comfort Pro neutral design for stand (expandable, flange at the bottom)",
+     "product": "SIMATIC HMI MTP1200 Comfort Pro neutral design for stand (expandable, flange at the bottom) (6AV2128-3MB57-1BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246734,7 +246950,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1200 Comfort Pro neutral design for support arm (expandable, round tube) and extension",
+     "product": "SIMATIC HMI MTP1200 Comfort Pro neutral design for support arm (expandable, round tube) and extension (6AV2128-3MB57-0BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246748,7 +246964,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1200 Comfort Pro neutral design for support arm (not extendable, flange on top)",
+     "product": "SIMATIC HMI MTP1200 Comfort Pro neutral design for support arm (not extendable, flange on top) (6AV2128-3MB57-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246762,7 +246978,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1200 Unified Basic",
+     "product": "SIMATIC HMI MTP1200 Unified Basic (6AV2123-3MB32-0AW0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246776,7 +246992,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1200 Unified Comfort Panel",
+     "product": "SIMATIC HMI MTP1200 Unified Comfort Panel (6AV2128-3MB06-0AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246790,7 +247006,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1200 Unified Comfort Panel hygienic",
+     "product": "SIMATIC HMI MTP1200 Unified Comfort Panel hygienic (6AV2128-3MB40-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246804,7 +247020,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1200 Unified Comfort Panel hygienic neutral design",
+     "product": "SIMATIC HMI MTP1200 Unified Comfort Panel hygienic neutral design (6AV2128-3MB70-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246818,7 +247034,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1200 Unified Comfort Panel neutral design",
+     "product": "SIMATIC HMI MTP1200 Unified Comfort Panel neutral design (6AV2128-3MB36-0AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246832,7 +247048,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1500 Comfort Pro for stand (expandable, flange at the bottom)",
+     "product": "SIMATIC HMI MTP1500 Comfort Pro for stand (expandable, flange at the bottom) (6AV2128-3QB27-1BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246846,7 +247062,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1500 Comfort Pro for support arm (expandable, round tube) and extension unit",
+     "product": "SIMATIC HMI MTP1500 Comfort Pro for support arm (expandable, round tube) and extension unit (6AV2128-3QB27-0BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246860,7 +247076,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1500 Comfort Pro for support arm (not extendable, flange on top)",
+     "product": "SIMATIC HMI MTP1500 Comfort Pro for support arm (not extendable, flange on top) (6AV2128-3QB27-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246874,7 +247090,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1500 Comfort Pro neutral design for stand (expandable, flange at the bottom)",
+     "product": "SIMATIC HMI MTP1500 Comfort Pro neutral design for stand (expandable, flange at the bottom) (6AV2128-3QB57-1BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246888,7 +247104,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1500 Comfort Pro neutral design for support arm (expandable, round tube) and extension",
+     "product": "SIMATIC HMI MTP1500 Comfort Pro neutral design for support arm (expandable, round tube) and extension (6AV2128-3QB57-0BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246902,7 +247118,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1500 Comfort Pro neutral design for support arm (not extendable, flange on top)",
+     "product": "SIMATIC HMI MTP1500 Comfort Pro neutral design for support arm (not extendable, flange on top) (6AV2128-3QB57-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246916,7 +247132,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1500 Unified Comfort Panel",
+     "product": "SIMATIC HMI MTP1500 Unified Comfort Panel (6AV2128-3QB06-0AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246930,7 +247146,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1500 Unified Comfort Panel hygienic",
+     "product": "SIMATIC HMI MTP1500 Unified Comfort Panel hygienic (6AV2128-3QB40-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246944,7 +247160,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1500 Unified Comfort Panel hygienic neutral design",
+     "product": "SIMATIC HMI MTP1500 Unified Comfort Panel hygienic neutral design (6AV2128-3QB70-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246958,7 +247174,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1500 Unified Comfort Panel neutral design",
+     "product": "SIMATIC HMI MTP1500 Unified Comfort Panel neutral design (6AV2128-3QB36-0AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246972,7 +247188,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1900 Comfort Pro for stand (expandable, flange at the bottom)",
+     "product": "SIMATIC HMI MTP1900 Comfort Pro for stand (expandable, flange at the bottom) (6AV2128-3UB27-1BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -246986,7 +247202,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1900 Comfort Pro for support arm (expandable, round tube) and extension unit",
+     "product": "SIMATIC HMI MTP1900 Comfort Pro for support arm (expandable, round tube) and extension unit (6AV2128-3UB27-0BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247000,7 +247216,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1900 Comfort Pro for support arm (not extendable, flange on top)",
+     "product": "SIMATIC HMI MTP1900 Comfort Pro for support arm (not extendable, flange on top) (6AV2128-3UB27-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247014,7 +247230,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1900 Comfort Pro neutral design for stand (expandable, flange at the bottom)",
+     "product": "SIMATIC HMI MTP1900 Comfort Pro neutral design for stand (expandable, flange at the bottom) (6AV2128-3UB57-1BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247028,7 +247244,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1900 Comfort Pro neutral design for support arm (expandable, round tube) and extension",
+     "product": "SIMATIC HMI MTP1900 Comfort Pro neutral design for support arm (expandable, round tube) and extension (6AV2128-3UB57-0BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247042,7 +247258,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1900 Comfort Pro neutral design for support arm (not extendable, flange on top)",
+     "product": "SIMATIC HMI MTP1900 Comfort Pro neutral design for support arm (not extendable, flange on top) (6AV2128-3UB57-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247056,7 +247272,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1900 Unified Comfort Panel",
+     "product": "SIMATIC HMI MTP1900 Unified Comfort Panel (6AV2128-3UB06-0AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247070,7 +247286,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1900 Unified Comfort Panel hygienic",
+     "product": "SIMATIC HMI MTP1900 Unified Comfort Panel hygienic (6AV2128-3UB40-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247084,7 +247300,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1900 Unified Comfort Panel hygienic neutral design",
+     "product": "SIMATIC HMI MTP1900 Unified Comfort Panel hygienic neutral design (6AV2128-3UB70-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247098,7 +247314,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP1900 Unified Comfort Panel neutral design",
+     "product": "SIMATIC HMI MTP1900 Unified Comfort Panel neutral design (6AV2128-3UB36-0AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247112,7 +247328,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP2200 Comfort Pro for stand (expandable, flange at the bottom)",
+     "product": "SIMATIC HMI MTP2200 Comfort Pro for stand (expandable, flange at the bottom) (6AV2128-3XB27-1BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247126,7 +247342,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP2200 Comfort Pro for support arm (expandable, round tube) and extension unit",
+     "product": "SIMATIC HMI MTP2200 Comfort Pro for support arm (expandable, round tube) and extension unit (6AV2128-3XB27-0BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247140,7 +247356,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP2200 Comfort Pro for support arm (not extendable, flange on top)",
+     "product": "SIMATIC HMI MTP2200 Comfort Pro for support arm (not extendable, flange on top) (6AV2128-3XB27-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247154,7 +247370,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP2200 Comfort Pro neutral design for stand (expandable, flange at the bottom)",
+     "product": "SIMATIC HMI MTP2200 Comfort Pro neutral design for stand (expandable, flange at the bottom) (6AV2128-3XB57-1BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247168,7 +247384,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP2200 Comfort Pro neutral design for support arm (expandable, round tube) and extension",
+     "product": "SIMATIC HMI MTP2200 Comfort Pro neutral design for support arm (expandable, round tube) and extension (6AV2128-3XB57-0BX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247182,7 +247398,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP2200 Comfort Pro neutral design for support arm (not extendable, flange on top)",
+     "product": "SIMATIC HMI MTP2200 Comfort Pro neutral design for support arm (not extendable, flange on top) (6AV2128-3XB57-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247196,7 +247412,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP2200 Unified Comfort Hygienic",
+     "product": "SIMATIC HMI MTP2200 Unified Comfort Hygienic (6AV2128-3XB40-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247210,7 +247426,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP2200 Unified Comfort Hygienic neutral design",
+     "product": "SIMATIC HMI MTP2200 Unified Comfort Hygienic neutral design (6AV2128-3XB70-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247224,7 +247440,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP2200 Unified Comfort Panel",
+     "product": "SIMATIC HMI MTP2200 Unified Comfort Panel (6AV2128-3XB06-0AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247238,7 +247454,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP2200 Unified Comfort Panel neutral design",
+     "product": "SIMATIC HMI MTP2200 Unified Comfort Panel neutral design (6AV2128-3XB36-0AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247252,7 +247468,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP400 Unified Basic",
+     "product": "SIMATIC HMI MTP400 Unified Basic (6AV2123-3DB32-0AW0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247266,7 +247482,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP700 Unified Basic",
+     "product": "SIMATIC HMI MTP700 Unified Basic (6AV2123-3GB32-0AW0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247280,7 +247496,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP700 Unified Comfort Panel",
+     "product": "SIMATIC HMI MTP700 Unified Comfort Panel (6AV2128-3GB06-0AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247294,7 +247510,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP700 Unified Comfort Panel hygienic neutral design",
+     "product": "SIMATIC HMI MTP700 Unified Comfort Panel hygienic neutral design (6AV2128-3GB40-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247308,7 +247524,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP700 Unified Comfort Panel hygienic neutral design",
+     "product": "SIMATIC HMI MTP700 Unified Comfort Panel hygienic neutral design (6AV2128-3GB70-0AX0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247322,7 +247538,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC HMI MTP700, Unified Comfort Panel neutral design",
+     "product": "SIMATIC HMI MTP700, Unified Comfort Panel neutral design (6AV2128-3GB36-0AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247336,12 +247552,12 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC IoT2050 Advanced",
+     "product": "SIMATIC IoT2050 Advanced (6ES7647-0BA00-1YA2)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
       {
-       "less_than": "*",
+       "less_than": "V4.3.4-1",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -247350,12 +247566,12 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC IPC Industrial Edge Device OS (IED-OS)",
+     "product": "SIMATIC IoT2050 Advanced (6ES7647-0BA00-1YA2)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
       {
-       "less_than": "*",
+       "less_than": "V1.6",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -247364,7 +247580,91 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP",
+     "product": "SIMATIC IoT2050 Basic (6ES7647-0BA00-0YA2)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V4.3.4-1",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IoT2050 Basic (6ES7647-0BA00-0YA2)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V1.6",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IoT2050 M.2 (6ES7647-0BB00-1YA2)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V4.3.4-1",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IoT2050 M.2 (6ES7647-0BB00-1YA2)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V1.6",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IoT2050 SM (6ES7647-0CA00-1AA2)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V4.3.4-1",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IoT2050 SM (6ES7647-0CA00-1AA2)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V1.6",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AB0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247378,7 +247678,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP",
+     "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AB0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247392,7 +247692,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP",
+     "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AC0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247406,7 +247706,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP",
+     "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP (6ES7518-4AX00-1AC0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247420,7 +247720,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP",
+     "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AB0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247434,7 +247734,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP",
+     "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AB0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247448,7 +247748,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP",
+     "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AC0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247462,7 +247762,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP",
+     "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP (6ES7518-4FX00-1AC0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247476,12 +247776,12 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIMATIC S7-1500 TM MFP",
+     "product": "SIMATIC S7-1500 TM MFP (6ES7558-1AA00-0AB0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
       {
-       "less_than": "*",
+       "less_than": "V1.1.1",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -247504,7 +247804,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIPLUS HMI MTP1000 Unified Basic",
+     "product": "SIPLUS HMI MTP1000 Unified Basic (6AG1123-3KB32-2AW0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247518,7 +247818,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIPLUS HMI MTP1000 Unified Comfort",
+     "product": "SIPLUS HMI MTP1000 Unified Comfort (6AG1128-3KB06-4AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247532,7 +247832,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIPLUS HMI MTP1200 Unified Basic",
+     "product": "SIPLUS HMI MTP1200 Unified Basic (6AG1123-3MB32-2AW0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247546,7 +247846,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIPLUS HMI MTP1200 Unified Comfort",
+     "product": "SIPLUS HMI MTP1200 Unified Comfort (6AG1128-3MB06-4AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247560,7 +247860,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIPLUS HMI MTP400 Unified Basic",
+     "product": "SIPLUS HMI MTP400 Unified Basic (6AG1123-3DB32-2AW0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247574,7 +247874,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIPLUS HMI MTP700 Unified Basic",
+     "product": "SIPLUS HMI MTP700 Unified Basic (6AG1123-3GB32-2AW0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247588,7 +247888,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIPLUS HMI MTP700 Unified Comfort",
+     "product": "SIPLUS HMI MTP700 Unified Comfort (6AG1128-3GB06-4AX1)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247602,7 +247902,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIPLUS S7-1500 CPU 1518-4 PN/DP MFP",
+     "product": "SIPLUS S7-1500 CPU 1518-4 PN/DP MFP (6AG1518-4AX00-4AC0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -247616,7 +247916,7 @@
     },
     {
      "default_status": "unknown",
-     "product": "SIPLUS S7-1500 CPU 1518-4 PN/DP MFP",
+     "product": "SIPLUS S7-1500 CPU 1518-4 PN/DP MFP (6AG1518-4AX00-4AC0)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -248253,7 +248553,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-10-15T01:16:12.771Z"
+   "record_updated": "2026-12-08T12:49:02.482Z"
   },
   {
    "cve": "CVE-2026-32201",
@@ -263319,6 +263619,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-10T17:10:43Z",
+ "kev_generated_at": "2026-12-11T07:13:48Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
