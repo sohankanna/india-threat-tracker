@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "74a9a066-45d6-5733-b74d-7e6f4cf77e8b",
   "info": "India Threat Tracker: new lookalike domains of Indian banks, payment apps and government sites (leads, not verified)",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "threat_level_id": "3",
   "analysis": "2",
-  "timestamp": "1796860800",
-  "publish_timestamp": "1796860800",
+  "timestamp": "1796947200",
+  "publish_timestamp": "1796947200",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -21,17 +21,6 @@
    }
   ],
   "Attribute": [
-   {
-    "uuid": "9351275e-b2a7-51be-9eb2-8f58c262a30f",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "axisbank.org",
-    "to_ids": false,
-    "comment": "Lookalike of Axis Bank (tld-swap), first seen 2026-11-10, first TLS certificate 2023-03-14. Lead, not verified.",
-    "timestamp": "1794268800",
-    "distribution": "5",
-    "disable_correlation": false
-   },
    {
     "uuid": "3a1a4b6c-05a2-5a58-b312-d7b5cc3fe2be",
     "type": "domain",
@@ -183,6 +172,17 @@
     "to_ids": false,
     "comment": "Lookalike of State Bank of India (dictionary), first seen 2026-12-10. Lead, not verified.",
     "timestamp": "1796860800",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "bd84eecb-20e7-5cfa-bd8f-3c45eecf71fb",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "parivahan.live",
+    "to_ids": false,
+    "comment": "Lookalike of Parivahan / e-Challan (tld-swap), first seen 2026-12-11, first TLS certificate 2024-03-25. Lead, not verified.",
+    "timestamp": "1796947200",
     "distribution": "5",
     "disable_correlation": false
    }
