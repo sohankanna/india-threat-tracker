@@ -709,7 +709,7 @@
     "category": "External analysis",
     "value": "CVE-2010-1428",
     "to_ids": false,
-    "comment": "Red Hat JBoss; KEV 2022-05-25; EPSS 0.529; known ransomware use",
+    "comment": "Red Hat JBoss; KEV 2022-05-25; EPSS 0.545; known ransomware use",
     "timestamp": "1653436800",
     "distribution": "5",
     "disable_correlation": false
@@ -2227,7 +2227,7 @@
     "category": "External analysis",
     "value": "CVE-2026-56164",
     "to_ids": false,
-    "comment": "Microsoft SharePoint Server; KEV 2026-07-14; EPSS 0.773",
+    "comment": "Microsoft SharePoint Server; KEV 2026-07-14; EPSS 0.808",
     "timestamp": "1783987200",
     "distribution": "5",
     "disable_correlation": false
@@ -2700,7 +2700,7 @@
     "category": "External analysis",
     "value": "CVE-2026-123890",
     "to_ids": false,
-    "comment": "Broadcom VMware vCenter; KEV 2026-11-20; EPSS 0.049",
+    "comment": "Broadcom VMware vCenter; KEV 2026-11-20; EPSS 0.138",
     "timestamp": "1795132800",
     "distribution": "5",
     "disable_correlation": false
