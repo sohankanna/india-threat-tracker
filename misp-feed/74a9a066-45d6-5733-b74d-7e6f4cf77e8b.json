@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "74a9a066-45d6-5733-b74d-7e6f4cf77e8b",
   "info": "India Threat Tracker: new lookalike domains of Indian banks, payment apps and government sites (leads, not verified)",
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "threat_level_id": "3",
   "analysis": "2",
-  "timestamp": "1796947200",
-  "publish_timestamp": "1796947200",
+  "timestamp": "1797033600",
+  "publish_timestamp": "1797033600",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -183,6 +183,28 @@
     "to_ids": false,
     "comment": "Lookalike of Parivahan / e-Challan (tld-swap), first seen 2026-12-11, first TLS certificate 2024-03-25. Lead, not verified.",
     "timestamp": "1796947200",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "7c413e8d-0fbd-54dd-9c53-914f693a0f4e",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "indiapost.live",
+    "to_ids": false,
+    "comment": "Lookalike of India Post (tld-swap), first seen 2026-12-12, first TLS certificate 2020-01-02. Lead, not verified.",
+    "timestamp": "1797033600",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "e3beb72e-2b12-5d88-a6a3-33c78ff2459d",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "paytm-app.in",
+    "to_ids": false,
+    "comment": "Lookalike of Paytm (dictionary), first seen 2026-12-12. Lead, not verified.",
+    "timestamp": "1797033600",
     "distribution": "5",
     "disable_correlation": false
    }
