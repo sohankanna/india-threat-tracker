@@ -1,10 +1,10 @@
 {
  "coverage": {
   "fetch_failures_this_run": 0,
-  "kev_cves": 1825,
-  "records_published": 1825,
+  "kev_cves": 1826,
+  "records_published": 1826,
   "unavailable": 0,
-  "with_version_entries": 1825
+  "with_version_entries": 1826
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -94039,7 +94039,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-03T20:03:07.048Z"
+   "record_updated": "2026-12-11T08:59:19.294Z"
   },
   {
    "cve": "CVE-2023-25915",
@@ -216611,12 +216611,12 @@
     },
     {
      "default_status": "unknown",
-     "product": "RUGGEDCOM APE1808",
+     "product": "Fortinet FortiOS",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
       {
-       "less_than": "*",
+       "less_than": "V7.4.9",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -216625,7 +216625,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-10-15T01:09:26.767Z"
+   "record_updated": "2026-12-08T12:42:01.966Z"
   },
   {
    "cve": "CVE-2025-60710",
@@ -221953,7 +221953,7 @@
      "vendor": "Siemens",
      "versions": [
       {
-       "less_than": "*",
+       "less_than": "V2.001",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -221967,7 +221967,7 @@
      "vendor": "Siemens",
      "versions": [
       {
-       "less_than": "*",
+       "less_than": "V2.001",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -222124,20 +222124,6 @@
        "less_than": "*",
        "status": "unaffected",
        "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
-     "product": "CP61850 (6DD7050-0AA80)",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "*",
-       "status": "affected",
-       "version": "V3.5.4",
        "version_type": "custom"
       }
      ]
@@ -223153,6 +223139,20 @@
     {
      "default_status": "unknown",
      "product": "QuadView",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "unaffected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Questa One",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
      "versions": [
@@ -225067,10 +225067,24 @@
        "version_type": "custom"
       }
      ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "CP61850 (6DD7050-0AA80)",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "V3.6.1",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-24T11:35:44.357Z"
+   "record_updated": "2026-12-08T12:59:48.726Z"
   },
   {
    "cve": "CVE-2026-109619",
@@ -231105,7 +231119,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-10T16:10:12.419Z"
+   "record_updated": "2026-12-11T04:55:55.684Z"
   },
   {
    "cve": "CVE-2026-139934",
@@ -231125,6 +231139,53 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2026-12-05T04:55:25.539Z"
+  },
+  {
+   "cve": "CVE-2026-140097",
+   "products": [
+    {
+     "default_status": "unknown",
+     "product": "vite",
+     "source": "cna",
+     "vendor": "vitejs",
+     "versions": [
+      {
+       "status": "affected",
+       "version": ">= 4.0.0, < 6.4.6"
+      },
+      {
+       "status": "affected",
+       "version": ">= 7.0.0, < 7.3.8"
+      },
+      {
+       "status": "affected",
+       "version": ">= 8.0.0, < 8.1.7"
+      },
+      {
+       "status": "affected",
+       "version": ">= 8.2.0, < 8.2.5"
+      },
+      {
+       "status": "affected",
+       "version": ">= 8.3.0, < 8.3.7"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "vite-plus",
+     "source": "cna",
+     "vendor": "vitejs",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "< 1.5.1"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-12T04:55:16.003Z"
   },
   {
    "cve": "CVE-2026-142748",
@@ -257064,13 +257125,13 @@
      "versions": [
       {
        "status": "affected",
-       "version": ">= 3.3.0, < 3.15.0"
+       "version": ">= 3.10.0, < 3.15.0"
       }
      ]
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-19T21:14:59.808Z"
+   "record_updated": "2026-12-08T15:43:46.309Z"
   },
   {
    "cve": "CVE-2026-65400",
@@ -257173,7 +257234,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-23T21:47:07.828Z"
+   "record_updated": "2026-12-09T16:49:42.128Z"
   },
   {
    "cve": "CVE-2026-66384",
@@ -257622,7 +257683,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-23T21:47:25.430Z"
+   "record_updated": "2026-12-09T16:49:59.388Z"
   },
   {
    "cve": "CVE-2026-6973",
@@ -258082,14 +258143,14 @@
       {
        "less_than_or_equal": "4.30",
        "status": "affected",
-       "version": "*",
+       "version": "0",
        "version_type": "custom"
       }
      ]
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-10-07T18:27:31.678Z"
+   "record_updated": "2026-12-11T20:38:54.429Z"
   },
   {
    "cve": "CVE-2026-75650",
@@ -263619,6 +263680,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-11T18:34:50Z",
+ "kev_generated_at": "2026-12-12T07:10:11Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
