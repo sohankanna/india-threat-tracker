@@ -589,7 +589,7 @@
       "india_relevance": "high",
       "kev_added": "2026-09-22",
       "known_ransomware": false,
-      "epss": 0.32917,
+      "epss": 0.34909,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -613,7 +613,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-09-18",
       "known_ransomware": false,
-      "epss": 0.01247,
+      "epss": 0.01289,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1237,7 +1237,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-06-02",
       "known_ransomware": false,
-      "epss": 0.01995,
+      "epss": 0.02159,
       "status": "pending",
       "certin": [],
       "lag_days": null

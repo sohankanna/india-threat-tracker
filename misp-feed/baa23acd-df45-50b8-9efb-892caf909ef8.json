@@ -159,7 +159,7 @@
     "category": "External analysis",
     "value": "CVE-2019-5544",
     "to_ids": false,
-    "comment": "VMware VMware ESXi and Horizon DaaS; KEV 2021-11-03; EPSS 0.973; known ransomware use",
+    "comment": "VMware VMware ESXi and Horizon DaaS; KEV 2021-11-03; EPSS 0.968; known ransomware use",
     "timestamp": "1635897600",
     "distribution": "5",
     "disable_correlation": false
@@ -808,7 +808,7 @@
     "category": "External analysis",
     "value": "CVE-2022-41352",
     "to_ids": false,
-    "comment": "Synacor Zimbra Collaboration Suite (ZCS); KEV 2022-10-20; EPSS 0.911; known ransomware use",
+    "comment": "Synacor Zimbra Collaboration Suite (ZCS); KEV 2022-10-20; EPSS 0.912; known ransomware use",
     "timestamp": "1666224000",
     "distribution": "5",
     "disable_correlation": false
@@ -2480,7 +2480,7 @@
     "category": "External analysis",
     "value": "CVE-2026-94127",
     "to_ids": false,
-    "comment": "F5 BIG-IP APM; KEV 2026-09-22; EPSS 0.329",
+    "comment": "F5 BIG-IP APM; KEV 2026-09-22; EPSS 0.349",
     "timestamp": "1790035200",
     "distribution": "5",
     "disable_correlation": false
