@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "74a9a066-45d6-5733-b74d-7e6f4cf77e8b",
   "info": "India Threat Tracker: new lookalike domains of Indian banks, payment apps and government sites (leads, not verified)",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "threat_level_id": "3",
   "analysis": "2",
-  "timestamp": "1797033600",
-  "publish_timestamp": "1797033600",
+  "timestamp": "1797120000",
+  "publish_timestamp": "1797120000",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -205,6 +205,17 @@
     "to_ids": false,
     "comment": "Lookalike of Paytm (dictionary), first seen 2026-12-12. Lead, not verified.",
     "timestamp": "1797033600",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "c7499e04-7c94-509f-a9ad-db8559dbd63f",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "phonepeapk.com",
+    "to_ids": false,
+    "comment": "Lookalike of PhonePe (dictionary), first seen 2026-12-13, first TLS certificate 2024-12-14. Lead, not verified.",
+    "timestamp": "1797120000",
     "distribution": "5",
     "disable_correlation": false
    }
