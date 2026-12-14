@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "74a9a066-45d6-5733-b74d-7e6f4cf77e8b",
   "info": "India Threat Tracker: new lookalike domains of Indian banks, payment apps and government sites (leads, not verified)",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "threat_level_id": "3",
   "analysis": "2",
-  "timestamp": "1797120000",
-  "publish_timestamp": "1797120000",
+  "timestamp": "1797206400",
+  "publish_timestamp": "1797206400",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -216,6 +216,28 @@
     "to_ids": false,
     "comment": "Lookalike of PhonePe (dictionary), first seen 2026-12-13, first TLS certificate 2024-12-14. Lead, not verified.",
     "timestamp": "1797120000",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "e189029e-ac72-50ce-a431-aff22255efb0",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "uidai.site",
+    "to_ids": false,
+    "comment": "Lookalike of UIDAI / Aadhaar (tld-swap), first seen 2026-12-14. Lead, not verified.",
+    "timestamp": "1797206400",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "78315192-9e4d-554d-848c-76c4d98250b5",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "uieai.com",
+    "to_ids": false,
+    "comment": "Lookalike of UIDAI / Aadhaar (replacement), first seen 2026-12-14. Lead, not verified.",
+    "timestamp": "1797206400",
     "distribution": "5",
     "disable_correlation": false
    }
