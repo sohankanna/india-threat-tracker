@@ -643,7 +643,7 @@
     "category": "External analysis",
     "value": "CVE-2021-20028",
     "to_ids": false,
-    "comment": "SonicWall Secure Remote Access (SRA); KEV 2022-03-28; EPSS 0.301; known ransomware use",
+    "comment": "SonicWall Secure Remote Access (SRA); KEV 2022-03-28; EPSS 0.286; known ransomware use",
     "timestamp": "1648425600",
     "distribution": "5",
     "disable_correlation": false
@@ -1952,7 +1952,7 @@
     "category": "External analysis",
     "value": "CVE-2026-20963",
     "to_ids": false,
-    "comment": "Microsoft SharePoint; KEV 2026-03-18; EPSS 0.784",
+    "comment": "Microsoft SharePoint; KEV 2026-03-18; EPSS 0.785",
     "timestamp": "1773792000",
     "distribution": "5",
     "disable_correlation": false
@@ -2425,7 +2425,7 @@
     "category": "External analysis",
     "value": "CVE-2025-25249",
     "to_ids": false,
-    "comment": "Fortinet Multiple Products; KEV 2026-09-09; EPSS 0.037",
+    "comment": "Fortinet Multiple Products; KEV 2026-09-09; EPSS 0.040",
     "timestamp": "1788912000",
     "distribution": "5",
     "disable_correlation": false
