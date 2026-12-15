@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "74a9a066-45d6-5733-b74d-7e6f4cf77e8b",
   "info": "India Threat Tracker: new lookalike domains of Indian banks, payment apps and government sites (leads, not verified)",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "threat_level_id": "3",
   "analysis": "2",
-  "timestamp": "1797206400",
-  "publish_timestamp": "1797206400",
+  "timestamp": "1797292800",
+  "publish_timestamp": "1797292800",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -21,17 +21,6 @@
    }
   ],
   "Attribute": [
-   {
-    "uuid": "3a1a4b6c-05a2-5a58-b312-d7b5cc3fe2be",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "sbialert.com",
-    "to_ids": false,
-    "comment": "Lookalike of State Bank of India (dictionary), first seen 2026-11-14. Lead, not verified.",
-    "timestamp": "1794614400",
-    "distribution": "5",
-    "disable_correlation": false
-   },
    {
     "uuid": "9dd5aa49-9299-5619-a421-9a87e49c07fe",
     "type": "domain",
@@ -238,6 +227,28 @@
     "to_ids": false,
     "comment": "Lookalike of UIDAI / Aadhaar (replacement), first seen 2026-12-14. Lead, not verified.",
     "timestamp": "1797206400",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "3dce33da-f300-5fda-9f69-dfcbddd31648",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "phoepe.com",
+    "to_ids": false,
+    "comment": "Lookalike of PhonePe (omission), first seen 2026-12-15, first TLS certificate 2021-07-24. Lead, not verified.",
+    "timestamp": "1797292800",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "3b8bfdfd-9863-553e-b366-73efcfb43426",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "pnbindia.org",
+    "to_ids": false,
+    "comment": "Lookalike of Punjab National Bank (tld-swap), first seen 2026-12-15, first TLS certificate 2016-11-11. Lead, not verified.",
+    "timestamp": "1797292800",
     "distribution": "5",
     "disable_correlation": false
    }
