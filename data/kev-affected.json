@@ -1,10 +1,10 @@
 {
  "coverage": {
   "fetch_failures_this_run": 0,
-  "kev_cves": 1826,
-  "records_published": 1826,
+  "kev_cves": 1828,
+  "records_published": 1828,
   "unavailable": 0,
-  "with_version_entries": 1826
+  "with_version_entries": 1828
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -230352,6 +230352,99 @@
    "record_updated": "2026-11-21T04:55:21.214Z"
   },
   {
+   "cve": "CVE-2026-123903",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "VMware vCenter Server",
+     "source": "cna",
+     "vendor": "VMware",
+     "versions": [
+      {
+       "less_than": "9.1.2",
+       "status": "affected",
+       "version": "9.1.x.x",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "9.0.2.0300",
+       "status": "affected",
+       "version": "9.0.x.x",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "8.0 U3m",
+       "status": "affected",
+       "version": "8.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unaffected",
+     "product": "VMware Cloud Foundation",
+     "source": "cna",
+     "vendor": "VMware",
+     "versions": [
+      {
+       "less_than": "5.2.5",
+       "status": "affected",
+       "version": "5.x",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unaffected",
+     "product": "VMware Telco Cloud Platform",
+     "source": "cna",
+     "vendor": "VMware",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "3.0",
+       "version_type": "custom"
+      },
+      {
+       "status": "affected",
+       "version": "4.x",
+       "version_type": "custom"
+      },
+      {
+       "status": "affected",
+       "version": "5.0.x",
+       "version_type": "custom"
+      },
+      {
+       "status": "affected",
+       "version": "5.1.x",
+       "version_type": "custom"
+      },
+      {
+       "status": "affected",
+       "version": "5.2",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unaffected",
+     "product": "VMware Telco Cloud Infrastructure",
+     "source": "cna",
+     "vendor": "VMware",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "3.0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-15T20:58:24.091Z"
+  },
+  {
    "cve": "CVE-2026-124194",
    "products": [
     {
@@ -231186,6 +231279,35 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2026-12-12T04:55:16.003Z"
+  },
+  {
+   "cve": "CVE-2026-142119",
+   "products": [
+    {
+     "default_status": "affected",
+     "platforms": [
+      "Linux/Mono deployements"
+     ],
+     "product": "OnlyOffice Workspace",
+     "source": "cna",
+     "vendor": "OnlyOffice",
+     "versions": [
+      {
+       "less_than_or_equal": "12.8.0",
+       "status": "affected",
+       "version": "1.0",
+       "version_type": "semver"
+      },
+      {
+       "status": "unaffected",
+       "version": "12.9.0",
+       "version_type": "semver"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-15T20:58:23.772Z"
   },
   {
    "cve": "CVE-2026-142748",
@@ -263680,6 +263802,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-15T11:35:47Z",
+ "kev_generated_at": "2026-12-15T22:00:21Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
