@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "baa23acd-df45-50b8-9efb-892caf909ef8",
   "info": "India Threat Tracker: actively exploited vulnerabilities, high India relevance (CISA KEV + EPSS)",
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "threat_level_id": "2",
   "analysis": "2",
-  "timestamp": "1797292800",
-  "publish_timestamp": "1797292800",
+  "timestamp": "1797379200",
+  "publish_timestamp": "1797379200",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -390,7 +390,7 @@
     "category": "External analysis",
     "value": "CVE-2021-26857",
     "to_ids": false,
-    "comment": "Microsoft Exchange Server; KEV 2021-11-03; EPSS 0.958; known ransomware use",
+    "comment": "Microsoft Exchange Server; KEV 2021-11-03; EPSS 0.956; known ransomware use",
     "timestamp": "1635897600",
     "distribution": "5",
     "disable_correlation": false
@@ -401,7 +401,7 @@
     "category": "External analysis",
     "value": "CVE-2021-26858",
     "to_ids": false,
-    "comment": "Microsoft Exchange Server; KEV 2021-11-03; EPSS 0.937; known ransomware use",
+    "comment": "Microsoft Exchange Server; KEV 2021-11-03; EPSS 0.934; known ransomware use",
     "timestamp": "1635897600",
     "distribution": "5",
     "disable_correlation": false
@@ -423,7 +423,7 @@
     "category": "External analysis",
     "value": "CVE-2021-31207",
     "to_ids": false,
-    "comment": "Microsoft Exchange Server; KEV 2021-11-03; EPSS 0.998; known ransomware use",
+    "comment": "Microsoft Exchange Server; KEV 2021-11-03; EPSS 0.999; known ransomware use",
     "timestamp": "1635897600",
     "distribution": "5",
     "disable_correlation": false
@@ -467,7 +467,7 @@
     "category": "External analysis",
     "value": "CVE-2021-42321",
     "to_ids": false,
-    "comment": "Microsoft Exchange; KEV 2021-11-17; EPSS 0.917; known ransomware use",
+    "comment": "Microsoft Exchange; KEV 2021-11-17; EPSS 0.928; known ransomware use",
     "timestamp": "1637107200",
     "distribution": "5",
     "disable_correlation": false
@@ -577,7 +577,7 @@
     "category": "External analysis",
     "value": "CVE-2018-8581",
     "to_ids": false,
-    "comment": "Microsoft Exchange Server; KEV 2022-03-03; EPSS 0.727; known ransomware use",
+    "comment": "Microsoft Exchange Server; KEV 2022-03-03; EPSS 0.726; known ransomware use",
     "timestamp": "1646265600",
     "distribution": "5",
     "disable_correlation": false
@@ -852,7 +852,7 @@
     "category": "External analysis",
     "value": "CVE-2022-41080",
     "to_ids": false,
-    "comment": "Microsoft Exchange Server; KEV 2023-01-10; EPSS 0.769; known ransomware use",
+    "comment": "Microsoft Exchange Server; KEV 2023-01-10; EPSS 0.781; known ransomware use",
     "timestamp": "1673308800",
     "distribution": "5",
     "disable_correlation": false
@@ -1710,7 +1710,7 @@
     "category": "External analysis",
     "value": "CVE-2025-20333",
     "to_ids": false,
-    "comment": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense; KEV 2025-09-25; EPSS 0.738",
+    "comment": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense; KEV 2025-09-25; EPSS 0.721",
     "timestamp": "1758758400",
     "distribution": "5",
     "disable_correlation": false
@@ -1721,7 +1721,7 @@
     "category": "External analysis",
     "value": "CVE-2025-20362",
     "to_ids": false,
-    "comment": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense; KEV 2025-09-25; EPSS 0.879",
+    "comment": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense; KEV 2025-09-25; EPSS 0.869",
     "timestamp": "1758758400",
     "distribution": "5",
     "disable_correlation": false
@@ -2029,7 +2029,7 @@
     "category": "External analysis",
     "value": "CVE-2023-21529",
     "to_ids": false,
-    "comment": "Microsoft Exchange Server; KEV 2026-04-13; EPSS 0.561; known ransomware use",
+    "comment": "Microsoft Exchange Server; KEV 2026-04-13; EPSS 0.616; known ransomware use",
     "timestamp": "1776038400",
     "distribution": "5",
     "disable_correlation": false
@@ -2304,7 +2304,7 @@
     "category": "External analysis",
     "value": "CVE-2026-20316",
     "to_ids": false,
-    "comment": "Cisco Secure Firewall Management Center (FMC); KEV 2026-07-29; EPSS 0.351; known ransomware use",
+    "comment": "Cisco Secure Firewall Management Center (FMC); KEV 2026-07-29; EPSS 0.425; known ransomware use",
     "timestamp": "1785283200",
     "distribution": "5",
     "disable_correlation": false
@@ -2722,7 +2722,7 @@
     "category": "External analysis",
     "value": "CVE-2026-145693",
     "to_ids": false,
-    "comment": "Microsoft Exchange Server; KEV 2026-12-07; EPSS 0.238",
+    "comment": "Microsoft Exchange Server; KEV 2026-12-07; EPSS 0.303",
     "timestamp": "1796601600",
     "distribution": "5",
     "disable_correlation": false
@@ -2766,7 +2766,7 @@
     "category": "External analysis",
     "value": "CVE-2026-0342",
     "to_ids": false,
-    "comment": "Palo Alto Networks PAN-OS; KEV 2026-12-10; EPSS 0.016",
+    "comment": "Palo Alto Networks PAN-OS; KEV 2026-12-10; EPSS 0.043",
     "timestamp": "1796860800",
     "distribution": "5",
     "disable_correlation": false
@@ -2799,8 +2799,63 @@
     "category": "External analysis",
     "value": "CVE-2026-123903",
     "to_ids": false,
-    "comment": "Broadcom VMware vCenter Server; KEV 2026-12-15; EPSS 0.207",
+    "comment": "Broadcom VMware vCenter Server; KEV 2026-12-15; EPSS 0.852",
     "timestamp": "1797292800",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "481a5352-1b49-58ce-83f5-80ee0f48488d",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2023-45648",
+    "to_ids": false,
+    "comment": "Apache Tomcat; KEV 2026-12-16; EPSS 0.059",
+    "timestamp": "1797379200",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "bb9d7229-5f1c-5114-96af-804a4841200e",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2026-120017",
+    "to_ids": false,
+    "comment": "SAP NetWeaver AS ABAP and ABAP Platform; KEV 2026-12-16; EPSS 0.004",
+    "timestamp": "1797379200",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "303d215c-3e67-57c0-956a-2e33b44af487",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2026-131524",
+    "to_ids": false,
+    "comment": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software; KEV 2026-12-16",
+    "timestamp": "1797379200",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "fa6e8f8d-4466-5570-a327-ea5a3acdfba9",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2026-142383",
+    "to_ids": false,
+    "comment": "Fortinet FortiWeb; KEV 2026-12-16; EPSS 0.025",
+    "timestamp": "1797379200",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "666403bc-74e9-57fd-818d-6a36655807e4",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2026-41225",
+    "to_ids": false,
+    "comment": "F5 BIG-IP; KEV 2026-12-16; EPSS 0.004",
+    "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
    }
