@@ -220232,7 +220232,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-10T16:10:12.780Z"
+   "record_updated": "2026-12-11T04:55:59.724Z"
   },
   {
    "cve": "CVE-2026-0770",
@@ -221529,6 +221529,79 @@
    "products": [
     {
      "default_status": "unknown",
+     "product": "Microsoft Visual Studio 2017 version 15.9",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "15.9.87",
+       "status": "affected",
+       "version": "15.9.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Microsoft Visual Studio 2019 version 16.11",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "16.11.65",
+       "status": "affected",
+       "version": "16.11.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Microsoft Visual Studio 2022 version 17.14",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "17.14.47",
+       "status": "affected",
+       "version": "17.14.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Microsoft Visual Studio 2026 version 18.11",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "18.11.6",
+       "status": "affected",
+       "version": "18.11.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "x64-based Systems"
+     ],
+     "product": "Microsoft Visual Studio 2026 version 18.13",
+     "source": "cna",
+     "vendor": "Microsoft",
+     "versions": [
+      {
+       "less_than": "18.13.1",
+       "status": "affected",
+       "version": "18.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
      "platforms": [
       "32-bit Systems",
       "x64-based Systems"
@@ -221794,7 +221867,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-11T04:56:27.551Z"
+   "record_updated": "2026-12-15T23:09:53.737Z"
   },
   {
    "cve": "CVE-2026-106931",
@@ -246182,7 +246255,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-10T04:55:41.865Z"
+   "record_updated": "2026-12-14T14:37:02.147Z"
   },
   {
    "cve": "CVE-2026-24061",
@@ -253103,7 +253176,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-30T17:32:17.830Z"
+   "record_updated": "2026-12-15T22:57:38.673Z"
   },
   {
    "cve": "CVE-2026-45659",
@@ -262539,7 +262612,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-23T21:48:29.414Z"
+   "record_updated": "2026-12-15T23:03:05.964Z"
   },
   {
    "cve": "CVE-2026-86060",
@@ -263802,6 +263875,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-15T22:00:21Z",
+ "kev_generated_at": "2026-12-16T07:05:46Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
