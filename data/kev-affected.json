@@ -175808,7 +175808,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-16T20:58:24.445Z"
+   "record_updated": "2026-12-17T04:55:52.670Z"
   },
   {
    "cve": "CVE-2024-32113",
@@ -215109,7 +215109,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-16T20:58:28.017Z"
+   "record_updated": "2026-12-17T04:56:36.323Z"
   },
   {
    "cve": "CVE-2025-47729",
@@ -215857,7 +215857,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-16T20:58:26.680Z"
+   "record_updated": "2026-12-17T04:56:31.606Z"
   },
   {
    "cve": "CVE-2025-54253",
@@ -231253,7 +231253,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-09T16:55:32.992Z"
+   "record_updated": "2026-12-16T20:08:30.523Z"
   },
   {
    "cve": "CVE-2026-125160",
@@ -232296,7 +232296,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-16T20:58:30.243Z"
+   "record_updated": "2026-12-17T04:57:32.451Z"
   },
   {
    "cve": "CVE-2026-131530",
@@ -232989,7 +232989,6 @@
      "platforms": [
       "Windows 10 version 21H2",
       "Windows 10 version 22H2",
-      "Windows 11 version 23H2",
       "Windows 11 version 24H2",
       "Windows 11 version 25H2",
       "Windows 11 version 26H2",
@@ -233042,10 +233041,276 @@
        "version_type": "custom"
       }
      ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Desigo CC family V10",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Desigo CC family V8",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Desigo CC family V9",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SENTRON Powermanager V10",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SENTRON Powermanager V8",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SENTRON Powermanager V9",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SiPass",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Siveillance Video",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "BMS - Brake Measurement System",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Fleetware",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "PCK - Profile Check",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "PMS - Pantograph Measurement System",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "PSCK3D - Profile & Surface Check 3D",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "RailStudio",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SCK2D - Surface Check 2D",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SMS - Straightness Measuring Machine",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "UPMS - Under Press Measurement System",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "WCH - Wheel Check Hot",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "WPMS - Wheel Profile Measurement System",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-10T14:02:55.050Z"
+   "record_updated": "2026-12-17T01:09:19.128Z"
   },
   {
    "cve": "CVE-2026-144435",
@@ -254528,7 +254793,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-30T17:32:16.962Z"
+   "record_updated": "2026-12-15T22:57:37.810Z"
   },
   {
    "cve": "CVE-2026-45247",
@@ -266011,6 +266276,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-16T22:16:23Z",
+ "kev_generated_at": "2026-12-17T08:46:01Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
