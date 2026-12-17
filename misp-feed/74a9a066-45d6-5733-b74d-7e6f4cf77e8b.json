@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "74a9a066-45d6-5733-b74d-7e6f4cf77e8b",
   "info": "India Threat Tracker: new lookalike domains of Indian banks, payment apps and government sites (leads, not verified)",
-  "date": "2026-12-15",
+  "date": "2026-12-17",
   "threat_level_id": "3",
   "analysis": "2",
-  "timestamp": "1797292800",
-  "publish_timestamp": "1797292800",
+  "timestamp": "1797465600",
+  "publish_timestamp": "1797465600",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -249,6 +249,17 @@
     "to_ids": false,
     "comment": "Lookalike of Punjab National Bank (tld-swap), first seen 2026-12-15, first TLS certificate 2016-11-11. Lead, not verified.",
     "timestamp": "1797292800",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "843b8f02-2872-59dc-8648-8258ce5ac3f7",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "echalllan.in",
+    "to_ids": false,
+    "comment": "Lookalike of Parivahan / e-Challan (repetition), first seen 2026-12-17. Lead, not verified.",
+    "timestamp": "1797465600",
     "distribution": "5",
     "disable_correlation": false
    }
