@@ -1754,7 +1754,7 @@
     "category": "External analysis",
     "value": "CVE-2025-27915",
     "to_ids": false,
-    "comment": "Synacor Zimbra Collaboration Suite (ZCS); KEV 2025-10-07; EPSS 0.041",
+    "comment": "Synacor Zimbra Collaboration Suite (ZCS); KEV 2025-10-07; EPSS 0.040",
     "timestamp": "1759795200",
     "distribution": "5",
     "disable_correlation": false
@@ -2491,7 +2491,7 @@
     "category": "External analysis",
     "value": "CVE-2026-94127",
     "to_ids": false,
-    "comment": "F5 BIG-IP APM; KEV 2026-09-22; EPSS 0.349",
+    "comment": "F5 BIG-IP APM; KEV 2026-09-22; EPSS 0.666",
     "timestamp": "1790035200",
     "distribution": "5",
     "disable_correlation": false
@@ -2733,7 +2733,7 @@
     "category": "External analysis",
     "value": "CVE-2026-131530",
     "to_ids": false,
-    "comment": "Cisco Secure Email Gateway; KEV 2026-12-09; EPSS 0.100",
+    "comment": "Cisco Secure Email Gateway; KEV 2026-12-09; EPSS 0.102",
     "timestamp": "1796774400",
     "distribution": "5",
     "disable_correlation": false
@@ -2799,7 +2799,7 @@
     "category": "External analysis",
     "value": "CVE-2026-123903",
     "to_ids": false,
-    "comment": "Broadcom VMware vCenter Server; KEV 2026-12-15; EPSS 0.852",
+    "comment": "Broadcom VMware vCenter Server; KEV 2026-12-15; EPSS 0.856",
     "timestamp": "1797292800",
     "distribution": "5",
     "disable_correlation": false
@@ -2810,7 +2810,7 @@
     "category": "External analysis",
     "value": "CVE-2023-45648",
     "to_ids": false,
-    "comment": "Apache Tomcat; KEV 2026-12-16; EPSS 0.059",
+    "comment": "Apache Tomcat; KEV 2026-12-16; EPSS 0.252",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
@@ -2821,7 +2821,7 @@
     "category": "External analysis",
     "value": "CVE-2026-120017",
     "to_ids": false,
-    "comment": "SAP NetWeaver AS ABAP and ABAP Platform; KEV 2026-12-16; EPSS 0.004",
+    "comment": "SAP NetWeaver AS ABAP and ABAP Platform; KEV 2026-12-16; EPSS 0.010",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
@@ -2832,7 +2832,7 @@
     "category": "External analysis",
     "value": "CVE-2026-131524",
     "to_ids": false,
-    "comment": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software; KEV 2026-12-16",
+    "comment": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software; KEV 2026-12-16; EPSS 0.094",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
@@ -2843,7 +2843,7 @@
     "category": "External analysis",
     "value": "CVE-2026-142383",
     "to_ids": false,
-    "comment": "Fortinet FortiWeb; KEV 2026-12-16; EPSS 0.025",
+    "comment": "Fortinet FortiWeb; KEV 2026-12-16; EPSS 0.048",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
@@ -2854,7 +2854,7 @@
     "category": "External analysis",
     "value": "CVE-2026-41225",
     "to_ids": false,
-    "comment": "F5 BIG-IP; KEV 2026-12-16; EPSS 0.004",
+    "comment": "F5 BIG-IP; KEV 2026-12-16; EPSS 0.008",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
