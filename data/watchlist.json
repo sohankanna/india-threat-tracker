@@ -1,13 +1,13 @@
 {
   "feed": "exploited-cve-watchlist",
-  "generated_at": "2026-12-17T19:11:26Z",
+  "generated_at": "2026-12-18T08:40:33Z",
   "source": "CISA KEV + FIRST EPSS",
-  "total_kev": 1852,
+  "total_kev": 1853,
   "count": 522,
   "enrichment": {
     "epss_available": 1851,
-    "epss_missing": 1,
-    "epss_coverage": 0.9995,
+    "epss_missing": 2,
+    "epss_coverage": 0.9989,
     "epss_failed_requests": 0,
     "previous_epss_coverage": 0.9995,
     "status": "ok",
