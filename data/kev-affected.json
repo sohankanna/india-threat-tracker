@@ -1,6 +1,6 @@
 {
  "coverage": {
-  "fetch_failures_this_run": 0,
+  "fetch_failures_this_run": 5,
   "kev_cves": 1853,
   "records_published": 1853,
   "unavailable": 0,
@@ -267281,6 +267281,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-18T08:40:33Z",
+ "kev_generated_at": "2026-12-18T19:08:58Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }

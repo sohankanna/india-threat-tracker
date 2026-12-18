@@ -6,7 +6,7 @@
   "scanned": {
     "2026": {
       "checked_through": 0,
-      "highest_listed": 617
+      "highest_listed": 621
     }
   },
   "method": "India-relevant (high/medium) CISA KEV entries added since window_start, matched by CVE ID against CERT-In vulnerability notes (CIVN). lag_days = first CERT-In note date minus KEV date; negative means CERT-In published first. 'no-note' is only used once every note in the window has been checked.",
@@ -30,7 +30,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-12-17",
       "known_ransomware": false,
-      "epss": null,
+      "epss": 0.00604,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -42,7 +42,7 @@
       "india_relevance": "high",
       "kev_added": "2026-12-16",
       "known_ransomware": false,
-      "epss": 0.00788,
+      "epss": 0.0086,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -54,7 +54,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-12-16",
       "known_ransomware": false,
-      "epss": 0.74583,
+      "epss": 0.79043,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -66,7 +66,7 @@
       "india_relevance": "high",
       "kev_added": "2026-12-16",
       "known_ransomware": false,
-      "epss": 0.04795,
+      "epss": 0.58129,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -78,7 +78,7 @@
       "india_relevance": "high",
       "kev_added": "2026-12-16",
       "known_ransomware": false,
-      "epss": 0.09441,
+      "epss": 0.09849,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -90,7 +90,7 @@
       "india_relevance": "high",
       "kev_added": "2026-12-16",
       "known_ransomware": false,
-      "epss": 0.00968,
+      "epss": 0.0108,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -102,7 +102,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-12-16",
       "known_ransomware": false,
-      "epss": 0.24631,
+      "epss": 0.25785,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -114,7 +114,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-12-16",
       "known_ransomware": false,
-      "epss": 0.04115,
+      "epss": 0.04449,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -126,7 +126,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-12-16",
       "known_ransomware": false,
-      "epss": 0.01638,
+      "epss": 0.01849,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -138,7 +138,7 @@
       "india_relevance": "high",
       "kev_added": "2026-12-16",
       "known_ransomware": false,
-      "epss": 0.25193,
+      "epss": 0.27812,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -150,7 +150,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-12-16",
       "known_ransomware": false,
-      "epss": 0.01897,
+      "epss": 0.02247,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -162,7 +162,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-12-16",
       "known_ransomware": false,
-      "epss": 0.02339,
+      "epss": 0.028,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -222,7 +222,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-12-10",
       "known_ransomware": false,
-      "epss": 0.98573,
+      "epss": 0.9918,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -342,7 +342,7 @@
       "india_relevance": "high",
       "kev_added": "2026-11-20",
       "known_ransomware": false,
-      "epss": 0.01102,
+      "epss": 0.01185,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -2149,7 +2149,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-01-26",
       "known_ransomware": false,
-      "epss": 0.70823,
+      "epss": 0.72898,
       "status": "pending",
       "certin": [],
       "lag_days": null

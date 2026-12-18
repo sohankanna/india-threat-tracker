@@ -632,7 +632,7 @@
     "category": "External analysis",
     "value": "CVE-2021-22941",
     "to_ids": false,
-    "comment": "Citrix ShareFile; KEV 2022-03-25; EPSS 0.536; known ransomware use",
+    "comment": "Citrix ShareFile; KEV 2022-03-25; EPSS 0.539; known ransomware use",
     "timestamp": "1648166400",
     "distribution": "5",
     "disable_correlation": false
@@ -2700,7 +2700,7 @@
     "category": "External analysis",
     "value": "CVE-2025-42884",
     "to_ids": false,
-    "comment": "SAP NetWeaver; KEV 2026-11-20; EPSS 0.011",
+    "comment": "SAP NetWeaver; KEV 2026-11-20; EPSS 0.012",
     "timestamp": "1795132800",
     "distribution": "5",
     "disable_correlation": false
@@ -2810,7 +2810,7 @@
     "category": "External analysis",
     "value": "CVE-2023-45648",
     "to_ids": false,
-    "comment": "Apache Tomcat; KEV 2026-12-16; EPSS 0.252",
+    "comment": "Apache Tomcat; KEV 2026-12-16; EPSS 0.278",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
@@ -2821,7 +2821,7 @@
     "category": "External analysis",
     "value": "CVE-2026-120017",
     "to_ids": false,
-    "comment": "SAP NetWeaver AS ABAP and ABAP Platform; KEV 2026-12-16; EPSS 0.010",
+    "comment": "SAP NetWeaver AS ABAP and ABAP Platform; KEV 2026-12-16; EPSS 0.011",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
@@ -2832,7 +2832,7 @@
     "category": "External analysis",
     "value": "CVE-2026-131524",
     "to_ids": false,
-    "comment": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software; KEV 2026-12-16; EPSS 0.094",
+    "comment": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software; KEV 2026-12-16; EPSS 0.098",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
@@ -2843,7 +2843,7 @@
     "category": "External analysis",
     "value": "CVE-2026-142383",
     "to_ids": false,
-    "comment": "Fortinet FortiWeb; KEV 2026-12-16; EPSS 0.048",
+    "comment": "Fortinet FortiWeb; KEV 2026-12-16; EPSS 0.581",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
@@ -2854,7 +2854,7 @@
     "category": "External analysis",
     "value": "CVE-2026-41225",
     "to_ids": false,
-    "comment": "F5 BIG-IP; KEV 2026-12-16; EPSS 0.008",
+    "comment": "F5 BIG-IP; KEV 2026-12-16; EPSS 0.009",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
