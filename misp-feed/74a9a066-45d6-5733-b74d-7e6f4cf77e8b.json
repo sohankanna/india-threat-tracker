@@ -22,17 +22,6 @@
   ],
   "Attribute": [
    {
-    "uuid": "9dd5aa49-9299-5619-a421-9a87e49c07fe",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "bankofbaroda-in.com",
-    "to_ids": false,
-    "comment": "Lookalike of Bank of Baroda (various), first seen 2026-11-17. Lead, not verified.",
-    "timestamp": "1794873600",
-    "distribution": "5",
-    "disable_correlation": false
-   },
-   {
     "uuid": "6dd47516-88d6-5033-b9b1-d46a2afc5f26",
     "type": "domain",
     "category": "Network activity",
@@ -237,17 +226,6 @@
     "value": "phoepe.com",
     "to_ids": false,
     "comment": "Lookalike of PhonePe (omission), first seen 2026-12-15, first TLS certificate 2021-07-24. Lead, not verified.",
-    "timestamp": "1797292800",
-    "distribution": "5",
-    "disable_correlation": false
-   },
-   {
-    "uuid": "3b8bfdfd-9863-553e-b366-73efcfb43426",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "pnbindia.org",
-    "to_ids": false,
-    "comment": "Lookalike of Punjab National Bank (tld-swap), first seen 2026-12-15, first TLS certificate 2016-11-11. Lead, not verified.",
     "timestamp": "1797292800",
     "distribution": "5",
     "disable_correlation": false
