@@ -22,17 +22,6 @@
   ],
   "Attribute": [
    {
-    "uuid": "6dd47516-88d6-5033-b9b1-d46a2afc5f26",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "apytm.com",
-    "to_ids": false,
-    "comment": "Lookalike of Paytm (transposition), first seen 2026-11-18. Lead, not verified.",
-    "timestamp": "1794960000",
-    "distribution": "5",
-    "disable_correlation": false
-   },
-   {
     "uuid": "4f247eb7-a9a6-561d-86e7-f3224ab4b9c1",
     "type": "domain",
     "category": "Network activity",
