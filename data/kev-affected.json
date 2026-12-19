@@ -1,10 +1,10 @@
 {
  "coverage": {
-  "fetch_failures_this_run": 5,
-  "kev_cves": 1853,
-  "records_published": 1853,
+  "fetch_failures_this_run": 0,
+  "kev_cves": 1861,
+  "records_published": 1861,
   "unavailable": 0,
-  "with_version_entries": 1853
+  "with_version_entries": 1861
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -70595,7 +70595,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-16T20:58:29.622Z"
+   "record_updated": "2026-12-17T04:56:27.787Z"
   },
   {
    "cve": "CVE-2022-0492",
@@ -234863,6 +234863,125 @@
    "record_updated": "2026-12-10T04:57:01.538Z"
   },
   {
+   "cve": "CVE-2026-146857",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "MiCollab",
+     "source": "cna",
+     "vendor": "Mitel",
+     "versions": [
+      {
+       "less_than": "10.3 HF1 (10.3.0.105)",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-19T04:55:30.169Z"
+  },
+  {
+   "cve": "CVE-2026-146859",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "MiCollab",
+     "source": "cna",
+     "vendor": "Mitel",
+     "versions": [
+      {
+       "less_than": "10.3 HF1 (10.3.0.105)",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-19T04:55:29.521Z"
+  },
+  {
+   "cve": "CVE-2026-146868",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "MiCollab",
+     "source": "cna",
+     "vendor": "Mitel",
+     "versions": [
+      {
+       "less_than": "10.3 HF1 (10.3.0.105)",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unaffected",
+     "product": "MiVoice Business Solution Virtual Instance (MiVB SVI)",
+     "source": "cna",
+     "vendor": "Mitel",
+     "versions": [
+      {
+       "less_than": "R2.1.0.9-6",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-19T04:55:28.872Z"
+  },
+  {
+   "cve": "CVE-2026-146879",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "MiCollab",
+     "source": "cna",
+     "vendor": "Mitel",
+     "versions": [
+      {
+       "less_than": "10.3 HF1 (10.3.0.105)",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-19T04:55:28.206Z"
+  },
+  {
+   "cve": "CVE-2026-146888",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "MiCollab",
+     "source": "cna",
+     "vendor": "Mitel",
+     "versions": [
+      {
+       "less_than": "10.3 HF1 (10.3.0.105)",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-19T04:55:27.549Z"
+  },
+  {
    "cve": "CVE-2026-147577",
    "products": [
     {
@@ -234983,6 +235102,54 @@
    "record_updated": "2026-12-17T18:50:48.369Z"
   },
   {
+   "cve": "CVE-2026-152070",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "platforms": [
+      "Linux"
+     ],
+     "product": "Acronis Backup plugin for cPanel & WHM",
+     "source": "cna",
+     "vendor": "Acronis",
+     "versions": [
+      {
+       "less_than": "1.9.3.1039",
+       "status": "affected",
+       "version": "unspecified",
+       "version_type": "semver"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-19T04:55:26.190Z"
+  },
+  {
+   "cve": "CVE-2026-152079",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "platforms": [
+      "Linux"
+     ],
+     "product": "Acronis Backup plugin for cPanel & WHM",
+     "source": "cna",
+     "vendor": "Acronis",
+     "versions": [
+      {
+       "less_than": "1.9.3.1039",
+       "status": "affected",
+       "version": "unspecified",
+       "version_type": "semver"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-19T04:55:26.848Z"
+  },
+  {
    "cve": "CVE-2026-15409",
    "products": [
     {
@@ -235080,6 +235247,69 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2026-12-18T04:55:24.570Z"
+  },
+  {
+   "cve": "CVE-2026-155111",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "MiCollab",
+     "source": "cna",
+     "vendor": "Mitel",
+     "versions": [
+      {
+       "less_than": "10.3 HF1 (10.3.0.105)",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-19T04:55:31.538Z"
+  },
+  {
+   "cve": "CVE-2026-155112",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "MiCollab",
+     "source": "cna",
+     "vendor": "Mitel",
+     "versions": [
+      {
+       "less_than": "10.3 HF1 (10.3.0.105)",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-19T04:55:32.189Z"
+  },
+  {
+   "cve": "CVE-2026-155117",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "MiCollab",
+     "source": "cna",
+     "vendor": "Mitel",
+     "versions": [
+      {
+       "less_than": "10.3 HF1 (10.3.0.105)",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-19T04:55:30.849Z"
   },
   {
    "cve": "CVE-2026-1603",
@@ -260288,7 +260518,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-19T22:16:12.728Z"
+   "record_updated": "2026-12-15T22:58:35.566Z"
   },
   {
    "cve": "CVE-2026-56290",
@@ -260347,7 +260577,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-16T20:58:25.725Z"
+   "record_updated": "2026-12-17T04:55:47.054Z"
   },
   {
    "cve": "CVE-2026-58073",
@@ -260814,7 +261044,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-09T16:49:42.128Z"
+   "record_updated": "2026-12-15T22:59:43.825Z"
   },
   {
    "cve": "CVE-2026-66384",
@@ -261263,7 +261493,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-09T16:49:59.388Z"
+   "record_updated": "2026-12-15T23:00:01.458Z"
   },
   {
    "cve": "CVE-2026-6973",
@@ -265087,120 +265317,6 @@
    "record_updated": "2026-10-15T03:56:57.762Z"
   },
   {
-   "cve": "CVE-2026-80325",
-   "products": [
-    {
-     "default_status": "unaffected",
-     "modules": [
-      "Policy"
-     ],
-     "product": "PingIDM",
-     "source": "cna",
-     "vendor": "Ping Identity",
-     "versions": [
-      {
-       "less_than_or_equal": "8.1.1",
-       "status": "affected",
-       "version": "8.1.0",
-       "version_type": "semver"
-      },
-      {
-       "less_than_or_equal": "8.0.2",
-       "status": "affected",
-       "version": "8.0.0",
-       "version_type": "semver"
-      },
-      {
-       "less_than_or_equal": "7.5.3",
-       "status": "affected",
-       "version": "7.5.0",
-       "version_type": "semver"
-      },
-      {
-       "less_than_or_equal": "7.4.3",
-       "status": "affected",
-       "version": "7.4.0",
-       "version_type": "semver"
-      },
-      {
-       "less_than_or_equal": "7.3.3",
-       "status": "affected",
-       "version": "7.3.0",
-       "version_type": "semver"
-      }
-     ]
-    }
-   ],
-   "record_state": "PUBLISHED",
-   "record_updated": "2026-12-05T04:55:35.102Z"
-  },
-  {
-   "cve": "CVE-2026-80326",
-   "products": [
-    {
-     "default_status": "unaffected",
-     "modules": [
-      "Managed Objects"
-     ],
-     "product": "PingIDM",
-     "source": "cna",
-     "vendor": "Ping Identity",
-     "versions": [
-      {
-       "less_than_or_equal": "8.1.1",
-       "status": "affected",
-       "version": "8.1.0",
-       "version_type": "semver"
-      },
-      {
-       "less_than_or_equal": "8.0.2",
-       "status": "affected",
-       "version": "8.0.0",
-       "version_type": "semver"
-      },
-      {
-       "less_than_or_equal": "7.5.3",
-       "status": "affected",
-       "version": "7.5.0",
-       "version_type": "semver"
-      },
-      {
-       "less_than_or_equal": "7.4.3",
-       "status": "affected",
-       "version": "7.4.0",
-       "version_type": "semver"
-      },
-      {
-       "less_than_or_equal": "7.3.3",
-       "status": "affected",
-       "version": "7.3.0",
-       "version_type": "semver"
-      },
-      {
-       "less_than_or_equal": "7.2.2",
-       "status": "affected",
-       "version": "7.2.0",
-       "version_type": "semver"
-      },
-      {
-       "less_than_or_equal": "7.1.6",
-       "status": "affected",
-       "version": "7.1.0",
-       "version_type": "semver"
-      },
-      {
-       "less_than_or_equal": "7.0.4",
-       "status": "affected",
-       "version": "7.0.0",
-       "version_type": "semver"
-      }
-     ]
-    }
-   ],
-   "record_state": "PUBLISHED",
-   "record_updated": "2026-12-05T04:55:36.112Z"
-  },
-  {
    "cve": "CVE-2026-8037",
    "products": [
     {
@@ -267281,6 +267397,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-18T19:08:58Z",
+ "kev_generated_at": "2026-12-19T08:25:42Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
