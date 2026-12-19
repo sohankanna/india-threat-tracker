@@ -1776,7 +1776,7 @@
     "category": "External analysis",
     "value": "CVE-2025-9242",
     "to_ids": false,
-    "comment": "WatchGuard Firebox; KEV 2025-11-12; EPSS 0.917",
+    "comment": "WatchGuard Firebox; KEV 2025-11-12; EPSS 0.935",
     "timestamp": "1762905600",
     "distribution": "5",
     "disable_correlation": false
@@ -2205,7 +2205,7 @@
     "category": "External analysis",
     "value": "CVE-2026-45659",
     "to_ids": false,
-    "comment": "Microsoft SharePoint Server; KEV 2026-07-01; EPSS 0.786; known ransomware use",
+    "comment": "Microsoft SharePoint Server; KEV 2026-07-01; EPSS 0.789; known ransomware use",
     "timestamp": "1782864000",
     "distribution": "5",
     "disable_correlation": false
@@ -2227,7 +2227,7 @@
     "category": "External analysis",
     "value": "CVE-2026-15410",
     "to_ids": false,
-    "comment": "SonicWall SMA1000 Appliances; KEV 2026-07-14; EPSS 0.833; known ransomware use",
+    "comment": "SonicWall SMA1000 Appliances; KEV 2026-07-14; EPSS 0.870; known ransomware use",
     "timestamp": "1783987200",
     "distribution": "5",
     "disable_correlation": false
@@ -2238,7 +2238,7 @@
     "category": "External analysis",
     "value": "CVE-2026-56164",
     "to_ids": false,
-    "comment": "Microsoft SharePoint Server; KEV 2026-07-14; EPSS 0.808",
+    "comment": "Microsoft SharePoint Server; KEV 2026-07-14; EPSS 0.820",
     "timestamp": "1783987200",
     "distribution": "5",
     "disable_correlation": false
@@ -2326,7 +2326,7 @@
     "category": "External analysis",
     "value": "CVE-2026-63077",
     "to_ids": false,
-    "comment": "JetBrains TeamCity; KEV 2026-08-05; EPSS 0.939; known ransomware use",
+    "comment": "JetBrains TeamCity; KEV 2026-08-05; EPSS 0.970; known ransomware use",
     "timestamp": "1785888000",
     "distribution": "5",
     "disable_correlation": false
@@ -2513,7 +2513,7 @@
     "category": "External analysis",
     "value": "CVE-2026-88771",
     "to_ids": false,
-    "comment": "Citrix NetScaler; KEV 2026-09-27; EPSS 0.831",
+    "comment": "Citrix NetScaler; KEV 2026-09-27; EPSS 0.841",
     "timestamp": "1790467200",
     "distribution": "5",
     "disable_correlation": false
@@ -2755,7 +2755,7 @@
     "category": "External analysis",
     "value": "CVE-2026-145717",
     "to_ids": false,
-    "comment": "F5 BIG-IP APM; KEV 2026-12-09; EPSS 0.125",
+    "comment": "F5 BIG-IP APM; KEV 2026-12-09; EPSS 0.139",
     "timestamp": "1796774400",
     "distribution": "5",
     "disable_correlation": false
@@ -2788,7 +2788,7 @@
     "category": "External analysis",
     "value": "CVE-2026-147577",
     "to_ids": false,
-    "comment": "Fortinet FortiAnalyzer and FortiManager; KEV 2026-12-10; EPSS 0.040",
+    "comment": "Fortinet FortiAnalyzer and FortiManager; KEV 2026-12-10; EPSS 0.106",
     "timestamp": "1796860800",
     "distribution": "5",
     "disable_correlation": false
@@ -2821,7 +2821,7 @@
     "category": "External analysis",
     "value": "CVE-2026-120017",
     "to_ids": false,
-    "comment": "SAP NetWeaver AS ABAP and ABAP Platform; KEV 2026-12-16; EPSS 0.011",
+    "comment": "SAP NetWeaver AS ABAP and ABAP Platform; KEV 2026-12-16; EPSS 0.013",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
@@ -2843,7 +2843,7 @@
     "category": "External analysis",
     "value": "CVE-2026-142383",
     "to_ids": false,
-    "comment": "Fortinet FortiWeb; KEV 2026-12-16; EPSS 0.581",
+    "comment": "Fortinet FortiWeb; KEV 2026-12-16; EPSS 0.759",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
