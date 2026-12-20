@@ -182005,7 +182005,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-16T20:58:28.345Z"
+   "record_updated": "2026-12-17T04:56:34.384Z"
   },
   {
    "cve": "CVE-2024-38475",
@@ -215069,7 +215069,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-16T20:58:27.005Z"
+   "record_updated": "2026-12-17T04:56:33.428Z"
   },
   {
    "cve": "CVE-2025-4632",
@@ -232839,7 +232839,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-11T20:51:16.653Z"
+   "record_updated": "2026-12-18T23:25:55.511Z"
   },
   {
    "cve": "CVE-2026-140097",
@@ -234860,7 +234860,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-10T04:57:01.538Z"
+   "record_updated": "2026-12-16T01:11:55.676Z"
   },
   {
    "cve": "CVE-2026-146857",
@@ -235078,7 +235078,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-11T16:15:28.776Z"
+   "record_updated": "2026-12-15T10:51:50.551Z"
   },
   {
    "cve": "CVE-2026-151754",
@@ -255462,7 +255462,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-16T20:58:26.368Z"
+   "record_updated": "2026-12-17T04:55:46.124Z"
   },
   {
    "cve": "CVE-2026-41709",
@@ -260211,7 +260211,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-19T22:19:06.538Z"
+   "record_updated": "2026-12-15T23:01:38.881Z"
   },
   {
    "cve": "CVE-2026-55255",
@@ -265545,7 +265545,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-09T16:54:54.632Z"
+   "record_updated": "2026-12-15T23:07:00.345Z"
   },
   {
    "cve": "CVE-2026-82078",
@@ -267358,7 +267358,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-09T16:55:38.231Z"
+   "record_updated": "2026-12-15T23:10:57.730Z"
   },
   {
    "cve": "CVE-2026-97229",
@@ -267397,6 +267397,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-19T18:40:12Z",
+ "kev_generated_at": "2026-12-20T08:39:38Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
