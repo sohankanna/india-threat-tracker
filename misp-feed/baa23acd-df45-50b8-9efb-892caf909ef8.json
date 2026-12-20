@@ -896,7 +896,7 @@
     "category": "External analysis",
     "value": "CVE-2023-20867",
     "to_ids": false,
-    "comment": "VMware Tools; KEV 2023-06-23; EPSS 0.136; known ransomware use",
+    "comment": "VMware Tools; KEV 2023-06-23; EPSS 0.163; known ransomware use",
     "timestamp": "1687478400",
     "distribution": "5",
     "disable_correlation": false
@@ -1765,7 +1765,7 @@
     "category": "External analysis",
     "value": "CVE-2025-41244",
     "to_ids": false,
-    "comment": "Broadcom VMware Aria Operations and VMware Tools; KEV 2025-10-30; EPSS 0.137",
+    "comment": "Broadcom VMware Aria Operations and VMware Tools; KEV 2025-10-30; EPSS 0.138",
     "timestamp": "1761782400",
     "distribution": "5",
     "disable_correlation": false
