@@ -2392,7 +2392,7 @@
     "category": "External analysis",
     "value": "CVE-2026-21962",
     "to_ids": false,
-    "comment": "Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in; KEV 2026-08-24; EPSS 0.743",
+    "comment": "Oracle HTTP Server and Oracle Weblogic Server Proxy Plug-in; KEV 2026-08-24; EPSS 0.750",
     "timestamp": "1787529600",
     "distribution": "5",
     "disable_correlation": false
@@ -2799,7 +2799,7 @@
     "category": "External analysis",
     "value": "CVE-2026-123903",
     "to_ids": false,
-    "comment": "Broadcom VMware vCenter Server; KEV 2026-12-15; EPSS 0.856",
+    "comment": "Broadcom VMware vCenter Server; KEV 2026-12-15; EPSS 0.860",
     "timestamp": "1797292800",
     "distribution": "5",
     "disable_correlation": false
