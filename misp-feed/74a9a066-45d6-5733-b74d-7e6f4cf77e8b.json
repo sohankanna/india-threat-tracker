@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "74a9a066-45d6-5733-b74d-7e6f4cf77e8b",
   "info": "India Threat Tracker: new lookalike domains of Indian banks, payment apps and government sites (leads, not verified)",
-  "date": "2026-12-17",
+  "date": "2026-12-22",
   "threat_level_id": "3",
   "analysis": "2",
-  "timestamp": "1797465600",
-  "publish_timestamp": "1797465600",
+  "timestamp": "1797897600",
+  "publish_timestamp": "1797897600",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -220,13 +220,13 @@
     "disable_correlation": false
    },
    {
-    "uuid": "843b8f02-2872-59dc-8648-8258ce5ac3f7",
+    "uuid": "621ae92d-1728-53fa-8ff3-0b9bec74584a",
     "type": "domain",
     "category": "Network activity",
-    "value": "echalllan.in",
+    "value": "ph0nepe.com",
     "to_ids": false,
-    "comment": "Lookalike of Parivahan / e-Challan (repetition), first seen 2026-12-17. Lead, not verified.",
-    "timestamp": "1797465600",
+    "comment": "Lookalike of PhonePe (replacement), first seen 2026-12-22, first TLS certificate 2020-12-27. Lead, not verified.",
+    "timestamp": "1797897600",
     "distribution": "5",
     "disable_correlation": false
    }
