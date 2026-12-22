@@ -1,10 +1,10 @@
 {
  "coverage": {
   "fetch_failures_this_run": 0,
-  "kev_cves": 1861,
-  "records_published": 1861,
+  "kev_cves": 1863,
+  "records_published": 1863,
   "unavailable": 0,
-  "with_version_entries": 1861
+  "with_version_entries": 1863
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -232823,6 +232823,93 @@
    "record_updated": "2026-12-11T04:55:55.684Z"
   },
   {
+   "cve": "CVE-2026-138442",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "ServiceNow AI Platform",
+     "source": "cna",
+     "vendor": "ServiceNow",
+     "versions": [
+      {
+       "less_than": "Yokohama Patch 13 Hot Fix 5a",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "Zurich Patch 10 Hot Fix 4b",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "Zurich Patch 12",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "Zurich Patch 12a",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "Zurich Patch 13",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "Australia Patch 5",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "Australia Patch 5a",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "Australia Patch 6",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "Australia Patch 7",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "Australia Patch 8",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "Brazil Patch 1",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "Brazil Patch 2",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-22T18:43:11.684Z"
+  },
+  {
    "cve": "CVE-2026-139934",
    "products": [
     {
@@ -234283,6 +234370,27 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2026-12-10T18:05:08.801Z"
+  },
+  {
+   "cve": "CVE-2026-145459",
+   "products": [
+    {
+     "default_status": "unknown",
+     "product": "iOS and iPadOS",
+     "source": "cna",
+     "vendor": "Apple",
+     "versions": [
+      {
+       "less_than": "27.3.1",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-22T18:43:11.841Z"
   },
   {
    "cve": "CVE-2026-145693",
@@ -267929,6 +268037,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-22T09:25:50Z",
+ "kev_generated_at": "2026-12-22T20:29:15Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }

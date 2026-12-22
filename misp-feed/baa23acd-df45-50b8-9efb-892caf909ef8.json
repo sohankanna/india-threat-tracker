@@ -104,7 +104,7 @@
     "category": "External analysis",
     "value": "CVE-2019-11634",
     "to_ids": false,
-    "comment": "Citrix Workspace Application and Receiver for Windows; KEV 2021-11-03; EPSS 0.081; known ransomware use",
+    "comment": "Citrix Workspace Application and Receiver for Windows; KEV 2021-11-03; EPSS 0.075; known ransomware use",
     "timestamp": "1635897600",
     "distribution": "5",
     "disable_correlation": false
@@ -544,7 +544,7 @@
     "category": "External analysis",
     "value": "CVE-2021-20038",
     "to_ids": false,
-    "comment": "SonicWall SMA 100 Appliances; KEV 2022-01-28; EPSS 0.999; known ransomware use",
+    "comment": "SonicWall SMA100 Appliances; KEV 2022-01-28; EPSS 0.999; known ransomware use",
     "timestamp": "1643328000",
     "distribution": "5",
     "disable_correlation": false
@@ -2084,7 +2084,7 @@
     "category": "External analysis",
     "value": "CVE-2026-20122",
     "to_ids": false,
-    "comment": "Cisco Catalyst SD-WAN Manger; KEV 2026-04-20; EPSS 0.255",
+    "comment": "Cisco Catalyst SD-WAN Manager; KEV 2026-04-20; EPSS 0.255",
     "timestamp": "1776643200",
     "distribution": "5",
     "disable_correlation": false
@@ -2700,7 +2700,7 @@
     "category": "External analysis",
     "value": "CVE-2025-42884",
     "to_ids": false,
-    "comment": "SAP NetWeaver; KEV 2026-11-20; EPSS 0.012",
+    "comment": "SAP NetWeaver; KEV 2026-11-20; EPSS 0.014",
     "timestamp": "1795132800",
     "distribution": "5",
     "disable_correlation": false
