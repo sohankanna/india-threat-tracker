@@ -1,6 +1,6 @@
 {
  "coverage": {
-  "fetch_failures_this_run": 0,
+  "fetch_failures_this_run": 1,
   "kev_cves": 1863,
   "records_published": 1863,
   "unavailable": 0,
@@ -77192,7 +77192,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-16T20:58:24.104Z"
+   "record_updated": "2026-12-21T16:54:28.414Z"
   },
   {
    "cve": "CVE-2022-26871",
@@ -79533,7 +79533,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-16T20:58:23.795Z"
+   "record_updated": "2026-12-21T16:54:15.475Z"
   },
   {
    "cve": "CVE-2022-32893",
@@ -177790,650 +177790,10 @@
        "version_type": "original_commit_for_fix"
       }
      ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:4.6:*:*:*:*:*:*:*"
-     ],
-     "default_status": "affected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "status": "affected",
-       "version": "4.6"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*"
-     ],
-     "default_status": "unaffected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "051c0bde9f04",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "db0082825037",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "2295a7ef5c8c",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "eacb8b195579",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "81dd3c82a456",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "5af198c38712",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "b8af8e6118a6",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "92f1655aa2b2",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*"
-     ],
-     "default_status": "unaffected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "051c0bde9f04",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "db0082825037",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "2295a7ef5c8c",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "eacb8b195579",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "81dd3c82a456",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "5af198c38712",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "b8af8e6118a6",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "92f1655aa2b2",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*"
-     ],
-     "default_status": "unaffected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "051c0bde9f04",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "db0082825037",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "2295a7ef5c8c",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "eacb8b195579",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "81dd3c82a456",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "5af198c38712",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "b8af8e6118a6",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "92f1655aa2b2",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*"
-     ],
-     "default_status": "unaffected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "051c0bde9f04",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "db0082825037",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "2295a7ef5c8c",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "eacb8b195579",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "81dd3c82a456",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "5af198c38712",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "b8af8e6118a6",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "92f1655aa2b2",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*"
-     ],
-     "default_status": "unaffected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "051c0bde9f04",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "db0082825037",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "2295a7ef5c8c",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "eacb8b195579",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "81dd3c82a456",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "5af198c38712",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "b8af8e6118a6",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "92f1655aa2b2",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*"
-     ],
-     "default_status": "unaffected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "051c0bde9f04",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "db0082825037",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "2295a7ef5c8c",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "eacb8b195579",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "81dd3c82a456",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "5af198c38712",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "b8af8e6118a6",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "92f1655aa2b2",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*"
-     ],
-     "default_status": "unaffected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "051c0bde9f04",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "db0082825037",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "2295a7ef5c8c",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "eacb8b195579",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "81dd3c82a456",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "5af198c38712",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "b8af8e6118a6",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "92f1655aa2b2",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*"
-     ],
-     "default_status": "unaffected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "051c0bde9f04",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "db0082825037",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "2295a7ef5c8c",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "eacb8b195579",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "81dd3c82a456",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "5af198c38712",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "b8af8e6118a6",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      },
-      {
-       "less_than": "92f1655aa2b2",
-       "status": "affected",
-       "version": "a87cb3e48ee8",
-       "version_type": "git"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:*"
-     ],
-     "default_status": "affected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "4.6",
-       "status": "unaffected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:4.19.316:*:*:*:*:*:*:*"
-     ],
-     "default_status": "affected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "4.20",
-       "status": "unaffected",
-       "version": "4.19.316",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:5.4.278:*:*:*:*:*:*:*"
-     ],
-     "default_status": "affected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "5.5",
-       "status": "unaffected",
-       "version": "5.4.278",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:5.10.219:*:*:*:*:*:*:*"
-     ],
-     "default_status": "affected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "5.11",
-       "status": "unaffected",
-       "version": "5.10.219",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:5.15.161:*:*:*:*:*:*:*"
-     ],
-     "default_status": "affected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "5.16",
-       "status": "unaffected",
-       "version": "5.15.161",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:6.1.94:*:*:*:*:*:*:*"
-     ],
-     "default_status": "affected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "6.2",
-       "status": "unaffected",
-       "version": "6.1.94",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:6.6.34:*:*:*:*:*:*:*"
-     ],
-     "default_status": "affected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "6.7",
-       "status": "unaffected",
-       "version": "6.6.34",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:6.9.4:*:*:*:*:*:*:*"
-     ],
-     "default_status": "affected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than": "6.10",
-       "status": "unaffected",
-       "version": "6.9.4",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "cpes": [
-      "cpe:2.3:o:linux:linux_kernel:6.10:*:*:*:*:*:*:*"
-     ],
-     "default_status": "affected",
-     "product": "linux_kernel",
-     "source": "adp:CISA-ADP",
-     "vendor": "linux",
-     "versions": [
-      {
-       "less_than_or_equal": "*",
-       "status": "unaffected",
-       "version": "6.10",
-       "version_type": "custom"
-      }
-     ]
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-08-05T11:32:22.196Z"
+   "record_updated": "2026-12-21T23:01:15.978Z"
   },
   {
    "cve": "CVE-2024-37079",
@@ -209486,7 +208846,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-16T20:58:25.064Z"
+   "record_updated": "2026-12-21T16:55:46.884Z"
   },
   {
    "cve": "CVE-2025-30066",
@@ -222462,10 +221822,696 @@
        "version_type": "custom"
       }
      ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC BX-21A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC BX-24A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC BX-28A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC BX-29A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC BX-32A / IPC PX-32A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC BX-39A / IPC PX-39A / IPC PX-39A PRO",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC BX-53A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC BX-53B",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC BX-54A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC BX-56A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC BX-59A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC MD-57A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC PX-24A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC PX-28A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC RC-543A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC RC-543B",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC RC-545A / IPC RW-545A / IPC RS-545A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC RS-717A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC RS-828A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC RW-528A / IPC RW-548A / IPC RS-528A / IPC RS-548A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC RW-543A",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC RW-543B",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC1047E",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC127E",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC227E / IPC277E",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC227G / IPC277G / IPC277G PRO / IPC327G / IPC377G",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC3000 SMART V2",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC3000 SMART V3",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC327E",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC347E",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC347G",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC377E",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC427E / IPC477E / IPC477E PRO",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC527G",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC547J",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC IPC627E / IPC627E-5 / IPC647E / IPC677E / IPC847E",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC PCS 7 V10.0",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SIMATIC PCS 7 V9.1",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "BMS - Brake Measurement System",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "Fleetware",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "PCK - Profile Check",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "PMS - Pantograph Measurement System",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "PSCK3D - Profile & Surface Check 3D",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "RailStudio",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SCK2D - Surface Check 2D",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "SMS - Straightness Measuring Machine",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "UPMS - Under Press Measurement System",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "WCH - Wheel Check Hot",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "WPMS - Wheel Profile Measurement System",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-16T21:54:14.461Z"
+   "record_updated": "2026-12-22T15:48:14.029Z"
   },
   {
    "cve": "CVE-2026-106931",
@@ -258417,7 +258463,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-10-07T18:11:52.501Z"
+   "record_updated": "2026-12-21T04:14:06.654Z"
   },
   {
    "cve": "CVE-2026-48282",
@@ -260321,7 +260367,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-10T04:55:43.166Z"
+   "record_updated": "2026-12-21T20:31:03.404Z"
   },
   {
    "cve": "CVE-2026-53266",
@@ -268037,6 +268083,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-22T20:29:15Z",
+ "kev_generated_at": "2026-12-23T09:00:13Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
