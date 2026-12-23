@@ -1,10 +1,10 @@
 {
  "coverage": {
-  "fetch_failures_this_run": 1,
-  "kev_cves": 1863,
-  "records_published": 1863,
+  "fetch_failures_this_run": 0,
+  "kev_cves": 1867,
+  "records_published": 1867,
   "unavailable": 0,
-  "with_version_entries": 1863
+  "with_version_entries": 1867
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -231371,6 +231371,119 @@
    "record_updated": "2026-11-11T04:55:45.890Z"
   },
   {
+   "cve": "CVE-2026-125615",
+   "products": [
+    {
+     "default_status": "affected",
+     "product": "Movable Type",
+     "source": "cna",
+     "vendor": "Six Apart Ltd.",
+     "versions": [
+      {
+       "status": "unaffected",
+       "version": "9.3.2"
+      },
+      {
+       "status": "unaffected",
+       "version": "9.0.12"
+      },
+      {
+       "status": "unaffected",
+       "version": "8.8.8"
+      }
+     ]
+    },
+    {
+     "default_status": "affected",
+     "product": "Movable Type Advanced",
+     "source": "cna",
+     "vendor": "Six Apart Ltd.",
+     "versions": [
+      {
+       "status": "unaffected",
+       "version": "9.3.2"
+      },
+      {
+       "status": "unaffected",
+       "version": "9.0.12"
+      },
+      {
+       "status": "unaffected",
+       "version": "8.8.8"
+      }
+     ]
+    },
+    {
+     "default_status": "affected",
+     "product": "Movable Type Premium",
+     "source": "cna",
+     "vendor": "Six Apart Ltd.",
+     "versions": [
+      {
+       "status": "unaffected",
+       "version": "9.3.2"
+      },
+      {
+       "status": "unaffected",
+       "version": "9.0.12"
+      },
+      {
+       "status": "affected",
+       "version": "2.20"
+      }
+     ]
+    },
+    {
+     "default_status": "affected",
+     "product": "Movable Type Premium Advanced Edition",
+     "source": "cna",
+     "vendor": "Six Apart Ltd.",
+     "versions": [
+      {
+       "status": "unaffected",
+       "version": "9.3.2"
+      },
+      {
+       "status": "unaffected",
+       "version": "9.0.12"
+      },
+      {
+       "status": "affected",
+       "version": "2.20"
+      }
+     ]
+    },
+    {
+     "default_status": "unaffected",
+     "product": "PowerCMS",
+     "source": "cna",
+     "vendor": "Alfasado Inc.",
+     "versions": [
+      {
+       "less_than_or_equal": "7.2",
+       "status": "affected",
+       "version": "7.00",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "6.84",
+       "status": "affected",
+       "version": "6.00",
+       "version_type": "semver"
+      },
+      {
+       "less_than_or_equal": "5.44",
+       "status": "affected",
+       "version": "5.00",
+       "version_type": "semver"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-23T18:43:56.262Z"
+  },
+  {
    "cve": "CVE-2026-12569",
    "products": [
     {
@@ -234418,6 +234531,93 @@
    "record_updated": "2026-12-10T18:05:08.801Z"
   },
   {
+   "cve": "CVE-2026-144980",
+   "products": [
+    {
+     "default_status": "affected",
+     "product": "Movable Type",
+     "source": "cna",
+     "vendor": "Six Apart Ltd.",
+     "versions": [
+      {
+       "status": "unaffected",
+       "version": "9.3.3"
+      },
+      {
+       "status": "unaffected",
+       "version": "9.0.13"
+      },
+      {
+       "status": "unaffected",
+       "version": "8.8.9"
+      }
+     ]
+    },
+    {
+     "default_status": "affected",
+     "product": "Movable Type Advanced",
+     "source": "cna",
+     "vendor": "Six Apart Ltd.",
+     "versions": [
+      {
+       "status": "unaffected",
+       "version": "9.3.3"
+      },
+      {
+       "status": "unaffected",
+       "version": "9.0.13"
+      },
+      {
+       "status": "unaffected",
+       "version": "8.8.9"
+      }
+     ]
+    },
+    {
+     "default_status": "affected",
+     "product": "Movable Type Premium",
+     "source": "cna",
+     "vendor": "Six Apart Ltd.",
+     "versions": [
+      {
+       "status": "unaffected",
+       "version": "9.3.3"
+      },
+      {
+       "status": "unaffected",
+       "version": "9.0.13"
+      },
+      {
+       "status": "affected",
+       "version": "2.21"
+      }
+     ]
+    },
+    {
+     "default_status": "affected",
+     "product": "Movable Type Premium Advanced Edition",
+     "source": "cna",
+     "vendor": "Six Apart Ltd.",
+     "versions": [
+      {
+       "status": "unaffected",
+       "version": "9.3.3"
+      },
+      {
+       "status": "unaffected",
+       "version": "9.0.13"
+      },
+      {
+       "status": "affected",
+       "version": "2.21"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-23T18:43:56.438Z"
+  },
+  {
    "cve": "CVE-2026-145459",
    "products": [
     {
@@ -235996,6 +236196,54 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2026-12-19T04:55:30.849Z"
+  },
+  {
+   "cve": "CVE-2026-156441",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "modules": [
+      "CatDV Server"
+     ],
+     "product": "CatDV",
+     "source": "cna",
+     "vendor": "Quantum",
+     "versions": [
+      {
+       "less_than": "10.8.1",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-23T18:43:56.095Z"
+  },
+  {
+   "cve": "CVE-2026-156442",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "modules": [
+      "CatDV Server"
+     ],
+     "product": "CatDV",
+     "source": "cna",
+     "vendor": "Quantum",
+     "versions": [
+      {
+       "less_than": "10.8.1",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-23T18:43:55.952Z"
   },
   {
    "cve": "CVE-2026-1603",
@@ -268083,6 +268331,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-23T09:00:13Z",
+ "kev_generated_at": "2026-12-23T20:04:12Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }

@@ -1193,7 +1193,7 @@
     "category": "External analysis",
     "value": "CVE-2024-6670",
     "to_ids": false,
-    "comment": "Progress WhatsUp Gold; KEV 2024-09-16; EPSS 0.929; known ransomware use",
+    "comment": "Progress WhatsUp Gold; KEV 2024-09-16; EPSS 0.930; known ransomware use",
     "timestamp": "1726444800",
     "distribution": "5",
     "disable_correlation": false
@@ -1787,7 +1787,7 @@
     "category": "External analysis",
     "value": "CVE-2025-64446",
     "to_ids": false,
-    "comment": "Fortinet FortiWeb; KEV 2025-11-14; EPSS 0.920",
+    "comment": "Fortinet FortiWeb; KEV 2025-11-14; EPSS 0.924",
     "timestamp": "1763078400",
     "distribution": "5",
     "disable_correlation": false
@@ -1798,7 +1798,7 @@
     "category": "External analysis",
     "value": "CVE-2025-58034",
     "to_ids": false,
-    "comment": "Fortinet FortiWeb; KEV 2025-11-18; EPSS 0.625",
+    "comment": "Fortinet FortiWeb; KEV 2025-11-18; EPSS 0.628",
     "timestamp": "1763424000",
     "distribution": "5",
     "disable_correlation": false
@@ -2117,7 +2117,7 @@
     "category": "External analysis",
     "value": "CVE-2026-0300",
     "to_ids": false,
-    "comment": "Palo Alto Networks PAN-OS; KEV 2026-05-06; EPSS 0.433",
+    "comment": "Palo Alto Networks PAN-OS; KEV 2026-05-06; EPSS 0.415",
     "timestamp": "1778025600",
     "distribution": "5",
     "disable_correlation": false
