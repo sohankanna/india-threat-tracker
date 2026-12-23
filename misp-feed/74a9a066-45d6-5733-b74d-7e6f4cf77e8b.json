@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "74a9a066-45d6-5733-b74d-7e6f4cf77e8b",
   "info": "India Threat Tracker: new lookalike domains of Indian banks, payment apps and government sites (leads, not verified)",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "threat_level_id": "3",
   "analysis": "2",
-  "timestamp": "1797897600",
-  "publish_timestamp": "1797897600",
+  "timestamp": "1797984000",
+  "publish_timestamp": "1797984000",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -21,28 +21,6 @@
    }
   ],
   "Attribute": [
-   {
-    "uuid": "4f247eb7-a9a6-561d-86e7-f3224ab4b9c1",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "achallan.com",
-    "to_ids": false,
-    "comment": "Lookalike of Parivahan / e-Challan (vowel-swap), first seen 2026-11-22. Lead, not verified.",
-    "timestamp": "1795305600",
-    "distribution": "5",
-    "disable_correlation": false
-   },
-   {
-    "uuid": "dd5e3a94-729c-503a-8bab-b015473377fd",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "bhimupiapp.in",
-    "to_ids": false,
-    "comment": "Lookalike of NPCI / UPI / BHIM (dictionary), first seen 2026-11-22. Lead, not verified.",
-    "timestamp": "1795305600",
-    "distribution": "5",
-    "disable_correlation": false
-   },
    {
     "uuid": "3fa5886b-b261-5bbd-8260-9b1543ececcc",
     "type": "domain",
@@ -227,6 +205,28 @@
     "to_ids": false,
     "comment": "Lookalike of PhonePe (replacement), first seen 2026-12-22, first TLS certificate 2020-12-27. Lead, not verified.",
     "timestamp": "1797897600",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "bc08c94e-e372-57f2-b51a-c4f23a525e5c",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "bankofbaroda.online",
+    "to_ids": false,
+    "comment": "Lookalike of Bank of Baroda (tld-swap), first seen 2026-12-23, first TLS certificate 2020-04-20. Lead, not verified.",
+    "timestamp": "1797984000",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "2fdbcc1b-cc00-58b2-bd19-9d7ec686f985",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "echalln.in",
+    "to_ids": false,
+    "comment": "Lookalike of Parivahan / e-Challan (omission), first seen 2026-12-23. Lead, not verified.",
+    "timestamp": "1797984000",
     "distribution": "5",
     "disable_correlation": false
    }
