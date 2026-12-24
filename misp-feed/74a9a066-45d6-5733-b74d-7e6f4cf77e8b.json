@@ -218,17 +218,6 @@
     "timestamp": "1797984000",
     "distribution": "5",
     "disable_correlation": false
-   },
-   {
-    "uuid": "2fdbcc1b-cc00-58b2-bd19-9d7ec686f985",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "echalln.in",
-    "to_ids": false,
-    "comment": "Lookalike of Parivahan / e-Challan (omission), first seen 2026-12-23. Lead, not verified.",
-    "timestamp": "1797984000",
-    "distribution": "5",
-    "disable_correlation": false
    }
   ]
  }
