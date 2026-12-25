@@ -2777,7 +2777,7 @@
     "category": "External analysis",
     "value": "CVE-2026-136858",
     "to_ids": false,
-    "comment": "JetBrains TeamCity; KEV 2026-12-10; EPSS 0.685",
+    "comment": "JetBrains TeamCity; KEV 2026-12-10; EPSS 0.695",
     "timestamp": "1796860800",
     "distribution": "5",
     "disable_correlation": false
@@ -2832,7 +2832,7 @@
     "category": "External analysis",
     "value": "CVE-2026-131524",
     "to_ids": false,
-    "comment": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software; KEV 2026-12-16; EPSS 0.098",
+    "comment": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software; KEV 2026-12-16; EPSS 0.155",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
