@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "74a9a066-45d6-5733-b74d-7e6f4cf77e8b",
   "info": "India Threat Tracker: new lookalike domains of Indian banks, payment apps and government sites (leads, not verified)",
-  "date": "2026-12-23",
+  "date": "2026-12-25",
   "threat_level_id": "3",
   "analysis": "2",
-  "timestamp": "1797984000",
-  "publish_timestamp": "1797984000",
+  "timestamp": "1798156800",
+  "publish_timestamp": "1798156800",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -216,6 +216,28 @@
     "to_ids": false,
     "comment": "Lookalike of Bank of Baroda (tld-swap), first seen 2026-12-23, first TLS certificate 2020-04-20. Lead, not verified.",
     "timestamp": "1797984000",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "ecdd84c4-b3f4-5fe1-829b-5c2e158d294b",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "axissbank.com",
+    "to_ids": false,
+    "comment": "Lookalike of Axis Bank (repetition), first seen 2026-12-25, first TLS certificate 2021-02-04. Lead, not verified.",
+    "timestamp": "1798156800",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "c8f66279-a11b-564b-b8fe-8567b9390394",
+    "type": "domain",
+    "category": "Network activity",
+    "value": "echallin.in",
+    "to_ids": false,
+    "comment": "Lookalike of Parivahan / e-Challan (vowel-swap), first seen 2026-12-25. Lead, not verified.",
+    "timestamp": "1798156800",
     "distribution": "5",
     "disable_correlation": false
    }
