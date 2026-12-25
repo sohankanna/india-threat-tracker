@@ -1,6 +1,6 @@
 {
   "feed": "certin-gap",
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "window_start": "2026-01-01",
   "scan_complete": false,
   "scanned": {
@@ -42,7 +42,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-12-17",
       "known_ransomware": false,
-      "epss": 0.01687,
+      "epss": 0.11303,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -78,7 +78,7 @@
       "india_relevance": "high",
       "kev_added": "2026-12-16",
       "known_ransomware": false,
-      "epss": 0.75921,
+      "epss": 0.71915,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -198,7 +198,7 @@
       "india_relevance": "high",
       "kev_added": "2026-12-15",
       "known_ransomware": false,
-      "epss": 0.86046,
+      "epss": 0.83586,
       "status": "pending",
       "certin": [],
       "lag_days": null

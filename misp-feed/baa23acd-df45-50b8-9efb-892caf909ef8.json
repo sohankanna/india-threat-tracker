@@ -2799,7 +2799,7 @@
     "category": "External analysis",
     "value": "CVE-2026-123903",
     "to_ids": false,
-    "comment": "Broadcom VMware vCenter Server; KEV 2026-12-15; EPSS 0.860",
+    "comment": "Broadcom VMware vCenter Server; KEV 2026-12-15; EPSS 0.836",
     "timestamp": "1797292800",
     "distribution": "5",
     "disable_correlation": false
@@ -2843,7 +2843,7 @@
     "category": "External analysis",
     "value": "CVE-2026-142383",
     "to_ids": false,
-    "comment": "Fortinet FortiWeb; KEV 2026-12-16; EPSS 0.759",
+    "comment": "Fortinet FortiWeb; KEV 2026-12-16; EPSS 0.719",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
