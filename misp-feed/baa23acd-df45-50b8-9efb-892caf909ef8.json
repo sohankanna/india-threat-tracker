@@ -1710,7 +1710,7 @@
     "category": "External analysis",
     "value": "CVE-2025-20333",
     "to_ids": false,
-    "comment": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense; KEV 2025-09-25; EPSS 0.723",
+    "comment": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense; KEV 2025-09-25; EPSS 0.866",
     "timestamp": "1758758400",
     "distribution": "5",
     "disable_correlation": false
@@ -1721,7 +1721,7 @@
     "category": "External analysis",
     "value": "CVE-2025-20362",
     "to_ids": false,
-    "comment": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense; KEV 2025-09-25; EPSS 0.869",
+    "comment": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense; KEV 2025-09-25; EPSS 0.947",
     "timestamp": "1758758400",
     "distribution": "5",
     "disable_correlation": false
@@ -1798,7 +1798,7 @@
     "category": "External analysis",
     "value": "CVE-2025-58034",
     "to_ids": false,
-    "comment": "Fortinet FortiWeb; KEV 2025-11-18; EPSS 0.707",
+    "comment": "Fortinet FortiWeb; KEV 2025-11-18; EPSS 0.708",
     "timestamp": "1763424000",
     "distribution": "5",
     "disable_correlation": false
@@ -2810,7 +2810,7 @@
     "category": "External analysis",
     "value": "CVE-2023-45648",
     "to_ids": false,
-    "comment": "Apache Tomcat; KEV 2026-12-16; EPSS 0.355",
+    "comment": "Apache Tomcat; KEV 2026-12-16; EPSS 0.366",
     "timestamp": "1797379200",
     "distribution": "5",
     "disable_correlation": false
