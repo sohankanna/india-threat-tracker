@@ -181365,7 +181365,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-17T04:56:34.384Z"
+   "record_updated": "2026-12-21T16:56:25.491Z"
   },
   {
    "cve": "CVE-2024-38475",
@@ -214429,7 +214429,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-17T04:56:33.428Z"
+   "record_updated": "2026-12-21T16:55:08.241Z"
   },
   {
    "cve": "CVE-2025-4632",
@@ -233066,7 +233066,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-22T18:43:11.684Z"
+   "record_updated": "2026-12-23T04:55:15.591Z"
   },
   {
    "cve": "CVE-2026-139934",
@@ -233085,7 +233085,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-18T23:25:55.511Z"
+   "record_updated": "2026-12-22T15:48:27.090Z"
   },
   {
    "cve": "CVE-2026-140097",
@@ -256396,7 +256396,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-17T04:55:46.124Z"
+   "record_updated": "2026-12-21T16:58:08.990Z"
   },
   {
    "cve": "CVE-2026-41709",
@@ -261145,7 +261145,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-15T23:01:38.881Z"
+   "record_updated": "2026-12-21T20:30:24.617Z"
   },
   {
    "cve": "CVE-2026-55255",
@@ -264466,7 +264466,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-23T22:41:19.035Z"
+   "record_updated": "2026-12-21T20:30:50.471Z"
   },
   {
    "cve": "CVE-2026-76504",
@@ -268331,6 +268331,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-26T18:59:30Z",
+ "kev_generated_at": "2026-12-27T09:17:59Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
