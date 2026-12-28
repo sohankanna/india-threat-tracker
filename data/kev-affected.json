@@ -1,10 +1,10 @@
 {
  "coverage": {
   "fetch_failures_this_run": 0,
-  "kev_cves": 1867,
-  "records_published": 1867,
+  "kev_cves": 1870,
+  "records_published": 1870,
   "unavailable": 0,
-  "with_version_entries": 1867
+  "with_version_entries": 1870
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -233088,6 +233088,93 @@
    "record_updated": "2026-12-22T15:48:27.090Z"
   },
   {
+   "cve": "CVE-2026-139968",
+   "products": [
+    {
+     "default_status": "affected",
+     "product": "Movable Type",
+     "source": "cna",
+     "vendor": "Six Apart Ltd.",
+     "versions": [
+      {
+       "status": "unaffected",
+       "version": "9.3.3"
+      },
+      {
+       "status": "unaffected",
+       "version": "9.0.13"
+      },
+      {
+       "status": "unaffected",
+       "version": "8.8.9"
+      }
+     ]
+    },
+    {
+     "default_status": "affected",
+     "product": "Movable Type Advanced",
+     "source": "cna",
+     "vendor": "Six Apart Ltd.",
+     "versions": [
+      {
+       "status": "unaffected",
+       "version": "9.3.3"
+      },
+      {
+       "status": "unaffected",
+       "version": "9.0.13"
+      },
+      {
+       "status": "unaffected",
+       "version": "8.8.9"
+      }
+     ]
+    },
+    {
+     "default_status": "affected",
+     "product": "Movable Type Premium",
+     "source": "cna",
+     "vendor": "Six Apart Ltd.",
+     "versions": [
+      {
+       "status": "unaffected",
+       "version": "9.3.3"
+      },
+      {
+       "status": "unaffected",
+       "version": "9.0.13"
+      },
+      {
+       "status": "affected",
+       "version": "2.21"
+      }
+     ]
+    },
+    {
+     "default_status": "affected",
+     "product": "Movable Type Premium Advanced Edition",
+     "source": "cna",
+     "vendor": "Six Apart Ltd.",
+     "versions": [
+      {
+       "status": "unaffected",
+       "version": "9.3.3"
+      },
+      {
+       "status": "unaffected",
+       "version": "9.0.13"
+      },
+      {
+       "status": "affected",
+       "version": "2.21"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-28T20:58:24.159Z"
+  },
+  {
    "cve": "CVE-2026-140097",
    "products": [
     {
@@ -235690,7 +235777,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-22T15:48:12.591Z"
+   "record_updated": "2026-12-28T15:57:29.260Z"
   },
   {
    "cve": "CVE-2026-145717",
@@ -236036,6 +236123,28 @@
    "record_updated": "2026-12-23T15:47:16.407Z"
   },
   {
+   "cve": "CVE-2026-152654",
+   "products": [
+    {
+     "default_status": "unknown",
+     "platforms": [
+      "Linux"
+     ],
+     "product": "SMA1000",
+     "source": "cna",
+     "vendor": "SonicWall",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "12.4.3-03670 (platform-hotfix) and older versions"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-28T20:58:23.835Z"
+  },
+  {
    "cve": "CVE-2026-15409",
    "products": [
     {
@@ -236196,6 +236305,27 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2026-12-19T04:55:30.849Z"
+  },
+  {
+   "cve": "CVE-2026-155261",
+   "products": [
+    {
+     "default_status": "unknown",
+     "product": "Rocket Terminal Emulator Web Edition (RTE Web)",
+     "source": "cna",
+     "vendor": "Rocket Software",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "10.0.0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-28T20:58:24.497Z"
   },
   {
    "cve": "CVE-2026-156441",
@@ -261394,7 +261524,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-15T22:58:35.033Z"
+   "record_updated": "2026-12-28T15:49:23.415Z"
   },
   {
    "cve": "CVE-2026-56164",
@@ -261590,7 +261720,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-15T22:58:54.686Z"
+   "record_updated": "2026-12-28T15:49:42.511Z"
   },
   {
    "cve": "CVE-2026-58704",
@@ -268331,6 +268461,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-28T10:13:10Z",
+ "kev_generated_at": "2026-12-28T23:53:57Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }

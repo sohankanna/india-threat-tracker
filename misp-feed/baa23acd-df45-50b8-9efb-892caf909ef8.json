@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "baa23acd-df45-50b8-9efb-892caf909ef8",
   "info": "India Threat Tracker: actively exploited vulnerabilities, high India relevance (CISA KEV + EPSS)",
-  "date": "2026-12-16",
+  "date": "2026-12-28",
   "threat_level_id": "2",
   "analysis": "2",
-  "timestamp": "1797379200",
-  "publish_timestamp": "1797379200",
+  "timestamp": "1798416000",
+  "publish_timestamp": "1798416000",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -1864,7 +1864,7 @@
     "category": "External analysis",
     "value": "CVE-2026-24858",
     "to_ids": false,
-    "comment": "Fortinet Multiple Products; KEV 2026-01-27; EPSS 0.866",
+    "comment": "Fortinet Multiple Products; KEV 2026-01-27; EPSS 0.871",
     "timestamp": "1769472000",
     "distribution": "5",
     "disable_correlation": false
@@ -2856,6 +2856,17 @@
     "to_ids": false,
     "comment": "F5 BIG-IP; KEV 2026-12-16; EPSS 0.009",
     "timestamp": "1797379200",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "ed2205b9-5f7f-5f03-83be-1541565c2718",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2026-152654",
+    "to_ids": false,
+    "comment": "SonicWall SMA1000 Appliances; KEV 2026-12-28; EPSS 0.020",
+    "timestamp": "1798416000",
     "distribution": "5",
     "disable_correlation": false
    }
