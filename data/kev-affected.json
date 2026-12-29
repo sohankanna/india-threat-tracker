@@ -1,10 +1,10 @@
 {
  "coverage": {
-  "fetch_failures_this_run": 0,
-  "kev_cves": 1870,
-  "records_published": 1870,
-  "unavailable": 0,
-  "with_version_entries": 1870
+  "fetch_failures_this_run": 1,
+  "kev_cves": 1874,
+  "records_published": 1873,
+  "unavailable": 1,
+  "with_version_entries": 1873
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -48269,6 +48269,25 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2025-10-21T23:35:41.702Z"
+  },
+  {
+   "cve": "CVE-2020-15175",
+   "products": [
+    {
+     "default_status": "unknown",
+     "product": "glpi",
+     "source": "cna",
+     "vendor": "glpi-project",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "< 9.5.2"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-29T20:58:24.524Z"
   },
   {
    "cve": "CVE-2020-15415",
@@ -235910,7 +235929,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-19T04:55:28.872Z"
+   "record_updated": "2026-12-29T21:11:00.257Z"
   },
   {
    "cve": "CVE-2026-146879",
@@ -235931,7 +235950,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-19T04:55:28.206Z"
+   "record_updated": "2026-12-29T21:10:49.490Z"
   },
   {
    "cve": "CVE-2026-146888",
@@ -236052,6 +236071,12 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2026-12-15T10:51:50.551Z"
+  },
+  {
+   "cve": "CVE-2026-149358",
+   "products": [],
+   "record_state": "unavailable",
+   "record_updated": null
   },
   {
    "cve": "CVE-2026-151754",
@@ -236304,7 +236329,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-19T04:55:30.849Z"
+   "record_updated": "2026-12-29T21:15:22.799Z"
   },
   {
    "cve": "CVE-2026-155261",
@@ -236393,6 +236418,49 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2026-03-10T03:55:23.819Z"
+  },
+  {
+   "cve": "CVE-2026-161211",
+   "products": [
+    {
+     "default_status": "unknown",
+     "product": "validator",
+     "source": "cna",
+     "vendor": "validator",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "< 26.12.22"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "validator",
+     "source": "cna",
+     "vendor": "nu.validator",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "< 26.12.22"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
+     "product": "vnu-jar",
+     "source": "cna",
+     "vendor": "validator",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "< 26.12.22"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-29T20:58:23.857Z"
   },
   {
    "cve": "CVE-2026-16232",
@@ -260364,6 +260432,25 @@
    "record_updated": "2026-08-04T03:56:11.310Z"
   },
   {
+   "cve": "CVE-2026-52728",
+   "products": [
+    {
+     "default_status": "unknown",
+     "product": "genericobject",
+     "source": "cna",
+     "vendor": "pluginsGLPI",
+     "versions": [
+      {
+       "status": "affected",
+       "version": ">= 2.12.0, < 2.14.15"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-29T20:58:24.176Z"
+  },
+  {
    "cve": "CVE-2026-5281",
    "products": [
     {
@@ -268461,6 +268548,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-29T09:54:57Z",
+ "kev_generated_at": "2026-12-29T21:26:06Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }

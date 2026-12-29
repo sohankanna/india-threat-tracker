@@ -2865,7 +2865,7 @@
     "category": "External analysis",
     "value": "CVE-2026-152654",
     "to_ids": false,
-    "comment": "SonicWall SMA1000 Appliances; KEV 2026-12-28; EPSS 0.020",
+    "comment": "SonicWall SMA1000 Appliances; KEV 2026-12-28; EPSS 0.027",
     "timestamp": "1798416000",
     "distribution": "5",
     "disable_correlation": false
