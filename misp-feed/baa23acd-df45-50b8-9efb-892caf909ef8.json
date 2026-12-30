@@ -2,11 +2,11 @@
  "Event": {
   "uuid": "baa23acd-df45-50b8-9efb-892caf909ef8",
   "info": "India Threat Tracker: actively exploited vulnerabilities, high India relevance (CISA KEV + EPSS)",
-  "date": "2026-12-28",
+  "date": "2026-12-30",
   "threat_level_id": "2",
   "analysis": "2",
-  "timestamp": "1798416000",
-  "publish_timestamp": "1798416000",
+  "timestamp": "1798588800",
+  "publish_timestamp": "1798588800",
   "published": true,
   "Orgc": {
    "name": "India Threat Tracker",
@@ -577,7 +577,7 @@
     "category": "External analysis",
     "value": "CVE-2018-8581",
     "to_ids": false,
-    "comment": "Microsoft Exchange Server; KEV 2022-03-03; EPSS 0.726; known ransomware use",
+    "comment": "Microsoft Exchange Server; KEV 2022-03-03; EPSS 0.720; known ransomware use",
     "timestamp": "1646265600",
     "distribution": "5",
     "disable_correlation": false
@@ -1512,7 +1512,7 @@
     "category": "External analysis",
     "value": "CVE-2023-44221",
     "to_ids": false,
-    "comment": "SonicWall SMA100 Appliances; KEV 2025-05-01; EPSS 0.746",
+    "comment": "SonicWall SMA100 Appliances; KEV 2025-05-01; EPSS 0.733",
     "timestamp": "1746057600",
     "distribution": "5",
     "disable_correlation": false
@@ -2018,7 +2018,7 @@
     "category": "External analysis",
     "value": "CVE-2026-1340",
     "to_ids": false,
-    "comment": "Ivanti Endpoint Manager Mobile (EPMM); KEV 2026-04-08; EPSS 0.991",
+    "comment": "Ivanti Endpoint Manager Mobile (EPMM); KEV 2026-04-08; EPSS 0.990",
     "timestamp": "1775606400",
     "distribution": "5",
     "disable_correlation": false
@@ -2867,6 +2867,17 @@
     "to_ids": false,
     "comment": "SonicWall SMA1000 Appliances; KEV 2026-12-28; EPSS 0.027",
     "timestamp": "1798416000",
+    "distribution": "5",
+    "disable_correlation": false
+   },
+   {
+    "uuid": "0dcb67d2-7494-5735-9d57-a9f455f7fa44",
+    "type": "vulnerability",
+    "category": "External analysis",
+    "value": "CVE-2026-149566",
+    "to_ids": false,
+    "comment": "Broadcom VMware vCenter; KEV 2026-12-30; EPSS 0.013",
+    "timestamp": "1798588800",
     "distribution": "5",
     "disable_correlation": false
    }

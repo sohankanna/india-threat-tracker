@@ -11,18 +11,30 @@
   },
   "method": "India-relevant (high/medium) CISA KEV entries added since window_start, matched by CVE ID against CERT-In vulnerability notes (CIVN). lag_days = first CERT-In note date minus KEV date; negative means CERT-In published first. 'no-note' is only used once every note in the window has been checked.",
   "summary": {
-    "kev_considered": 184,
+    "kev_considered": 185,
     "covered": 1,
     "no_note": 0,
-    "pending": 183,
+    "pending": 184,
     "certin_first": 0,
     "same_day": 0,
     "kev_first": 1,
     "median_lag_days": 1,
     "high_relevance_without_note": 0
   },
-  "count": 184,
+  "count": 185,
   "items": [
+    {
+      "cve": "CVE-2026-149566",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "india_relevance": "high",
+      "kev_added": "2026-12-30",
+      "known_ransomware": false,
+      "epss": 0.01263,
+      "status": "pending",
+      "certin": [],
+      "lag_days": null
+    },
     {
       "cve": "CVE-2026-152654",
       "vendor": "SonicWall",
@@ -30,7 +42,7 @@
       "india_relevance": "high",
       "kev_added": "2026-12-28",
       "known_ransomware": false,
-      "epss": 0.02665,
+      "epss": 0.02702,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -66,7 +78,7 @@
       "india_relevance": "high",
       "kev_added": "2026-12-16",
       "known_ransomware": false,
-      "epss": 0.0086,
+      "epss": 0.00879,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -342,7 +354,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-11-24",
       "known_ransomware": false,
-      "epss": 0.93866,
+      "epss": 0.94233,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1609,7 +1621,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-04-24",
       "known_ransomware": false,
-      "epss": 0.87944,
+      "epss": 0.88326,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1777,7 +1789,7 @@
       "india_relevance": "high",
       "kev_added": "2026-04-08",
       "known_ransomware": false,
-      "epss": 0.9906,
+      "epss": 0.99038,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -2149,7 +2161,7 @@
       "india_relevance": "high",
       "kev_added": "2026-01-29",
       "known_ransomware": false,
-      "epss": 0.98688,
+      "epss": 0.98659,
       "status": "pending",
       "certin": [],
       "lag_days": null

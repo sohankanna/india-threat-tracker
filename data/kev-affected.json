@@ -1,10 +1,10 @@
 {
  "coverage": {
   "fetch_failures_this_run": 1,
-  "kev_cves": 1874,
-  "records_published": 1873,
+  "kev_cves": 1882,
+  "records_published": 1881,
   "unavailable": 1,
-  "with_version_entries": 1873
+  "with_version_entries": 1881
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -222620,6 +222620,44 @@
    "record_updated": "2026-10-21T03:56:27.300Z"
   },
   {
+   "cve": "CVE-2026-107101",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "Trellix HX Console",
+     "source": "cna",
+     "vendor": "Trellix",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "10.0.5 and all prior versions"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-30T16:48:08.272Z"
+  },
+  {
+   "cve": "CVE-2026-107105",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "Trellix HX Console",
+     "source": "cna",
+     "vendor": "Trellix",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "10.0.5 and all prior versions"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-30T16:48:07.720Z"
+  },
+  {
    "cve": "CVE-2026-109618",
    "products": [
     {
@@ -227245,20 +227283,6 @@
     },
     {
      "default_status": "unknown",
-     "product": "RUGGEDCOM APE1808",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "*",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
      "product": "Sicharge D",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
@@ -228930,7 +228954,7 @@
      "vendor": "Siemens",
      "versions": [
       {
-       "less_than": "*",
+       "less_than": "FW7.0.22-3.5",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -229023,6 +229047,20 @@
     },
     {
      "default_status": "unknown",
+     "product": "RUGGEDCOM APE1808",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
      "product": "CP61850 (6DD7050-0AA80)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
@@ -229037,7 +229075,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-08T12:59:50.920Z"
+   "record_updated": "2026-12-30T20:24:06.392Z"
   },
   {
    "cve": "CVE-2026-110447",
@@ -232926,6 +232964,25 @@
    "record_updated": "2026-04-09T03:55:54.081Z"
   },
   {
+   "cve": "CVE-2026-13403",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "Trellix HX Console",
+     "source": "cna",
+     "vendor": "Trellix",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "10.0.5 and all prior versions"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-30T16:48:08.105Z"
+  },
+  {
    "cve": "CVE-2026-134624",
    "products": [
     {
@@ -236079,6 +236136,97 @@
    "record_updated": null
   },
   {
+   "cve": "CVE-2026-149566",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "VMware vCenter",
+     "source": "cna",
+     "vendor": "VMware",
+     "versions": [
+      {
+       "less_than": "9.1.2.0100",
+       "status": "affected",
+       "version": "9.1.x.x",
+       "version_type": "custom"
+      },
+      {
+       "status": "affected",
+       "version": "9.0.x.x",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "8.0 U3n",
+       "status": "affected",
+       "version": "8.0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unaffected",
+     "product": "VMware Cloud Foundation (vCenter)",
+     "source": "cna",
+     "vendor": "VMware",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "5.x",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unaffected",
+     "product": "VMware Telco Cloud Platform (vCenter)",
+     "source": "cna",
+     "vendor": "VMware",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "3.0",
+       "version_type": "custom"
+      },
+      {
+       "status": "affected",
+       "version": "4.x",
+       "version_type": "custom"
+      },
+      {
+       "status": "affected",
+       "version": "5.0.x",
+       "version_type": "custom"
+      },
+      {
+       "status": "affected",
+       "version": "5.1.x",
+       "version_type": "custom"
+      },
+      {
+       "status": "affected",
+       "version": "5.2",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unaffected",
+     "product": "VMware Telco Cloud Infrastructure (vCenter)",
+     "source": "cna",
+     "vendor": "VMware",
+     "versions": [
+      {
+       "status": "affected",
+       "version": "3.0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-30T16:48:07.917Z"
+  },
+  {
    "cve": "CVE-2026-151754",
    "products": [
     {
@@ -236418,6 +236566,102 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2026-03-10T03:55:23.819Z"
+  },
+  {
+   "cve": "CVE-2026-160616",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "platforms": [
+      "Windows",
+      "MacOS",
+      "Linux"
+     ],
+     "product": "NG, MF",
+     "source": "cna",
+     "vendor": "PaperCut",
+     "versions": [
+      {
+       "less_than": "26.0.8",
+       "status": "affected",
+       "version": "0",
+       "version_type": "semver"
+      },
+      {
+       "less_than": "25.0.15",
+       "status": "affected",
+       "version": "0",
+       "version_type": "semver"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-30T16:48:08.635Z"
+  },
+  {
+   "cve": "CVE-2026-160618",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "platforms": [
+      "Windows",
+      "MacOS",
+      "Linux"
+     ],
+     "product": "NG, MF",
+     "source": "cna",
+     "vendor": "PaperCut",
+     "versions": [
+      {
+       "less_than": "26.0.8",
+       "status": "affected",
+       "version": "0",
+       "version_type": "semver"
+      },
+      {
+       "less_than": "25.0.15",
+       "status": "affected",
+       "version": "0",
+       "version_type": "semver"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-30T16:48:08.792Z"
+  },
+  {
+   "cve": "CVE-2026-160619",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "platforms": [
+      "Windows",
+      "Linux",
+      "MacOS"
+     ],
+     "product": "NG, MF",
+     "source": "cna",
+     "vendor": "PaperCut",
+     "versions": [
+      {
+       "less_than": "26.0.8",
+       "status": "affected",
+       "version": "0",
+       "version_type": "semver"
+      },
+      {
+       "less_than": "25.0.15",
+       "status": "affected",
+       "version": "0",
+       "version_type": "semver"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-30T16:48:09.041Z"
   },
   {
    "cve": "CVE-2026-161211",
@@ -268023,6 +268267,33 @@
    "record_updated": "2026-09-23T03:55:44.614Z"
   },
   {
+   "cve": "CVE-2026-94182",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "PaperCut NG/MF",
+     "source": "cna",
+     "vendor": "PaperCut",
+     "versions": [
+      {
+       "less_than": "26.0.7",
+       "status": "affected",
+       "version": "26.0.0",
+       "version_type": "semver"
+      },
+      {
+       "less_than": "25.0.14",
+       "status": "affected",
+       "version": "0",
+       "version_type": "semver"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-30T16:48:08.469Z"
+  },
+  {
    "cve": "CVE-2026-9586",
    "products": [
     {
@@ -268548,6 +268819,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-30T09:45:16Z",
+ "kev_generated_at": "2026-12-30T20:50:47Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
