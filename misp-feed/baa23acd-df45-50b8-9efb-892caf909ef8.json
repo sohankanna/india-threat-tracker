@@ -1232,17 +1232,6 @@
     "disable_correlation": false
    },
    {
-    "uuid": "dca8adce-c1b8-544f-a795-5382f50cb0ef",
-    "type": "vulnerability",
-    "category": "External analysis",
-    "value": "CVE-2024-3393",
-    "to_ids": false,
-    "comment": "Palo Alto Networks PAN-OS; KEV 2024-12-30; EPSS 0.302",
-    "timestamp": "1735516800",
-    "distribution": "5",
-    "disable_correlation": false
-   },
-   {
     "uuid": "16721aa7-eac5-5557-b249-4d30dd7f03a1",
     "type": "vulnerability",
     "category": "External analysis",

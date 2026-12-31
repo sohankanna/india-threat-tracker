@@ -222636,7 +222636,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-30T16:48:08.272Z"
+   "record_updated": "2026-12-31T04:55:51.134Z"
   },
   {
    "cve": "CVE-2026-107105",
@@ -231356,7 +231356,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-17T16:45:54.210Z"
+   "record_updated": "2026-12-30T02:18:25.808Z"
   },
   {
    "cve": "CVE-2026-125160",
@@ -233248,7 +233248,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-28T20:58:24.159Z"
+   "record_updated": "2026-12-29T04:55:37.453Z"
   },
   {
    "cve": "CVE-2026-140097",
@@ -234664,7 +234664,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-22T15:55:09.870Z"
+   "record_updated": "2026-12-30T23:57:42.263Z"
   },
   {
    "cve": "CVE-2026-144435",
@@ -236456,7 +236456,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-19T04:55:32.189Z"
+   "record_updated": "2026-12-29T21:20:57.401Z"
   },
   {
    "cve": "CVE-2026-155117",
@@ -236629,7 +236629,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-30T16:48:08.792Z"
+   "record_updated": "2026-12-31T04:55:52.729Z"
   },
   {
    "cve": "CVE-2026-160619",
@@ -236661,7 +236661,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-30T16:48:09.041Z"
+   "record_updated": "2026-12-31T04:55:49.003Z"
   },
   {
    "cve": "CVE-2026-161211",
@@ -247739,7 +247739,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-30T15:31:29.698Z"
+   "record_updated": "2026-12-29T01:42:56.924Z"
   },
   {
    "cve": "CVE-2026-20963",
@@ -249607,7 +249607,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-30T15:32:36.547Z"
+   "record_updated": "2026-12-29T01:43:11.512Z"
   },
   {
    "cve": "CVE-2026-21514",
@@ -254536,7 +254536,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-11-30T17:31:54.896Z"
+   "record_updated": "2026-12-29T01:44:23.390Z"
   },
   {
    "cve": "CVE-2026-34197",
@@ -256931,7 +256931,7 @@
    "cve": "CVE-2026-41940",
    "products": [
     {
-     "default_status": "affected",
+     "default_status": "unaffected",
      "product": "cPanel",
      "source": "cna",
      "vendor": "WebPros",
@@ -257019,7 +257019,7 @@
      ]
     },
     {
-     "default_status": "affected",
+     "default_status": "unaffected",
      "product": "WHM",
      "source": "cna",
      "vendor": "WebPros",
@@ -257094,7 +257094,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-09-30T17:20:17.713Z"
+   "record_updated": "2026-12-30T02:33:17.300Z"
   },
   {
    "cve": "CVE-2026-42016",
@@ -257404,7 +257404,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-15T22:57:37.810Z"
+   "record_updated": "2026-12-29T01:44:35.415Z"
   },
   {
    "cve": "CVE-2026-45247",
@@ -261932,7 +261932,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-10-08T04:47:28.097Z"
+   "record_updated": "2026-12-28T16:03:20.171Z"
   },
   {
    "cve": "CVE-2026-56291",
@@ -268819,6 +268819,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-30T20:50:47Z",
+ "kev_generated_at": "2026-12-31T09:46:30Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
