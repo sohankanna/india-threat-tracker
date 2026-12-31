@@ -22,28 +22,6 @@
   ],
   "Attribute": [
    {
-    "uuid": "0815900d-7ea2-55ac-bbd8-2ceacff67375",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "uidai.net",
-    "to_ids": false,
-    "comment": "Lookalike of UIDAI / Aadhaar (tld-swap), first seen 2026-11-30, first TLS certificate 2015-03-09. Lead, not verified.",
-    "timestamp": "1795996800",
-    "distribution": "5",
-    "disable_correlation": false
-   },
-   {
-    "uuid": "f8cba695-6439-5ad2-b832-b78c1afc7015",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "uidai.shop",
-    "to_ids": false,
-    "comment": "Lookalike of UIDAI / Aadhaar (tld-swap), first seen 2026-11-30, first TLS certificate 2022-11-20. Lead, not verified.",
-    "timestamp": "1795996800",
-    "distribution": "5",
-    "disable_correlation": false
-   },
-   {
     "uuid": "cadb77f6-8916-5721-a2e1-8d7ead69be0f",
     "type": "domain",
     "category": "Network activity",
