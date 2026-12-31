@@ -1,10 +1,10 @@
 {
  "coverage": {
   "fetch_failures_this_run": 1,
-  "kev_cves": 1882,
-  "records_published": 1881,
+  "kev_cves": 1883,
+  "records_published": 1882,
   "unavailable": 1,
-  "with_version_entries": 1881
+  "with_version_entries": 1882
  },
  "description": "Affected products and versions for every CISA KEV CVE, as written by the CVE Numbering Authority (and ADPs such as CISA vulnrichment) in the official CVE records. Not interpreted: see EXPOSURE-MATCHER.md for how versions are compared.",
  "feed": "kev-affected",
@@ -234664,7 +234664,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-30T23:57:42.263Z"
+   "record_updated": "2026-12-31T15:52:55.632Z"
   },
   {
    "cve": "CVE-2026-144435",
@@ -236662,6 +236662,33 @@
    ],
    "record_state": "PUBLISHED",
    "record_updated": "2026-12-31T04:55:49.003Z"
+  },
+  {
+   "cve": "CVE-2026-160777",
+   "products": [
+    {
+     "default_status": "unaffected",
+     "product": "HaloPSA",
+     "source": "cna",
+     "vendor": "Halo Service Solutions",
+     "versions": [
+      {
+       "less_than": "2.250.115",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      },
+      {
+       "less_than": "2.264.9",
+       "status": "affected",
+       "version": "2.251.0",
+       "version_type": "custom"
+      }
+     ]
+    }
+   ],
+   "record_state": "PUBLISHED",
+   "record_updated": "2026-12-31T17:37:18.532Z"
   },
   {
    "cve": "CVE-2026-161211",
@@ -268819,6 +268846,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2026-12-31T09:46:30Z",
+ "kev_generated_at": "2026-12-31T20:59:11Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }

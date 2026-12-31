@@ -1754,7 +1754,7 @@
     "category": "External analysis",
     "value": "CVE-2025-41244",
     "to_ids": false,
-    "comment": "Broadcom VMware Aria Operations and VMware Tools; KEV 2025-10-30; EPSS 0.138",
+    "comment": "Broadcom VMware Aria Operations and VMware Tools; KEV 2025-10-30; EPSS 0.117",
     "timestamp": "1761782400",
     "distribution": "5",
     "disable_correlation": false
@@ -2854,7 +2854,7 @@
     "category": "External analysis",
     "value": "CVE-2026-152654",
     "to_ids": false,
-    "comment": "SonicWall SMA1000 Appliances; KEV 2026-12-28; EPSS 0.027",
+    "comment": "SonicWall SMA1000 Appliances; KEV 2026-12-28; EPSS 0.074",
     "timestamp": "1798416000",
     "distribution": "5",
     "disable_correlation": false
@@ -2865,7 +2865,7 @@
     "category": "External analysis",
     "value": "CVE-2026-149566",
     "to_ids": false,
-    "comment": "Broadcom VMware vCenter; KEV 2026-12-30; EPSS 0.013",
+    "comment": "Broadcom VMware vCenter; KEV 2026-12-30; EPSS 0.022",
     "timestamp": "1798588800",
     "distribution": "5",
     "disable_correlation": false
