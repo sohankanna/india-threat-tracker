@@ -22,17 +22,6 @@
   ],
   "Attribute": [
    {
-    "uuid": "cadb77f6-8916-5721-a2e1-8d7ead69be0f",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "icicibank.life",
-    "to_ids": false,
-    "comment": "Lookalike of ICICI Bank (tld-swap), first seen 2026-12-01, first TLS certificate 2022-12-11. Lead, not verified.",
-    "timestamp": "1796083200",
-    "distribution": "5",
-    "disable_correlation": false
-   },
-   {
     "uuid": "dbdf5f6b-693f-5572-983d-e3d59b3898e5",
     "type": "domain",
     "category": "Network activity",
