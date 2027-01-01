@@ -1,6 +1,6 @@
 {
   "feed": "certin-notes",
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "source": {
     "title": "CERT-In Vulnerability Notes",
     "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=VLNLIST"
@@ -10,6 +10,11 @@
     "2026": {
       "next": 1,
       "highest_listed": 638,
+      "complete": false
+    },
+    "2027": {
+      "next": 1,
+      "highest_listed": 2,
       "complete": false
     }
   },
