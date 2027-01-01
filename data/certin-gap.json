@@ -10,7 +10,7 @@
     },
     "2027": {
       "checked_through": 0,
-      "highest_listed": 2
+      "highest_listed": 4
     }
   },
   "method": "India-relevant (high/medium) CISA KEV entries added since window_start, matched by CVE ID against CERT-In vulnerability notes (CIVN). lag_days = first CERT-In note date minus KEV date; negative means CERT-In published first. 'no-note' is only used once every note in the window has been checked.",
@@ -34,7 +34,7 @@
       "india_relevance": "high",
       "kev_added": "2026-12-30",
       "known_ransomware": false,
-      "epss": 0.02206,
+      "epss": 0.04528,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -737,7 +737,7 @@
       "india_relevance": "high",
       "kev_added": "2026-09-27",
       "known_ransomware": false,
-      "epss": 0.83116,
+      "epss": 0.84134,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -797,7 +797,7 @@
       "india_relevance": "high",
       "kev_added": "2026-09-22",
       "known_ransomware": false,
-      "epss": 0.64642,
+      "epss": 0.66638,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1421,7 +1421,7 @@
       "india_relevance": "high",
       "kev_added": "2026-06-09",
       "known_ransomware": false,
-      "epss": 0.25323,
+      "epss": 0.25726,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1481,7 +1481,7 @@
       "india_relevance": "high",
       "kev_added": "2026-05-29",
       "known_ransomware": true,
-      "epss": 0.96449,
+      "epss": 0.96956,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1577,7 +1577,7 @@
       "india_relevance": "high",
       "kev_added": "2026-05-06",
       "known_ransomware": false,
-      "epss": 0.41528,
+      "epss": 0.41982,
       "status": "pending",
       "certin": [],
       "lag_days": null
@@ -1853,7 +1853,7 @@
       "india_relevance": "medium",
       "kev_added": "2026-03-20",
       "known_ransomware": false,
-      "epss": 0.00469,
+      "epss": 0.0048,
       "status": "pending",
       "certin": [],
       "lag_days": null

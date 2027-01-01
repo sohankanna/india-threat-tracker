@@ -2106,7 +2106,7 @@
     "category": "External analysis",
     "value": "CVE-2026-0300",
     "to_ids": false,
-    "comment": "Palo Alto Networks PAN-OS; KEV 2026-05-06; EPSS 0.415",
+    "comment": "Palo Alto Networks PAN-OS; KEV 2026-05-06; EPSS 0.420",
     "timestamp": "1778025600",
     "distribution": "5",
     "disable_correlation": false
@@ -2139,7 +2139,7 @@
     "category": "External analysis",
     "value": "CVE-2026-0257",
     "to_ids": false,
-    "comment": "Palo Alto Networks PAN-OS; KEV 2026-05-29; EPSS 0.964; known ransomware use",
+    "comment": "Palo Alto Networks PAN-OS; KEV 2026-05-29; EPSS 0.970; known ransomware use",
     "timestamp": "1780012800",
     "distribution": "5",
     "disable_correlation": false
@@ -2161,7 +2161,7 @@
     "category": "External analysis",
     "value": "CVE-2026-20245",
     "to_ids": false,
-    "comment": "Cisco Catalyst SD-WAN Manager; KEV 2026-06-09; EPSS 0.253",
+    "comment": "Cisco Catalyst SD-WAN Manager; KEV 2026-06-09; EPSS 0.257",
     "timestamp": "1780963200",
     "distribution": "5",
     "disable_correlation": false
@@ -2480,7 +2480,7 @@
     "category": "External analysis",
     "value": "CVE-2026-94127",
     "to_ids": false,
-    "comment": "F5 BIG-IP APM; KEV 2026-09-22; EPSS 0.646",
+    "comment": "F5 BIG-IP APM; KEV 2026-09-22; EPSS 0.666",
     "timestamp": "1790035200",
     "distribution": "5",
     "disable_correlation": false
@@ -2502,7 +2502,7 @@
     "category": "External analysis",
     "value": "CVE-2026-88771",
     "to_ids": false,
-    "comment": "Citrix NetScaler; KEV 2026-09-27; EPSS 0.831",
+    "comment": "Citrix NetScaler; KEV 2026-09-27; EPSS 0.841",
     "timestamp": "1790467200",
     "distribution": "5",
     "disable_correlation": false
@@ -2865,7 +2865,7 @@
     "category": "External analysis",
     "value": "CVE-2026-149566",
     "to_ids": false,
-    "comment": "Broadcom VMware vCenter; KEV 2026-12-30; EPSS 0.022",
+    "comment": "Broadcom VMware vCenter; KEV 2026-12-30; EPSS 0.045",
     "timestamp": "1798588800",
     "distribution": "5",
     "disable_correlation": false
