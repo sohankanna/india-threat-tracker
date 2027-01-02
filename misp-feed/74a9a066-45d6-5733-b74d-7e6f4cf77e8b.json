@@ -22,28 +22,6 @@
   ],
   "Attribute": [
    {
-    "uuid": "dbdf5f6b-693f-5572-983d-e3d59b3898e5",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "korak.in",
-    "to_ids": false,
-    "comment": "Lookalike of Kotak Mahindra Bank (replacement), first seen 2026-12-02. Lead, not verified.",
-    "timestamp": "1796169600",
-    "distribution": "5",
-    "disable_correlation": false
-   },
-   {
-    "uuid": "80fef8b5-1c88-5ac8-accd-44bfa93b917f",
-    "type": "domain",
-    "category": "Network activity",
-    "value": "paytms.com",
-    "to_ids": false,
-    "comment": "Lookalike of Paytm (addition), first seen 2026-12-02. Lead, not verified.",
-    "timestamp": "1796169600",
-    "distribution": "5",
-    "disable_correlation": false
-   },
-   {
     "uuid": "50d4cd97-1e82-5cbb-948b-bc7badfeb544",
     "type": "domain",
     "category": "Network activity",
