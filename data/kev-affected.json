@@ -204209,7 +204209,7 @@
      "versions": [
       {
        "status": "affected",
-       "version": ">= 5.0.0-RC1, < 5.5.5"
+       "version": ">= 5.0.0-RC1, < 5.5.8"
       },
       {
        "status": "affected",
@@ -204219,7 +204219,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-02-26T19:09:05.707Z"
+   "record_updated": "2026-12-29T23:08:16.475Z"
   },
   {
    "cve": "CVE-2025-24016",
@@ -224187,20 +224187,6 @@
     },
     {
      "default_status": "unknown",
-     "product": "RUGGEDCOM APE1808",
-     "source": "adp:siemens-SADP",
-     "vendor": "Siemens",
-     "versions": [
-      {
-       "less_than": "*",
-       "status": "affected",
-       "version": "0",
-       "version_type": "custom"
-      }
-     ]
-    },
-    {
-     "default_status": "unknown",
      "product": "Sicharge D",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
@@ -225858,7 +225844,7 @@
      "vendor": "Siemens",
      "versions": [
       {
-       "less_than": "*",
+       "less_than": "FW7.0.22-3.5",
        "status": "affected",
        "version": "0",
        "version_type": "custom"
@@ -225951,6 +225937,20 @@
     },
     {
      "default_status": "unknown",
+     "product": "RUGGEDCOM APE1808",
+     "source": "adp:siemens-SADP",
+     "vendor": "Siemens",
+     "versions": [
+      {
+       "less_than": "*",
+       "status": "affected",
+       "version": "0",
+       "version_type": "custom"
+      }
+     ]
+    },
+    {
+     "default_status": "unknown",
      "product": "CP61850 (6DD7050-0AA80)",
      "source": "adp:siemens-SADP",
      "vendor": "Siemens",
@@ -225965,7 +225965,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-08T12:59:48.726Z"
+   "record_updated": "2026-12-30T20:24:04.262Z"
   },
   {
    "cve": "CVE-2026-109619",
@@ -233087,7 +233087,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-30T16:48:08.105Z"
+   "record_updated": "2026-12-31T04:55:50.492Z"
   },
   {
    "cve": "CVE-2026-134624",
@@ -236898,7 +236898,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-29T20:58:23.857Z"
+   "record_updated": "2026-12-30T04:56:04.158Z"
   },
   {
    "cve": "CVE-2026-16232",
@@ -260724,7 +260724,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-10-08T04:52:00.233Z"
+   "record_updated": "2026-12-28T16:12:23.569Z"
   },
   {
    "cve": "CVE-2026-48939",
@@ -262107,7 +262107,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-15T22:58:35.566Z"
+   "record_updated": "2026-12-30T02:18:02.982Z"
   },
   {
    "cve": "CVE-2026-56290",
@@ -262633,7 +262633,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-15T22:59:43.825Z"
+   "record_updated": "2026-12-30T02:17:30.892Z"
   },
   {
    "cve": "CVE-2026-66384",
@@ -263082,7 +263082,7 @@
     }
    ],
    "record_state": "PUBLISHED",
-   "record_updated": "2026-12-15T23:00:01.458Z"
+   "record_updated": "2026-12-30T02:17:47.765Z"
   },
   {
    "cve": "CVE-2026-6973",
@@ -269013,6 +269013,6 @@
    "record_updated": "2026-10-30T23:18:16.598Z"
   }
  ],
- "kev_generated_at": "2027-01-01T21:25:14Z",
+ "kev_generated_at": "2027-01-02T09:30:18Z",
  "source": "CVE Project cvelistV5 (https://github.com/CVEProject/cvelistV5)"
 }
